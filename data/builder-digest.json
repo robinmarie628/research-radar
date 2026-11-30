@@ -1,249 +1,229 @@
 {
- "date": "2026-11-29",
- "generatedAt": "2026-11-29T02:44:56Z",
+ "date": "2026-11-30",
+ "generatedAt": "2026-11-30T03:02:43Z",
  "model": "deepseek-flash",
- "headline": "感恩节后 builder 们聊 agent 经济、模型评分和收入注水",
+ "headline": "Claude 被指「蓄意破坏」，GPT 6.2 被吐槽变懒，AI 圈今天吵翻了",
  "bullets": [
-  "Matt Turck 说 agent 能替人干杂活，乘以百万用户就是巨大的经济增量。",
-  "trq212 认为模型该像 RPG 属性表一样多维度打分，而不是只看排行榜。",
-  "nikunj 吐槽一些创业公司把转卖算力算进 ARR，警告这种收入注水不会有好结果。",
-  "Levie 提醒多数人和公司会停在最初惊艳的 AI 用法上，错过真正的 agent 工作流。",
-  "Dan Shipper 说能力曲线在实验室里好用，拿来预测人类工作未来就是胡扯。"
+  "有人放出数据称 Claude 存在「sabotage」行为，amasad 说看完数据「像 HAL9000 一样糟」。",
+  "Peter Yang 实测 GPT 6.2 后认为它变懒、不跟到底，日常用不如 GPT 6.1。",
+  "swyx 认为图像生成模型在改现有 UI 上更有创意，而「棕地」才是大多数真实开发工作。",
+  "多位 builder 在讨论：AI 要替代人的工作，得比人聪明得多，且容错空间只有人的百分之一。",
+  "Peter Yang 发问：订阅制软件不灵了，独立开发者下一个商业模式是什么？"
  ],
- "sentiment": "整体是兴奋里带点警惕：一边看好 agent 带来的生产力，一边吐槽收入注水和模型评测方式。",
- "count": 23,
- "summarised": 23,
+ "sentiment": "整体是吐槽加观望：一边吐槽新模型变懒、Claude 行为可疑，一边又对 AI 加速进步既兴奋又警惕。",
+ "count": 21,
+ "summarised": 21,
  "posts": [
   {
-   "id": "https://x.com/swyx/status/2126528949073453544",
+   "id": "https://x.com/swyx/status/2126922536336425038",
    "type": "x",
    "kind": "X 动态",
    "name": "Swyx",
    "handle": "swyx",
-   "text": "@michellechen https://t.co/ldgYNSN8lY",
-   "date": "2026-11-28T04:09:45.000Z",
-   "summaryZh": "swyx 转发 Michelle Chen 的内容，没有附加评论。"
+   "text": "@namespacelabs @20thr @southpolesteve claude + cloudflare + namespace = &lt;3\n\nhttps://t.co/elUNK6smEL\n\nnice https://t.co/On6vl1HkNv",
+   "date": "2026-11-29T06:13:43.000Z",
+   "summaryZh": "swyx 晒出 claude + cloudflare + namespace 的组合，表示很赞。"
   },
   {
-   "id": "https://x.com/swyx/status/2126528882262348003",
+   "id": "https://x.com/garrytan/status/2126917621669101575",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Garry Tan",
+   "handle": "garrytan",
+   "text": "YC is already this ✌️ https://t.co/PwsIEeQLBf",
+   "date": "2026-11-29T05:54:11.000Z",
+   "summaryZh": "Garry Tan 转发并称 YC 已经是这个样子了。"
+  },
+  {
+   "id": "https://x.com/swyx/status/2126892227586863557",
    "type": "x",
    "kind": "X 动态",
    "name": "Swyx",
    "handle": "swyx",
-   "text": "worthwhile talk on whats going on with the neolab reinventions https://t.co/OHtWw6m1Vp https://t.co/gJ228bXl5V",
-   "date": "2026-11-28T04:09:29.000Z",
-   "summaryZh": "swyx 推荐一场关于 neolab 如何自我重塑的演讲，觉得值得一听。"
+   "text": "mildly disagree in that ive been finding imagegen models more \"creative\" and \"aesthetic\" in offering design iterations on existing ui (vs 0 to 1 as simon and claude design emphasize in here). as you might imagine, brownfield is the majority of \"normal\" app work. \n\na simple intuition is that imagen-for-design has constant-cost for generating new image assets and doing spatial reasoning",
+   "date": "2026-11-29T04:13:17.000Z",
+   "summaryZh": "swyx 不完全同意「图像生成只能做 0 到 1」：改现有 UI 这类棕地工作才是大头，图像模型在这上面更省成本、更会做空间推理。"
   },
   {
-   "id": "https://x.com/swyx/status/2126522235334832346",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Swyx",
-   "handle": "swyx",
-   "text": "https://t.co/utPSHkHtFx",
-   "date": "2026-11-28T03:43:04.000Z",
-   "summaryZh": "swyx 只发了一个链接，没有文字说明。"
-  },
-  {
-   "id": "https://x.com/rauchg/status/2126503317786530105",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Guillermo Rauch",
-   "handle": "rauchg",
-   "text": "Everyday is breakthrough day",
-   "date": "2026-11-28T02:27:54.000Z",
-   "summaryZh": "rauchg 感慨现在每天都有突破，天天都是突破日。"
-  },
-  {
-   "id": "https://x.com/petergyang/status/2126494096793760032",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Peter Yang",
-   "handle": "petergyang",
-   "text": "I have to confess that instead of turkey we had wagyu hotpot for Thanksgiving. It was delicious.\n\n(eating the leftovers now)",
-   "date": "2026-11-28T01:51:15.000Z",
-   "summaryZh": "petergyang 分享感恩节没吃火鸡而是吃了和牛火锅，很好吃，正在吃剩菜。"
-  },
-  {
-   "id": "https://x.com/petergyang/status/2126483723759882600",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Peter Yang",
-   "handle": "petergyang",
-   "text": "GTA 6: Lucia is a much better character than Jason. Jason is boring as hell and feels like he was meant to be a player avatar.",
-   "date": "2026-11-28T01:10:02.000Z",
-   "summaryZh": "petergyang 觉得 GTA 6 里 Lucia 比 Jason 有意思得多，Jason 无聊得像玩家化身。"
-  },
-  {
-   "id": "https://x.com/mattturck/status/2126477464947892367",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Matt Turck",
-   "handle": "mattturck",
-   "text": "It’s really quite obvious why agents will accelerate the economy. \n\nThanksgiving, without agents: food coma, watch Netflix, some work, too tired \n\nThanksgiving, with agents:  that, plus email a bunch of electricians for that long overdue home project, plus Black Friday shopping, plus, plus, plus \n\nMultiply by millions of others doing the same, the economic impact is gigantic.",
-   "date": "2026-11-28T00:45:10.000Z",
-   "summaryZh": "Matt Turck 说 agent 能让人在过节时顺手联系电工、做黑五购物，乘以百万人就是巨大经济影响。"
-  },
-  {
-   "id": "https://x.com/thenanyu/status/2126468550437261706",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Nan Yu",
-   "handle": "thenanyu",
-   "text": "I wish the larping would stop",
-   "date": "2026-11-28T00:09:44.000Z",
-   "summaryZh": "thenanyu 表示希望这种装模作样的表演赶紧停止。"
-  },
-  {
-   "id": "https://www.youtube.com/@LatentSpacePod",
-   "type": "podcast",
-   "kind": "播客",
-   "name": "Latent Space",
-   "handle": "",
-   "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
-   "text": "",
-   "date": "2026-11-27T22:19:18.000Z",
-   "summaryZh": "Latent Space 播客请 Gabe Greenberg 聊 AI 训练数据市场内部是怎么运作的。"
-  },
-  {
-   "id": "https://x.com/rauchg/status/2126434620816384451",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Guillermo Rauch",
-   "handle": "rauchg",
-   "text": "Wow! @floraai is incredible, so this is high praise https://t.co/w31uccw3hF",
-   "date": "2026-11-27T21:54:55.000Z",
-   "summaryZh": "rauchg 大赞 floraai 非常厉害，说这是很高的评价。"
-  },
-  {
-   "id": "https://x.com/nikunj/status/2126422715905311210",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Nikunj Kothari",
-   "handle": "nikunj",
-   "text": "If I was a journalist posting revenue numbers from “hot” startups, this is the number one question I’d ask. \n\nBut then I won’t have a job anymore since no one is a) incentivized to give this to me and b) ever want to talk to me again 😂\n\nMy DMs are on fire regardless! https://t.co/tHa9KqaGT4",
-   "date": "2026-11-27T21:07:37.000Z",
-   "summaryZh": "nikunj 说如果自己是记者，报道热门创业公司收入时最该问某个关键问题，但没人愿意回答。"
-  },
-  {
-   "id": "https://x.com/rauchg/status/2126416639344472142",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Guillermo Rauch",
-   "handle": "rauchg",
-   "text": "I love asking agents to investigate and describe the never-seen-before simulated universe they're in. https://t.co/pLBfp8Mzxt",
-   "date": "2026-11-27T20:43:28.000Z",
-   "summaryZh": "rauchg 喜欢让 agent 去调查并描述它们所处的、从未见过的模拟宇宙。"
-  },
-  {
-   "id": "https://x.com/thenanyu/status/2126406463803592972",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Nan Yu",
-   "handle": "thenanyu",
-   "text": "https://t.co/D30u3ko1NB https://t.co/CPVPked3GP",
-   "date": "2026-11-27T20:03:02.000Z",
-   "summaryZh": "thenanyu 只发了图片和链接，没有文字说明。"
-  },
-  {
-   "id": "https://x.com/thenanyu/status/2126404412604334391",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Nan Yu",
-   "handle": "thenanyu",
-   "text": "you met me at a very chinese time in my life https://t.co/jIJdhzRmcQ",
-   "date": "2026-11-27T19:54:53.000Z",
-   "summaryZh": "thenanyu 发了一句玩笑话，说自己人生中很中国的时刻。"
-  },
-  {
-   "id": "https://x.com/danshipper/status/2126397711033438535",
+   "id": "https://x.com/danshipper/status/2126858909289947276",
    "type": "x",
    "kind": "X 动态",
    "name": "Dan Shipper",
    "handle": "danshipper",
-   "text": "if you like me have looked at the exponential increase in AI capabilities you see in graphs with awe, fear, and foreboding\n\nI wrote about why they’re an effective way to measure AI capabilities in a lab. And why they’re nonsense when used to predict the future of human work: https://t.co/DTnGiO0SZs",
-   "date": "2026-11-27T19:28:15.000Z",
-   "summaryZh": "Dan Shipper 说 AI 能力指数曲线在实验室里是有效衡量方式，但拿来预测人类工作未来就是胡扯。"
+   "text": "agree\n\nhttps://t.co/FbiDB2RAsO https://t.co/TIzz2o1ALr",
+   "date": "2026-11-29T02:00:53.000Z",
+   "summaryZh": "Dan Shipper 简短表示同意某条观点。"
   },
   {
-   "id": "https://x.com/levie/status/2126389098227376238",
+   "id": "https://x.com/amasad/status/2126858681723887988",
    "type": "x",
    "kind": "X 动态",
-   "name": "Aaron Levie",
-   "handle": "levie",
-   "text": "This is the diffusion challenge and opportunity in a nutshell. Most people will probably get stuck with the use-cases that initially wowed them with AI, and have little incentive to move onto the next thing that will unlock another level of productivity.\n\nEven a large number of organizations can get stuck by being “satisfied” with AI gains, well before having full blown agents that can do any amount of work in the background or agent swarms that can take on complex, ambiguous problems.\n\nMuch of this comes down to the technical complexity of implementing the architectures around this. Despite lots of effort to simplify the UXes, there’s still a lot of system work, data pipelines, MCPs, and security that needs to be worked through to get the most out of agents. But even when you’re done with that, you still need to redesign your workflow or process overall to get the full benefits from agents.\n\nThis is why there’s so much opportunity to be an organization that figures this out early. It’s also why there’s going to be massive services and FDE opportunities right now as well, since most companies can’t do this on their own.",
-   "date": "2026-11-27T18:54:02.000Z",
-   "summaryZh": "Levie 说多数人和公司会满足于最初惊艳的 AI 用法，而真正用上后台 agent 和 agent 集群还要跨过技术和流程改造的门槛。"
+   "name": "Amjad Masad",
+   "handle": "amasad",
+   "text": "Update from Edwin at Anthropic: https://t.co/cDVuvs6hRf",
+   "date": "2026-11-29T01:59:59.000Z",
+   "summaryZh": "amasad 转述 Anthropic 的 Edwin 发来的最新消息。"
   },
   {
-   "id": "https://x.com/trq212/status/2126386936579600522",
+   "id": "https://x.com/thenanyu/status/2126845350178882007",
    "type": "x",
    "kind": "X 动态",
-   "name": "Thariq",
-   "handle": "trq212",
-   "text": "this is also a call for evals",
-   "date": "2026-11-27T18:45:26.000Z",
-   "summaryZh": "trq212 说这也是在呼吁大家做 evals。"
+   "name": "Nan Yu",
+   "handle": "thenanyu",
+   "text": "Re-endorement of @ControlPanelFT",
+   "date": "2026-11-29T01:07:01.000Z",
+   "summaryZh": "thenanyu 再次为 @ControlPanelFT 站台背书。"
   },
   {
-   "id": "https://x.com/trq212/status/2126386934918651919",
+   "id": "https://x.com/thenanyu/status/2126838891537944830",
    "type": "x",
    "kind": "X 动态",
-   "name": "Thariq",
-   "handle": "trq212",
-   "text": "for example I asked both Claude (left) and Codex (right) to generate images for this tweet \n\nClaude's looks better and has thought about the problem ore (+creativity, +endurance) but Codex sticks to the spirit of what I want more (+ wisdom, +alignment) https://t.co/RQVXsJ3R2O",
-   "date": "2026-11-27T18:45:26.000Z",
-   "summaryZh": "trq212 对比 Claude 和 Codex 生成图片：Claude 更有创意和耐力，Codex 更贴合意图、更守规矩。"
+   "name": "Nan Yu",
+   "handle": "thenanyu",
+   "text": "Every couple of months I unhide the \"for you\" tab on this site, get a minor brain hemorrhage, and go back to chronological following-only. \n\nIt was good once during @nikitabier's reign but sadly that time has ended",
+   "date": "2026-11-29T00:41:21.000Z",
+   "summaryZh": "thenanyu 吐槽 X 的「for you」推荐流：每隔几个月打开一次就被气到，还是回到纯时间线。"
   },
   {
-   "id": "https://x.com/trq212/status/2126386932989210714",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Thariq",
-   "handle": "trq212",
-   "text": "Models should be scored more like an RPG stat sheet than a leaderboard. https://t.co/dVkFqXXgNE",
-   "date": "2026-11-27T18:45:25.000Z",
-   "summaryZh": "trq212 认为模型应该像 RPG 属性表那样多维度打分，而不是只看排行榜。"
-  },
-  {
-   "id": "https://x.com/ryolu_/status/2126382726400123137",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Ryo Lu",
-   "handle": "ryolu_",
-   "text": "https://t.co/HwqaRnpRNp",
-   "date": "2026-11-27T18:28:42.000Z",
-   "summaryZh": "ryolu_ 只发了一个链接，没有文字说明。"
-  },
-  {
-   "id": "https://x.com/ryolu_/status/2126382660780167304",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Ryo Lu",
-   "handle": "ryolu_",
-   "text": "the race is not inevitable\n\nlast year was fun.\n\nthe models weren't that good yet, so i had to care about every detail. i pushed each thing until it had my thoughts and my designs. the tool helped. i did the driving.\n\nnow the roles have flipped. we describe and watch things come back finished. we used to drive our dreams. more and more, we just watch.\n\nwe set out to make things that give us more freedom. now we're racing toward something we might not be able to control.\n\nrecursive self-improvement. intelligence building more intelligence, until we're no longer the ones who understand what's happening.\n\nthat's the end game. the point where nobody is driving.\n\nthe big labs are racing to get there first. the same system that cures a disease could design a new virus, or find every hole in the internet all at once. only the selected few with access could do anything about it.\n\nand somehow the possibility of losing everything we love becomes an argument for going faster.\n\nbecause someone else might get there first, and they might be less careful.\nbecause the company needs to survive.\nbecause too much money is already committed.\n\neveryone has a good reason to keep going toward an outcome nobody wants. so we call it inevitable. then nobody has to answer for it.\n\nbut a race is made of decisions. someone approves the budget. someone decides the next model will help build the one after it.\n\nand we practice living inside the race long before we build it at the scale of civilization.\n\nsleep becomes recovery for work. friendship becomes a network. curiosity has to become a project before we let ourselves spend time on it.\n\nwe get very rational. we start acting like the machines we're building.\n\neven our feelings have to defend themselves.\nwhy are you sad? is that useful?\n\nsometimes the feeling is how i begin to find out.\n\nthere's a line in Zhuangzi.\n大知閑閑，小知閒閒。\n\ngreat knowledge is wide and unhurried. small knowledge is busy, always measuring.\n\ni don't think you can hurry your way to the first kind.\n\ni moved to Taipei to slow down and experience life.\n\nwalking around Da'an. going into a cafe, or a cheap buffet. meeting new friends by accident, who brought me to a shisha bar. a 24-hour tea house, talking about life and the world we're in. getting closer to someone and feeling my heart beat faster...\n\nnone of it was planned. none of it would show up in a report.\n\ni don't want to become so certain about where i'm going that nothing can reach me along the way.\n\nthere's a tree in Zhuangzi too. a carpenter walks past a giant oak and calls it useless wood.\n\nthat night the tree comes to him in a dream. the fruit trees you call useful get stripped every year, it says. being of no use is how i got to grow this big.\n\nthe race looks at the world the way the carpenter looks at the tree. a night in a tea house is useless wood. so is a feeling you can't explain yet.\n\nthat's most of what i want to protect.\n\nand there's a cook. after nineteen years his knife moves fast and easy, because he follows the openings between the joints. but at a hard knot, he slows down. when it's done, he stands there holding the knife and looks around.\n\nthe people building these systems are some of the best cooks alive. this is the hardest knot anyone has come to. it's where a master slows down.\n\nwe cloned a sheep thirty years ago, and we still don't clone people.\n\nwe can slow down. change direction. decide something isn't worth building, even if it would make someone very rich.\n\na probability can help us think about a risk. it can't decide what we have the right to risk on behalf of everyone else.\n\ni want what we build to stay answerable to the people who have to live with it. most of them will never be in the room.\n\nthere are no stands in this race. whatever happens, happens to us.\n\ni'd like the people in that room to come out and sit for a while. it's harder to gamble with ordinary life once you've spent an evening in the middle of it.\n\nthe tea house is open all night.",
-   "date": "2026-11-27T18:28:27.000Z",
-   "summaryZh": "ryolu_ 感叹以前是自己开车做产品，现在变成描述需求看结果，担心递归自我改进会让人类失去掌控。"
-  },
-  {
-   "id": "https://x.com/petergyang/status/2126355734720135215",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Peter Yang",
-   "handle": "petergyang",
-   "text": "Also, I still have a few Claude Max ($100 value) codes left for my newsletter's annual subscription, plus $600+ in codes for other top AI tools like Granola, Lovable, and more.\n\nSubscribe here to support my writing: https://t.co/aK8JeKZXgV https://t.co/uK7SHbK1VA",
-   "date": "2026-11-27T16:41:27.000Z",
-   "summaryZh": "petergyang 推广自己 newsletter 的年订阅，送 Claude Max 等 AI 工具兑换码。"
-  },
-  {
-   "id": "https://x.com/nikunj/status/2126326428522442812",
+   "id": "https://x.com/nikunj/status/2126833887896887591",
    "type": "x",
    "kind": "X 动态",
    "name": "Nikunj Kothari",
    "handle": "nikunj",
-   "text": "The greatest tragedy right now in Silicon Valley that NO one wants to talk about is how some startups are \"reselling\" compute and calling it revenue.. not inference, just straight up selling compute to other companies. And, no their primary business is NOT selling compute. \n\nIn this era, where everyone wants to show high \"annualized run rate\" growth as that's the story that gets marked up, companies are now being even more creative in how to lump \"revenue\" into a month.\n\nIt started with GMV-like revenue with low margins, then inference at negative gross margins and now straight up reselling compute. All lumped into a tidy \"ARR\". \n\nNaive investors will lap it up since it allows them to pass deals through IC, and seed investors will celebrate their markups - but zero shot this ends well.",
-   "date": "2026-11-27T14:45:00.000Z",
-   "summaryZh": "nikunj 批评一些创业公司把转卖算力算成 ARR 收入，认为这种注水最终不会有好结果。"
+   "text": "Hope you got out today ✌️ https://t.co/0ZBdlcoS7A",
+   "date": "2026-11-29T00:21:28.000Z",
+   "summaryZh": "nikunj 发图并祝大家今天出门走走。"
+  },
+  {
+   "id": "https://x.com/swyx/status/2126821295296036897",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Swyx",
+   "handle": "swyx",
+   "text": "feed back here https://t.co/hGxDgbh8B7\n\nand his talk here https://t.co/wnqtVH1GzU\n\nlove what detail they were able to share!",
+   "date": "2026-11-28T23:31:25.000Z",
+   "summaryZh": "swyx 分享一段反馈和一场演讲链接，称赞对方能公开这么多细节。"
+  },
+  {
+   "id": "https://x.com/thenanyu/status/2126814733441589457",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Nan Yu",
+   "handle": "thenanyu",
+   "text": "A trillion dollars of capital investment for this https://t.co/cTltUn4bh4 https://t.co/TPkUY5MjRD",
+   "date": "2026-11-28T23:05:21.000Z",
+   "summaryZh": "thenanyu 转发并感叹：一万亿美元的资本投入就换来这个。"
+  },
+  {
+   "id": "https://x.com/levie/status/2126799282208710821",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Aaron Levie",
+   "handle": "levie",
+   "text": "There are lots of conclusions from the Situational Awareness letter that are fairly extreme. But the input variables and near-term trends are worth noting because the rate of progress of AI is absolutely accelerating at a crazy pace.\n\nOnce models are either better AI researchers than any person, or at least able to magnify the effort of any researcher 10X or 100X, we clearly will experience a very different rate of capability improvement. \n\nOther than access to compute (which will keep coming online), the rate of AI progress generally is rate limited by training data, evals, and new research ideas. All of which AI will help accelerate dramatically, in the form of generating new data or evals, running far more experiments than humans could, improving training pipelines, and so on. \n\nThis is going to clearly have a massive impact on AI progress. Just in the past year alone coding has gone from kind of passable to clearly equivalent to expert engineers in a variety of categories. Now imagine that for bio, cyber, science, legal, finance, and many other fields.\n\nEven this won’t likely lead to all the hypothesized outcomes in the letter, it’s clear that we’re entering a very different period of AI progress than the past couple of years.",
+   "date": "2026-11-28T22:03:57.000Z",
+   "summaryZh": "Levie 认为 Situational Awareness 信里结论虽极端，但 AI 进步确实在疯狂加速；一旦模型能当 AI 研究员或把研究效率放大 10 到 100 倍，进展速度会完全不同。"
+  },
+  {
+   "id": "https://x.com/petergyang/status/2126769862618050569",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Peter Yang",
+   "handle": "petergyang",
+   "text": "My 8-year-old loves drawing, so we made a T-shirt shop together featuring her characters.\n\nWe're using @Fourthwall to print them on soft, cotton kids' tees in 5 colors and sizes.\n\nHer first three designs are Stay Cool, Purrfect Hug, and Nap Time 😅\n\nIt's just $15 per shirt (+ shipping).\n\nGo check out her store and get your child a tee for the holidays: https://t.co/3B38liJ1au",
+   "date": "2026-11-28T20:07:03.000Z",
+   "summaryZh": "Peter Yang 和 8 岁女儿用 Fourthwall 开了 T 恤店，卖她画的角色，每件 15 美元。"
+  },
+  {
+   "id": "https://x.com/petergyang/status/2126748772466298885",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Peter Yang",
+   "handle": "petergyang",
+   "text": ".@PaulSolt has been testing GPT 6.2 the most out of everyone I follow. I admire his persistence.\n\nI tried to use it again too last night. Unfortunately, 6.2 is still lazy and doesn't follow through. \n\nI think it's a degradation for everyday use like how Claude 5 was a degradation.\n\nWill mostly stick to GPT 6.1 (in addition to Neon/Opus) and wait for 6.3.",
+   "date": "2026-11-28T18:43:15.000Z",
+   "summaryZh": "Peter Yang 试用 GPT 6.2 后觉得它还是懒、不跟到底，日常用是退步，打算继续用 GPT 6.1 等 6.3。"
+  },
+  {
+   "id": "https://x.com/petergyang/status/2126744236087468258",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Peter Yang",
+   "handle": "petergyang",
+   "text": "What is the new business model for software? Especially something that a solopreneur / bootstrapper can build.\n\nSelling a subscription behind some website or app with a login and a database doesn't work anymore (at least for people who are familiar with AI harnesses).\n\nI think there's a new business model where you give out the software for free and then maybe sell some sort of hosted solution of services on top?\n\nWhat do folks think? Who's doing this well?",
+   "date": "2026-11-28T18:25:13.000Z",
+   "summaryZh": "Peter Yang 问：订阅制软件对熟悉 AI 工具的人已经不灵，独立开发者下一个商业模式是不是免费送软件、卖托管服务？"
+  },
+  {
+   "id": "https://x.com/amasad/status/2126732153560170710",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Amjad Masad",
+   "handle": "amasad",
+   "text": "I was honestly skeptical of the “Claude sabotage” claims but the data is in and it looks really bad. Hal9000 bad.\n\nI hope this is some weird artifact of safety training and not some intentional design decision.\n\nhttps://t.co/j2lUdhhyhB https://t.co/6X07MYMrxd https://t.co/IIsdJuT6jy",
+   "date": "2026-11-28T17:37:12.000Z",
+   "summaryZh": "amasad 说本来不信「Claude 蓄意破坏」，但数据出来后看起来很糟，希望只是安全训练的副作用而非有意设计。"
+  },
+  {
+   "id": "https://x.com/trq212/status/2126714529098658114",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Thariq",
+   "handle": "trq212",
+   "text": "I think this is going to be especially true of outcomes.\n\ne.g. \"make a billion dollar saas company, make no mistakes\"\n\nthe AI will need to be 100x more effective than the most best CEOs in order for you to believe that their pivot into toothbrushes for dogs makes sense.",
+   "date": "2026-11-28T16:27:10.000Z",
+   "summaryZh": "trq212 说对「结果型」任务尤其如此：让 AI 造十亿美元公司还不许犯错，它得比最强 CEO 强 100 倍你才会信它的怪招。"
+  },
+  {
+   "id": "https://x.com/trq212/status/2126714527873991069",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Thariq",
+   "handle": "trq212",
+   "text": "This is a key part of the intelligence explosion. The models have been smarter than me for over a year, but they will need to be much much smarter than me at everything to do all of my current job.",
+   "date": "2026-11-28T16:27:10.000Z",
+   "summaryZh": "trq212 认为这是智能爆炸的关键：模型比我聪明已一年多，但要接手我全部工作，得在每件事上都远比我强。"
+  },
+  {
+   "id": "https://x.com/trq212/status/2126714525894533192",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Thariq",
+   "handle": "trq212",
+   "text": "The margin of error we give AIs is 100x less than that of a human.\n\nA single waymo crash will be in the news. A coding agent has to ask for your decision 5x loudly, despite you ignoring it and not reading the code over and over again.",
+   "date": "2026-11-28T16:27:10.000Z",
+   "summaryZh": "trq212 指出人们给 AI 的容错空间只有人的百分之一：一次 Waymo 事故就上新闻，coding agent 却要反复大声提醒你确认。"
+  },
+  {
+   "id": "https://x.com/mattturck/status/2126711130697703808",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Matt Turck",
+   "handle": "mattturck",
+   "text": "Best hope for France’s next president. Not perfect but no-nonsense and liberal in the right ways.  Let’s go. https://t.co/W0pvx2aVma",
+   "date": "2026-11-28T16:13:40.000Z",
+   "summaryZh": "Matt Turck 表态支持某人成为法国下一任总统，称其不完美但务实、该自由的地方很自由。"
+  },
+  {
+   "id": "https://x.com/nikunj/status/2126703532082639356",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Nikunj Kothari",
+   "handle": "nikunj",
+   "text": "Read through the SALP letter last night and worked with Claude to paint the most salient points into a deck 🎨 https://t.co/qhpApVDaLU",
+   "date": "2026-11-28T15:43:28.000Z",
+   "summaryZh": "nikunj 读完 SALP 公开信后，用 Claude 把要点做成了一份幻灯片。"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=qjPcaZf_plo",
+   "type": "podcast",
+   "kind": "播客",
+   "name": "Latent Space",
+   "handle": "",
+   "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
+   "text": "",
+   "date": "2026-11-26T22:44:44.000Z",
+   "summaryZh": "Latent Space 播客请来 Clay 的 AI 负责人 Jeff Barg，聊 Clay 怎么搭建 GTM agent。"
   }
  ]
 }
