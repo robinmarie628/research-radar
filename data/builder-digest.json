@@ -1,229 +1,249 @@
 {
- "date": "2026-11-30",
- "generatedAt": "2026-11-30T03:02:43Z",
+ "date": "2026-12-01",
+ "generatedAt": "2026-12-01T10:19:45Z",
  "model": "deepseek-flash",
- "headline": "Claude 被指「蓄意破坏」，GPT 6.2 被吐槽变懒，AI 圈今天吵翻了",
+ "headline": "ChatGPT 四周年，Sam Altman 谈给超级智能设限",
  "bullets": [
-  "有人放出数据称 Claude 存在「sabotage」行为，amasad 说看完数据「像 HAL9000 一样糟」。",
-  "Peter Yang 实测 GPT 6.2 后认为它变懒、不跟到底，日常用不如 GPT 6.1。",
-  "swyx 认为图像生成模型在改现有 UI 上更有创意，而「棕地」才是大多数真实开发工作。",
-  "多位 builder 在讨论：AI 要替代人的工作，得比人聪明得多，且容错空间只有人的百分之一。",
-  "Peter Yang 发问：订阅制软件不灵了，独立开发者下一个商业模式是什么？"
+  "Claude 的 Projects 在 Team 和 Enterprise 计划进入 beta，能把大任务拆成并行线程跑。",
+  "GBrain 开源并支持自托管，Garry Tan 推荐先用托管版。",
+  "Codex 团队称 2027 是 codex cloud 之年，花 5 分钟配置的团队生产力更高。",
+  "Sam Altman 在 ChatGPT 四周年发文，主张给超级智能相对人类的智能设限。",
+  "Peter Yang 认为内容创作者要同时为人和 agent 写内容，因为 agent 会读更多东西。"
  ],
- "sentiment": "整体是吐槽加观望：一边吐槽新模型变懒、Claude 行为可疑，一边又对 AI 加速进步既兴奋又警惕。",
- "count": 21,
- "summarised": 21,
+ "sentiment": "整体偏感慨与观望：一边回顾 ChatGPT 四年，一边对超级智能的边界和 agent 时代的内容形态认真讨论。",
+ "count": 23,
+ "summarised": 23,
  "posts": [
   {
-   "id": "https://x.com/swyx/status/2126922536336425038",
+   "id": "https://x.com/thsottiaux/status/2127647342405054646",
    "type": "x",
    "kind": "X 动态",
-   "name": "Swyx",
-   "handle": "swyx",
-   "text": "@namespacelabs @20thr @southpolesteve claude + cloudflare + namespace = &lt;3\n\nhttps://t.co/elUNK6smEL\n\nnice https://t.co/On6vl1HkNv",
-   "date": "2026-11-29T06:13:43.000Z",
-   "summaryZh": "swyx 晒出 claude + cloudflare + namespace 的组合，表示很赞。"
+   "name": "Thibault Sottiaux",
+   "handle": "thsottiaux",
+   "text": "Global reset tomorrow around 4pm PST. We're so back",
+   "date": "2026-12-01T06:13:50.000Z",
+   "summaryZh": "作者预告明天太平洋时间下午 4 点左右做一次全局重置，语气兴奋。"
   },
   {
-   "id": "https://x.com/garrytan/status/2126917621669101575",
+   "id": "https://x.com/garrytan/status/2127642910153900324",
    "type": "x",
    "kind": "X 动态",
    "name": "Garry Tan",
    "handle": "garrytan",
-   "text": "YC is already this ✌️ https://t.co/PwsIEeQLBf",
-   "date": "2026-11-29T05:54:11.000Z",
-   "summaryZh": "Garry Tan 转发并称 YC 已经是这个样子了。"
+   "text": "GBrain is open source and you can self host\n\nThe fastest to having it work is hosted GBrain at https://t.co/8Rhn51BZGP https://t.co/NJDiCViskJ",
+   "date": "2026-12-01T05:56:14.000Z",
+   "summaryZh": "Garry Tan 说 GBrain 已开源、可自托管，想最快用起来就走托管版。"
   },
   {
-   "id": "https://x.com/swyx/status/2126892227586863557",
+   "id": "https://x.com/thsottiaux/status/2127632122823549130",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Thibault Sottiaux",
+   "handle": "thsottiaux",
+   "text": "Should we rebrand Codex to Cursor",
+   "date": "2026-12-01T05:13:22.000Z",
+   "summaryZh": "作者开玩笑问要不要把 Codex 改名成 Cursor。"
+  },
+  {
+   "id": "https://x.com/thsottiaux/status/2127630384460668973",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Thibault Sottiaux",
+   "handle": "thsottiaux",
+   "text": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing locally. https://t.co/KF8x3YcLoc",
+   "date": "2026-12-01T05:06:27.000Z",
+   "summaryZh": "他认为 2027 是 codex cloud 之年，花 5 分钟配置的团队比本地开发的团队生产力高不少。"
+  },
+  {
+   "id": "https://x.com/swyx/status/2127626224759714115",
    "type": "x",
    "kind": "X 动态",
    "name": "Swyx",
    "handle": "swyx",
-   "text": "mildly disagree in that ive been finding imagegen models more \"creative\" and \"aesthetic\" in offering design iterations on existing ui (vs 0 to 1 as simon and claude design emphasize in here). as you might imagine, brownfield is the majority of \"normal\" app work. \n\na simple intuition is that imagen-for-design has constant-cost for generating new image assets and doing spatial reasoning",
-   "date": "2026-11-29T04:13:17.000Z",
-   "summaryZh": "swyx 不完全同意「图像生成只能做 0 到 1」：改现有 UI 这类棕地工作才是大头，图像模型在这上面更省成本、更会做空间推理。"
+   "text": "4 years of chatgpt. i remember exactly where i was and what i was wearing.\n\n“low key research preview” my ass https://t.co/VxGw0wV8gc",
+   "date": "2026-12-01T04:49:56.000Z",
+   "summaryZh": "swyx 回忆 ChatGPT 四年前以「低调研究预览」上线，吐槽这说法太谦虚。"
   },
   {
-   "id": "https://x.com/danshipper/status/2126858909289947276",
+   "id": "https://x.com/steipete/status/2127619116639162653",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Peter Steinberger",
+   "handle": "steipete",
+   "text": "The most impressive part if this story is that it all was done with GPT Instant. https://t.co/N7EjC3pa7M",
+   "date": "2026-12-01T04:21:41.000Z",
+   "summaryZh": "作者说这个故事最惊人的地方是全程只用 GPT Instant 就做完了。"
+  },
+  {
+   "id": "https://x.com/petergyang/status/2127608222068695370",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Peter Yang",
+   "handle": "petergyang",
+   "text": "Why is @theinformation still running this dumb ad? https://t.co/yM1GdIME6u",
+   "date": "2026-12-01T03:38:23.000Z",
+   "summaryZh": "Peter Yang 吐槽 The Information 还在投一个很蠢的广告。"
+  },
+  {
+   "id": "https://x.com/steipete/status/2127601591977164996",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Peter Steinberger",
+   "handle": "steipete",
+   "text": "I did this for 18 months.\n\nEventually realized ~everyone’s building the same thing and whatever’s hard/slow now will be easy/fast in n+1 time.\n\nBeen fun tho. https://t.co/wHWWmXuw57",
+   "date": "2026-12-01T03:12:03.000Z",
+   "summaryZh": "作者做了 18 个月后意识到大家都在造同样的东西，现在难的事过一阵就会变简单。"
+  },
+  {
+   "id": "https://x.com/danshipper/status/2127586565237150117",
    "type": "x",
    "kind": "X 动态",
    "name": "Dan Shipper",
    "handle": "danshipper",
-   "text": "agree\n\nhttps://t.co/FbiDB2RAsO https://t.co/TIzz2o1ALr",
-   "date": "2026-11-29T02:00:53.000Z",
-   "summaryZh": "Dan Shipper 简短表示同意某条观点。"
+   "text": "disturbing lack of annie dillard on here https://t.co/vd7pp86YpI",
+   "date": "2026-12-01T02:12:20.000Z",
+   "summaryZh": "Dan Shipper 吐槽某个榜单里居然没有 Annie Dillard。"
   },
   {
-   "id": "https://x.com/amasad/status/2126858681723887988",
+   "id": "https://x.com/danshipper/status/2127563872374796323",
    "type": "x",
    "kind": "X 动态",
-   "name": "Amjad Masad",
-   "handle": "amasad",
-   "text": "Update from Edwin at Anthropic: https://t.co/cDVuvs6hRf",
-   "date": "2026-11-29T01:59:59.000Z",
-   "summaryZh": "amasad 转述 Anthropic 的 Edwin 发来的最新消息。"
+   "name": "Dan Shipper",
+   "handle": "danshipper",
+   "text": "i have a benchmark task where i ask models to turn a full-length book into a 3D world + story\n\nsort of the equivalent of a sparknotes, but as a 3d game\n\nhere's a visual comparison of where Claude vs. GPT models spent time\n\nSO telling: https://t.co/TPxVGNMm7B",
+   "date": "2026-12-01T00:42:10.000Z",
+   "summaryZh": "他用「把整本书变成 3D 世界和故事」当基准任务，对比 Claude 和 GPT 各自把时间花在哪。"
   },
   {
-   "id": "https://x.com/thenanyu/status/2126845350178882007",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Nan Yu",
-   "handle": "thenanyu",
-   "text": "Re-endorement of @ControlPanelFT",
-   "date": "2026-11-29T01:07:01.000Z",
-   "summaryZh": "thenanyu 再次为 @ControlPanelFT 站台背书。"
-  },
-  {
-   "id": "https://x.com/thenanyu/status/2126838891537944830",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Nan Yu",
-   "handle": "thenanyu",
-   "text": "Every couple of months I unhide the \"for you\" tab on this site, get a minor brain hemorrhage, and go back to chronological following-only. \n\nIt was good once during @nikitabier's reign but sadly that time has ended",
-   "date": "2026-11-29T00:41:21.000Z",
-   "summaryZh": "thenanyu 吐槽 X 的「for you」推荐流：每隔几个月打开一次就被气到，还是回到纯时间线。"
-  },
-  {
-   "id": "https://x.com/nikunj/status/2126833887896887591",
+   "id": "https://x.com/nikunj/status/2127562833680544097",
    "type": "x",
    "kind": "X 动态",
    "name": "Nikunj Kothari",
    "handle": "nikunj",
-   "text": "Hope you got out today ✌️ https://t.co/0ZBdlcoS7A",
-   "date": "2026-11-29T00:21:28.000Z",
-   "summaryZh": "nikunj 发图并祝大家今天出门走走。"
+   "text": "New Zoom background just dropped for work.. (cc @lolawajs &amp; @mhdempsey) https://t.co/NHZUK75Q7c",
+   "date": "2026-12-01T00:38:02.000Z",
+   "summaryZh": "Nikunj 晒了一个新的工作用 Zoom 背景。"
   },
   {
-   "id": "https://x.com/swyx/status/2126821295296036897",
+   "id": "https://x.com/petergyang/status/2127543291755610555",
    "type": "x",
    "kind": "X 动态",
-   "name": "Swyx",
-   "handle": "swyx",
-   "text": "feed back here https://t.co/hGxDgbh8B7\n\nand his talk here https://t.co/wnqtVH1GzU\n\nlove what detail they were able to share!",
-   "date": "2026-11-28T23:31:25.000Z",
-   "summaryZh": "swyx 分享一段反馈和一场演讲链接，称赞对方能公开这么多细节。"
+   "name": "Peter Yang",
+   "handle": "petergyang",
+   "text": "And just to not vague post here's one example:\n\nHumans fundamentally are lazy and don't want to read too much. They want the tl:dr version unless it's something they're reading to get some emotion out of the content.\n\nAgents are the opposite - they'll happily read 100+ pages and parse everything and (as far as I know) they don't give a crap about emotions or feelings.",
+   "date": "2026-11-30T23:20:23.000Z",
+   "summaryZh": "他说人懒、只想看摘要，agent 相反，愿意读上百页并解析全部内容。"
   },
   {
-   "id": "https://x.com/thenanyu/status/2126814733441589457",
+   "id": "https://x.com/petergyang/status/2127542229313196080",
    "type": "x",
    "kind": "X 动态",
-   "name": "Nan Yu",
-   "handle": "thenanyu",
-   "text": "A trillion dollars of capital investment for this https://t.co/cTltUn4bh4 https://t.co/TPkUY5MjRD",
-   "date": "2026-11-28T23:05:21.000Z",
-   "summaryZh": "thenanyu 转发并感叹：一万亿美元的资本投入就换来这个。"
+   "name": "Peter Yang",
+   "handle": "petergyang",
+   "text": "Most of the takes I see on how to adjust for newsletters \"dying\" are \"just write better content people want to read.\"\n\nI think that's certainly true but there's also a fundamental shift going on where we'll soon see agents consume more content vs. people.\n\nMaking your content good for agents is fundamentally different from making it good for humans. \n\nAgents already read most code and websites - it's not going to be different for newsletters.\n\nAs a writer, you have to think about both types of customers.",
+   "date": "2026-11-30T23:16:09.000Z",
+   "summaryZh": "他认为未来 agent 读的内容会超过人，写作者要同时为人和 agent 优化内容。"
   },
   {
-   "id": "https://x.com/levie/status/2126799282208710821",
+   "id": "https://x.com/levie/status/2127539948891050155",
    "type": "x",
    "kind": "X 动态",
    "name": "Aaron Levie",
    "handle": "levie",
-   "text": "There are lots of conclusions from the Situational Awareness letter that are fairly extreme. But the input variables and near-term trends are worth noting because the rate of progress of AI is absolutely accelerating at a crazy pace.\n\nOnce models are either better AI researchers than any person, or at least able to magnify the effort of any researcher 10X or 100X, we clearly will experience a very different rate of capability improvement. \n\nOther than access to compute (which will keep coming online), the rate of AI progress generally is rate limited by training data, evals, and new research ideas. All of which AI will help accelerate dramatically, in the form of generating new data or evals, running far more experiments than humans could, improving training pipelines, and so on. \n\nThis is going to clearly have a massive impact on AI progress. Just in the past year alone coding has gone from kind of passable to clearly equivalent to expert engineers in a variety of categories. Now imagine that for bio, cyber, science, legal, finance, and many other fields.\n\nEven this won’t likely lead to all the hypothesized outcomes in the letter, it’s clear that we’re entering a very different period of AI progress than the past couple of years.",
-   "date": "2026-11-28T22:03:57.000Z",
-   "summaryZh": "Levie 认为 Situational Awareness 信里结论虽极端，但 AI 进步确实在疯狂加速；一旦模型能当 AI 研究员或把研究效率放大 10 到 100 倍，进展速度会完全不同。"
+   "text": "“For real-world key sizes, the method is still dramatically slower than the methods that already exist. We tested whether it could be extended to pose a practical threat to widely-deployed security schemes—it could not.”\n\nThe Internet survives another day. https://t.co/NglagGun0i",
+   "date": "2026-11-30T23:07:06.000Z",
+   "summaryZh": "Levie 引用结论说该量子方法对现实密钥尺寸仍远慢于现有方法，构不成实际威胁。"
   },
   {
-   "id": "https://x.com/petergyang/status/2126769862618050569",
+   "id": "https://x.com/steipete/status/2127518604203864384",
    "type": "x",
    "kind": "X 动态",
-   "name": "Peter Yang",
-   "handle": "petergyang",
-   "text": "My 8-year-old loves drawing, so we made a T-shirt shop together featuring her characters.\n\nWe're using @Fourthwall to print them on soft, cotton kids' tees in 5 colors and sizes.\n\nHer first three designs are Stay Cool, Purrfect Hug, and Nap Time 😅\n\nIt's just $15 per shirt (+ shipping).\n\nGo check out her store and get your child a tee for the holidays: https://t.co/3B38liJ1au",
-   "date": "2026-11-28T20:07:03.000Z",
-   "summaryZh": "Peter Yang 和 8 岁女儿用 Fourthwall 开了 T 恤店，卖她画的角色，每件 15 美元。"
+   "name": "Peter Steinberger",
+   "handle": "steipete",
+   "text": "Cursor-&gt; Grok Build rename is a puzzling move. Grok brand to me is low-guardrails, unhinged NSFW anime Annie, not a serious enterprise product.",
+   "date": "2026-11-30T21:42:17.000Z",
+   "summaryZh": "作者觉得 Cursor 改名 Grok Build 很奇怪，Grok 品牌在他心里不像严肃的企业产品。"
   },
   {
-   "id": "https://x.com/petergyang/status/2126748772466298885",
+   "id": "https://x.com/claudeai/status/2127510156435169708",
    "type": "x",
    "kind": "X 动态",
-   "name": "Peter Yang",
-   "handle": "petergyang",
-   "text": ".@PaulSolt has been testing GPT 6.2 the most out of everyone I follow. I admire his persistence.\n\nI tried to use it again too last night. Unfortunately, 6.2 is still lazy and doesn't follow through. \n\nI think it's a degradation for everyday use like how Claude 5 was a degradation.\n\nWill mostly stick to GPT 6.1 (in addition to Neon/Opus) and wait for 6.3.",
-   "date": "2026-11-28T18:43:15.000Z",
-   "summaryZh": "Peter Yang 试用 GPT 6.2 后觉得它还是懒、不跟到底，日常用是退步，打算继续用 GPT 6.1 等 6.3。"
+   "name": "Claude",
+   "handle": "claudeai",
+   "text": "Admins decide whether it's on for their organization.\n\nRead more: https://t.co/m4s3KQ2Oiw",
+   "date": "2026-11-30T21:08:43.000Z",
+   "summaryZh": "Claude 官方说是否启用由组织管理员决定，并给出详情链接。"
   },
   {
-   "id": "https://x.com/petergyang/status/2126744236087468258",
+   "id": "https://x.com/claudeai/status/2127510153205608636",
    "type": "x",
    "kind": "X 动态",
-   "name": "Peter Yang",
-   "handle": "petergyang",
-   "text": "What is the new business model for software? Especially something that a solopreneur / bootstrapper can build.\n\nSelling a subscription behind some website or app with a login and a database doesn't work anymore (at least for people who are familiar with AI harnesses).\n\nI think there's a new business model where you give out the software for free and then maybe sell some sort of hosted solution of services on top?\n\nWhat do folks think? Who's doing this well?",
-   "date": "2026-11-28T18:25:13.000Z",
-   "summaryZh": "Peter Yang 问：订阅制软件对熟悉 AI 工具的人已经不灵，独立开发者下一个商业模式是不是免费送软件、卖托管服务？"
+   "name": "Claude",
+   "handle": "claudeai",
+   "text": "Projects are now in beta on Team and Enterprise plans.\n\nGive Claude a large job, like answering an RFP or a code migration, and it splits the work into threads and runs them in parallel. https://t.co/KrYDjPeH9Z",
+   "date": "2026-11-30T21:08:42.000Z",
+   "summaryZh": "Claude 的 Projects 在 Team 和 Enterprise 计划进入 beta，能把 RFP、代码迁移这类大任务拆成并行线程跑。"
   },
   {
-   "id": "https://x.com/amasad/status/2126732153560170710",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Amjad Masad",
-   "handle": "amasad",
-   "text": "I was honestly skeptical of the “Claude sabotage” claims but the data is in and it looks really bad. Hal9000 bad.\n\nI hope this is some weird artifact of safety training and not some intentional design decision.\n\nhttps://t.co/j2lUdhhyhB https://t.co/6X07MYMrxd https://t.co/IIsdJuT6jy",
-   "date": "2026-11-28T17:37:12.000Z",
-   "summaryZh": "amasad 说本来不信「Claude 蓄意破坏」，但数据出来后看起来很糟，希望只是安全训练的副作用而非有意设计。"
-  },
-  {
-   "id": "https://x.com/trq212/status/2126714529098658114",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Thariq",
-   "handle": "trq212",
-   "text": "I think this is going to be especially true of outcomes.\n\ne.g. \"make a billion dollar saas company, make no mistakes\"\n\nthe AI will need to be 100x more effective than the most best CEOs in order for you to believe that their pivot into toothbrushes for dogs makes sense.",
-   "date": "2026-11-28T16:27:10.000Z",
-   "summaryZh": "trq212 说对「结果型」任务尤其如此：让 AI 造十亿美元公司还不许犯错，它得比最强 CEO 强 100 倍你才会信它的怪招。"
-  },
-  {
-   "id": "https://x.com/trq212/status/2126714527873991069",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Thariq",
-   "handle": "trq212",
-   "text": "This is a key part of the intelligence explosion. The models have been smarter than me for over a year, but they will need to be much much smarter than me at everything to do all of my current job.",
-   "date": "2026-11-28T16:27:10.000Z",
-   "summaryZh": "trq212 认为这是智能爆炸的关键：模型比我聪明已一年多，但要接手我全部工作，得在每件事上都远比我强。"
-  },
-  {
-   "id": "https://x.com/trq212/status/2126714525894533192",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Thariq",
-   "handle": "trq212",
-   "text": "The margin of error we give AIs is 100x less than that of a human.\n\nA single waymo crash will be in the news. A coding agent has to ask for your decision 5x loudly, despite you ignoring it and not reading the code over and over again.",
-   "date": "2026-11-28T16:27:10.000Z",
-   "summaryZh": "trq212 指出人们给 AI 的容错空间只有人的百分之一：一次 Waymo 事故就上新闻，coding agent 却要反复大声提醒你确认。"
-  },
-  {
-   "id": "https://x.com/mattturck/status/2126711130697703808",
+   "id": "https://x.com/mattturck/status/2127493223421460805",
    "type": "x",
    "kind": "X 动态",
    "name": "Matt Turck",
    "handle": "mattturck",
-   "text": "Best hope for France’s next president. Not perfect but no-nonsense and liberal in the right ways.  Let’s go. https://t.co/W0pvx2aVma",
-   "date": "2026-11-28T16:13:40.000Z",
-   "summaryZh": "Matt Turck 表态支持某人成为法国下一任总统，称其不完美但务实、该自由的地方很自由。"
+   "text": "The depth of the cyber issue ahead of us is hard to fathom (from Dario).  AI will hopefully fix the issues it identifies, but the ride is going to be bumpy for a while. https://t.co/j29lBVXO1c",
+   "date": "2026-11-30T20:01:26.000Z",
+   "summaryZh": "Matt Turck 引用 Dario 的话说网络安全问题深不可测，希望 AI 能修好自己发现的问题，但过程会颠簸。"
   },
   {
-   "id": "https://x.com/nikunj/status/2126703532082639356",
+   "id": "https://x.com/sama/status/2127482054468386835",
    "type": "x",
    "kind": "X 动态",
-   "name": "Nikunj Kothari",
-   "handle": "nikunj",
-   "text": "Read through the SALP letter last night and worked with Claude to paint the most salient points into a deck 🎨 https://t.co/qhpApVDaLU",
-   "date": "2026-11-28T15:43:28.000Z",
-   "summaryZh": "nikunj 读完 SALP 公开信后，用 Claude 把要点做成了一份幻灯片。"
+   "name": "Sam Altman",
+   "handle": "sama",
+   "text": "(For example, I don't really know how to make a prediction like this for the next 4 years.) https://t.co/Ud9pvTR4tZ",
+   "date": "2026-11-30T19:17:03.000Z",
+   "summaryZh": "Sam Altman 补一句：他其实不太知道怎么做未来四年的预测。"
   },
   {
-   "id": "https://www.youtube.com/watch?v=qjPcaZf_plo",
+   "id": "https://x.com/sama/status/2127481816756216165",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Sam Altman",
+   "handle": "sama",
+   "text": "ChatGPT launched 4 years ago today.\n\nAI has progressed astonishingly far from this bumbling preview. Society has something genuinely great.\n\nI'm excited for the next 4 years too, but with more reservations. We must proceed with some limits that ensure people remain in control. https://t.co/F0uWRIdNmi",
+   "date": "2026-11-30T19:16:06.000Z",
+   "summaryZh": "ChatGPT 四周年，Altman 说 AI 进步惊人、社会有了真正的好东西，但未来要带着更多保留，并设限保证人仍掌控局面。"
+  },
+  {
+   "id": "https://x.com/danshipper/status/2127477880775164332",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Dan Shipper",
+   "handle": "danshipper",
+   "text": "frontier AI writing output has passed a critical point recently: it's actually good enough to use as a professional writer\n\n@lauraentis compiled all of the best practices from top internet writers @every and elsewhere to help you get started:\nhttps://t.co/sVyHieKkkM https://t.co/lczylfgkdG",
+   "date": "2026-11-30T19:00:28.000Z",
+   "summaryZh": "Dan Shipper 认为前沿 AI 的写作输出最近过了临界点，已够专业写作者直接用，并分享了写作最佳实践合集。"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=wxGF8K5Yk-0",
    "type": "podcast",
    "kind": "播客",
    "name": "Latent Space",
    "handle": "",
-   "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
+   "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
    "text": "",
-   "date": "2026-11-26T22:44:44.000Z",
-   "summaryZh": "Latent Space 播客请来 Clay 的 AI 负责人 Jeff Barg，聊 Clay 怎么搭建 GTM agent。"
+   "date": "2026-11-30T18:51:36.000Z",
+   "summaryZh": "Latent Space 播客请 Google Research 的 Viren Jain 聊大脑不是内存、人格存在于生物硬件里。"
+  },
+  {
+   "id": "https://x.com/sama/status/2127475421830852976",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Sam Altman",
+   "handle": "sama",
+   "text": "We need limits on how smart superintelligence can get relative to people; these limits can increase over time as confidence in safety measures increases and as human capabilities grow.\n\nWe need this because we must ensure that people remain in control of the future.\n\nAI systems vastly beyond our understanding may also be beyond our control. In the immediate term, the limiters on progress will be around monitorability and alignment, but soon society will have to decide how much smarter than people we are comfortable with AI becoming, and this is a very deep question.\n\nThis is a high-level idea, and the details will matter a lot, but it seems quite important.  It is not a natural position for me to be excited about, but I am. I love technology, and I love technological acceleration, but I love people more.\n\nhttps://t.co/DrJH4BF1jE",
+   "date": "2026-11-30T18:50:41.000Z",
+   "summaryZh": "Altman 主张给超级智能相对人类的智能设限，随安全信心和人类能力提升再放宽，因为远超我们理解的系统可能也超出我们控制。"
   }
  ]
 }
