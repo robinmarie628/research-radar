@@ -1,349 +1,289 @@
 {
- "date": "2026-12-02",
- "generatedAt": "2026-12-02T17:08:56Z",
+ "date": "2026-12-03",
+ "generatedAt": "2026-12-03T21:17:05Z",
  "model": "deepseek-flash",
- "headline": "Gemini 4 让 Google 重回前沿，Gemini Neon 被夸成最强性能工程师",
+ "headline": "Claude 可进企业自建机房，Gemini 免费任务扩展到 184 国",
  "bullets": [
-  "Latent Space 播客聊 Gemini 4 后训练，Google DeepMind 被认为重回前沿。",
-  "Gemini Neon 被 builder 称为见过最强的性能工程师，200 美元/月基本不限量。",
-  "OpenAI 模型在浏览器/电脑操作上仍被公认最强，Codex 被用来订酒店餐厅。",
-  "有人提醒跑代码安全扫描，结果可能让人立刻把安全提到公司第一优先级。",
-  "builder 反复讨论：给 agent 写的不再是具体指令，而是产品哲学和核心想法。"
+  "Claude 通过 AWS AI Factories 支持本地部署，提示和输出都留在客户自己的数据中心。",
+  "Gemini 免费任务功能在 15 天内从 6 个国家扩到 184 个，欧洲还在排队。",
+  "ChatGPT 的 Dots 功能向 Plus 用户和欧盟开放，App 也重新设计。",
+  "Vercel 给 MCP 加了 AI Gateway 工具，coding agent 连上后能直接生成图片。",
+  "Builder 们反复聊两件事：读模型 trace 找 alpha，以及内部模型比公开模型强是否公平。"
  ],
- "sentiment": "整体偏兴奋，主要对 Gemini 4 和 Gemini Neon 的能力提升；同时有人吐槽 CUA 还不如 Codex，也有人对 X 上大号变广告号感到无奈。",
- "count": 33,
- "summarised": 33,
+ "sentiment": "整体偏兴奋，主要对 Claude 本地部署、Gemini 大范围免费开放这类产品落地动作感到乐观，同时也在认真讨论 AI 安全和公平性问题。",
+ "count": 27,
+ "summarised": 27,
  "posts": [
   {
-   "id": "https://x.com/zarazhangrui/status/2128000475371102678",
+   "id": "https://x.com/swyx/status/2128377580181233756",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Swyx",
+   "handle": "swyx",
+   "text": "presenting: the future CEO of Microsoft https://t.co/sjH3tDyR5d",
+   "date": "2026-12-03T06:35:33.000Z",
+   "summaryZh": "swyx 发图调侃，说这是微软未来的 CEO。"
+  },
+  {
+   "id": "https://x.com/nikunj/status/2128367939468587512",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Nikunj Kothari",
+   "handle": "nikunj",
+   "text": "e/acc has cooked ecc 🙈 https://t.co/5k6ZkVkLlD",
+   "date": "2026-12-03T05:57:14.000Z",
+   "summaryZh": "nikunj 用 e/acc 梗吐槽 ecc，语气是开玩笑。"
+  },
+  {
+   "id": "https://x.com/zarazhangrui/status/2128364360297005093",
    "type": "x",
    "kind": "X 动态",
    "name": "Zara Zhang",
    "handle": "zarazhangrui",
-   "text": "Any suggestions for cafes in SF that I can book out for a popup event (~30 ppl) on a weekend?? 🙏🏻",
-   "date": "2026-12-02T05:37:04.000Z",
-   "summaryZh": "作者在问旧金山有没有周末能包场办约 30 人快闪活动的咖啡馆。"
+   "text": "A quiz to find out your taste: which design era should you live in? https://t.co/AwpXamPwvj",
+   "date": "2026-12-03T05:43:01.000Z",
+   "summaryZh": "zarazhangrui 分享一个小测试，测你适合活在哪个设计年代。"
   },
   {
-   "id": "https://x.com/petergyang/status/2127991805526634948",
+   "id": "https://x.com/petergyang/status/2128338342727360672",
    "type": "x",
    "kind": "X 动态",
    "name": "Peter Yang",
    "handle": "petergyang",
-   "text": "I think @OpenAI's  models are still the best at browser / computer use and if you think about all the random online forms, busywork, and BS we have to deal with when interacting with legacy websites it's a very important use case for 99% of the population.\n\nTrying to book some hotels and restaurants for an upcoming Japan trip and Codex has been a lifesaver.\n\nI'll be really curious to understand how they made browser use so good or how do you train a model to become good at this.",
-   "date": "2026-12-02T05:02:37.000Z",
-   "summaryZh": "他认为 OpenAI 模型在浏览器/电脑操作上仍最强，Codex 帮他订日本行程的酒店餐厅，是普通人的重要场景。"
+   "text": "Grade 3 US public school math:\n\n281 + 115 = ?\n\nGrade 3 Russian math:\n\nWhat the sum of all the two-digit odd numbers?\n\nRussians don’t mess around.",
+   "date": "2026-12-03T03:59:38.000Z",
+   "summaryZh": "petergyang 对比美俄三年级数学题，感叹俄罗斯数学教育真狠。"
   },
   {
-   "id": "https://x.com/thsottiaux/status/2127987172976529572",
+   "id": "https://x.com/petergyang/status/2128332484366750082",
    "type": "x",
    "kind": "X 动态",
-   "name": "Thibault Sottiaux",
-   "handle": "thsottiaux",
-   "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility. https://t.co/YlY499vyGJ",
-   "date": "2026-12-02T04:44:12.000Z",
-   "summaryZh": "作者说某件事传播久了点但已完成，明天再重置，只承诺当天结束前、不给具体时间。"
+   "name": "Peter Yang",
+   "handle": "petergyang",
+   "text": "@asha_shar let me interview you :)",
+   "date": "2026-12-03T03:36:21.000Z",
+   "summaryZh": "petergyang 对 asha_shar 说想采访她。"
   },
   {
-   "id": "https://x.com/steipete/status/2127986497282580686",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Peter Steinberger",
-   "handle": "steipete",
-   "text": "\"Imagine how much more powerful these calls for regulation would be if they came jointly from Anthropic, OpenAI, and Google. This is what I wish the labs were working towards. We can’t afford to spend the next few months playing memetic jiu-jitsu through public essays while the relationships between the labs continue to deteriorate.\" https://t.co/YdPb5T61iH",
-   "date": "2026-12-02T04:41:31.000Z",
-   "summaryZh": "他引用观点：如果 Anthropic、OpenAI、Google 联合呼吁监管会更有力，希望实验室别互相内耗。"
-  },
-  {
-   "id": "https://x.com/steipete/status/2127983650272919662",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Peter Steinberger",
-   "handle": "steipete",
-   "text": "\"Imagine what computing would look like if every software manufacturer possessed an unrestricted veto over independent compatibility software.\" https://t.co/z0coumfZHl",
-   "date": "2026-12-02T04:30:12.000Z",
-   "summaryZh": "他引用一个反问：若每家软件商都能一票否决独立兼容软件，计算世界会变成什么样。"
-  },
-  {
-   "id": "https://x.com/steipete/status/2127976238937784585",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Peter Steinberger",
-   "handle": "steipete",
-   "text": "I love how codex still talks about \"handwritten code\" 😅",
-   "date": "2026-12-02T04:00:45.000Z",
-   "summaryZh": "他觉得好笑：Codex 现在还在说“手写代码”这个词。"
-  },
-  {
-   "id": "https://x.com/levie/status/2127974157589860732",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Aaron Levie",
-   "handle": "levie",
-   "text": "We just announced our Q3 earnings at Box, coming in at $333 million in revenue for the quarter, reaching $1.7 billion in RPO, and guiding to $1.3 billion in revenue for the year. Huge thanks to all our customers, partners, and Boxers for these results!\n\nWhat’s clear is that AI is going to transform the majority of work in the future across every industry, including legal, finance, manufacturing, life sciences, and more.\n\nDue to the model progress that we have seen over the past year, AI agents today are far better at reasoning, using computers, generating code on the fly to solve problems, and have been trained on a greater array of vertical domain expertise. And the rate of improvement is only accelerating as we've seen recent examples of recursive self-improvement showing up in AI labs, all but guaranteeing that this progress sustains. \n\nThis means that we increasingly can deploy AI agents at harder and harder problems inside of enterprises. We're moving from an era where we just chat back and forth with AI assistants to get a quick answer, to now, an era where we can deploy agents at any kind of problem in an organization.\n\nWe’ll have agent swarms targeting complex goals, and agents deployed in the background of almost every business process in an enterprise, reviewing every piece of data, conversation, document, and code to help inform better decisions, advance research, drive insights, reduce risks, or automate processes.\n\nFor agents to be effective, they need secure access to the information inside of an enterprise. A company's unique product roadmap, financial decisions that were made in a planning process, contractual terms that they signed with clients, research breakthroughs that are happening somewhere in the organization, and all of the other elements that are living inside of our enterprise data. Critically, a large portion of that information lives inside of our unstructured data, which represents 90% of the corporate data.\n\nAt Box, we're building the platform to help enterprises manage, secure, govern, and work with all of their content, connected to all their agents. And we’ve been aggressively building out the next generation of capabilities to extract insights from content, automate content-centric workflows with agents, connect content to any external AI agent, and protect data in a world where this information is accessed by vastly more agents than people.\n\nIn the early days of Box, we believed that enterprise content would be some of the most valuable data in organizations, and that we needed all new ways to work with it. It’s the core way we build products, close deals, make movies, launch marketing campaigns, onboard customers, drive supply chains, and more. But our ability to get value out of this data was always limited by a person’s ability to create, edit, and consume this information.\n\nAgents change this forever. Now, we can finally process and work through this information at machine speed, and it's clear agents will process and create 100X more data than people ever did. We’re incredibly excited about building for this future, and enabling enterprises to tap into all of this unstructured data in new ways.",
-   "date": "2026-12-02T03:52:29.000Z",
-   "summaryZh": "Box 公布 Q3 营收 3.33 亿美元、全年指引 13 亿美元，Levie 说 AI agent 推理和用电脑能力进步飞快，会改造各行业工作。"
-  },
-  {
-   "id": "https://x.com/rauchg/status/2127953419788865985",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Guillermo Rauch",
-   "handle": "rauchg",
-   "text": "PSA: You should run this in your code bases. You will most likely be shocked about what it reveals, and you will immediately make security the top priority for your company https://t.co/z1RoSVqoNk",
-   "date": "2026-12-02T02:30:05.000Z",
-   "summaryZh": "他提醒大家在代码库里跑某个检查，结果大概率让人震惊，并立刻把安全列为公司头等大事。"
-  },
-  {
-   "id": "https://x.com/ryolu_/status/2127942659813900297",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Ryo Lu",
-   "handle": "ryolu_",
-   "text": "https://t.co/90A80t2Kcy",
-   "date": "2026-12-02T01:47:20.000Z",
-   "summaryZh": "这条只有链接，没有文字说明。"
-  },
-  {
-   "id": "https://x.com/ryolu_/status/2127942629627404612",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Ryo Lu",
-   "handle": "ryolu_",
-   "text": "software as a medium\n\nevery feature we ship becomes obsolete. versions get replaced in days. rewrites happen in weeks. even the name on the icon eventually changes.\n\nbut the ideas stay.\n\na way of organizing information. a gesture that becomes second nature. a new relationship between a person and a computer. these things outlive the software that introduced them. they become part of how we think, what we expect, and what we can imagine making next.\n\nsoftware is a kind of mind virus. a bundle of concepts stitched together, compiled into code, and distributed to the world. the code gets it onto your computer. using it gets it into your mind.\n\ni used to hate when people copied my work. it felt like someone was stealing something in my mind. now it feels good to see an idea somewhere else, especially when someone has taken it somewhere i never would have. the original product can disappear, but something of it is still alive.\n\nsoftware evolves through this kind of inheritance. borrowing, mutation, recombination. an idea finds a new context, meets another idea, becomes something neither creator anticipated.\n\npushing the boundaries of software takes more than reproducing what already exists. it takes exploration. but that doesn't mean the old ideas were wrong. often they need fresh blood, new skin, a different relationship with the world we live in now. something that was impossible, inaccessible, or simply overlooked can suddenly have a place.\n\nthe work is knowing what to carry forward and having the imagination to discover what it could become.\n\nthis is why i think software belongs as much to the humanities as to engineering. science helps us understand what is possible. engineering helps us make it work. neither alone tells us what is worth making, or what kind of life it invites us to live.\n\ni want to approach software like writing a play or composing a score that plays on forever. something people can inhabit, interpret, and carry forward. something that leaves room for performances its author will never see.\n\nthe version we ship is temporary. the medium is how an idea keeps finding new life in other people's hands.",
-   "date": "2026-12-02T01:47:12.000Z",
-   "summaryZh": "他认为软件功能很快过时，但背后的想法会留下来，成为人思考方式的一部分；现在看到别人借鉴自己的想法反而开心。"
-  },
-  {
-   "id": "https://x.com/amasad/status/2127942418897191188",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Amjad Masad",
-   "handle": "amasad",
-   "text": "Amazon is the most China-coded US tech company. Diffusion above all else, relentless cost optimization, and monetization through infrastructure.\n\nGetting into the open-weight model game makes perfect sense. https://t.co/Qyg3pmSOsK",
-   "date": "2026-12-02T01:46:22.000Z",
-   "summaryZh": "他说亚马逊是最像中国公司的美国科技公司：扩散优先、极致压成本、靠基础设施赚钱，做开放权重模型很合理。"
-  },
-  {
-   "id": "https://x.com/ryolu_/status/2127930953708585082",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Ryo Lu",
-   "handle": "ryolu_",
-   "text": "life in taipei has been great 😌 https://t.co/vyrrRkH33s",
-   "date": "2026-12-02T01:00:49.000Z",
-   "summaryZh": "作者说在台北生活很舒服。"
-  },
-  {
-   "id": "https://x.com/mattturck/status/2127927515377455187",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Matt Turck",
-   "handle": "mattturck",
-   "text": "How is Quiet Capital not the lead in investor in this https://t.co/bzCJXSI85R",
-   "date": "2026-12-02T00:47:09.000Z",
-   "summaryZh": "他调侃 Quiet Capital 怎么没在这笔投资里领投。"
-  },
-  {
-   "id": "https://x.com/garrytan/status/2127922763222622336",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Garry Tan",
-   "handle": "garrytan",
-   "text": "I coined the term Little Tech in 2022 and it's more important now than ever that we keep innovation and new startups *possible* \n\nHow? Fair access to: \nfrontier models\napp stores\nad networks\nsearch engines\nagent recommendations https://t.co/h4CW3zdewo",
-   "date": "2026-12-02T00:28:16.000Z",
-   "summaryZh": "他重申 2022 年提的 Little Tech 概念，认为小公司要能公平拿到前沿模型、应用商店、广告网络、搜索和 agent 推荐。"
-  },
-  {
-   "id": "https://x.com/garrytan/status/2127914981224312908",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Garry Tan",
-   "handle": "garrytan",
-   "text": "People are talking about @AsideAI https://t.co/BTGQ3mJ3MH",
-   "date": "2026-12-01T23:57:20.000Z",
-   "summaryZh": "他说大家在讨论 AsideAI。"
-  },
-  {
-   "id": "https://x.com/garrytan/status/2127914838685061517",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Garry Tan",
-   "handle": "garrytan",
-   "text": "Gemini Neon is A+++ https://t.co/r5hfNijdg4",
-   "date": "2026-12-01T23:56:46.000Z",
-   "summaryZh": "他给 Gemini Neon 打了 A+++ 的高分。"
-  },
-  {
-   "id": "https://x.com/amasad/status/2127913287253942485",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Amjad Masad",
-   "handle": "amasad",
-   "text": "United at last https://t.co/sHOZlwIibQ",
-   "date": "2026-12-01T23:50:37.000Z",
-   "summaryZh": "他发图配文“终于联合了”，没有更多说明。"
-  },
-  {
-   "id": "https://x.com/nikunj/status/2127908909394616538",
+   "id": "https://x.com/nikunj/status/2128331561821184437",
    "type": "x",
    "kind": "X 动态",
    "name": "Nikunj Kothari",
    "handle": "nikunj",
-   "text": "https://t.co/vUnefjz6Qm",
-   "date": "2026-12-01T23:33:13.000Z",
-   "summaryZh": "这条只有链接，没有文字说明。"
+   "text": "Tip for founders: you should ask your VC this before they invest. \n\nAlso, I really still can’t believe people don’t read their traces. \n\nThere’s so much alpha still in reading traces and the raw reasoning especially of open source models 😅 https://t.co/SN8HfjCv4i",
+   "date": "2026-12-03T03:32:41.000Z",
+   "summaryZh": "nikunj 建议创始人投资前先问 VC 一个问题，并强调读 trace 和开源模型原始推理里还有很多 alpha。"
   },
   {
-   "id": "https://x.com/rauchg/status/2127907745345229302",
+   "id": "https://x.com/steipete/status/2128313928493195622",
    "type": "x",
    "kind": "X 动态",
-   "name": "Guillermo Rauch",
-   "handle": "rauchg",
-   "text": "https://t.co/iqlDKI94CM",
-   "date": "2026-12-01T23:28:35.000Z",
-   "summaryZh": "这条只有链接，没有文字说明。"
+   "name": "Peter Steinberger",
+   "handle": "steipete",
+   "text": "nature is healing https://t.co/NEeBuiy5ni",
+   "date": "2026-12-03T02:22:37.000Z",
+   "summaryZh": "steipete 发图配文「自然在愈合」，表达一种回归正常的感慨。"
   },
   {
-   "id": "https://x.com/petergyang/status/2127889697485750625",
+   "id": "https://x.com/garrytan/status/2128313838764544295",
    "type": "x",
    "kind": "X 动态",
-   "name": "Peter Yang",
-   "handle": "petergyang",
-   "text": "This is very true you can tell every corner of GTA 6 was handcrafted by someone who cares. \n\nKind of the opposite of using AI to generate slop city. \n\nTwo favorite moments so far are endings of chapter 1 and 3. https://t.co/Ag8XeonD7r",
-   "date": "2026-12-01T22:16:52.000Z",
-   "summaryZh": "他夸 GTA 6 每个角落都是人手工做的，和用 AI 生成的城市形成对比，最喜欢第一章和第三章的结尾。"
+   "name": "Garry Tan",
+   "handle": "garrytan",
+   "text": "How many people who were on the Forbes Midas List top 10 could also be on the GitHub top 10 open source contributors of the month?\n\nThanks for using gstack :-) https://t.co/KF6qm1CjXd",
+   "date": "2026-12-03T02:22:15.000Z",
+   "summaryZh": "garrytan 问 Forbes Midas 前十有几人能进 GitHub 月度开源贡献前十，并感谢大家用 gstack。"
   },
   {
-   "id": "https://x.com/swyx/status/2127886875285463080",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Swyx",
-   "handle": "swyx",
-   "text": "reasons why your app is slow\n\nAcross full-stack AI/media apps (especially edge/serverless ones like this), performance issues almost always fall into **8 recurring patterns**:\n\n### 1. Over-eager code splitting (\"click-time waterfalls\")\n- **Symptom:** Tiny dialogs or tabs (`4–10 KB`) wrapped in `React.lazy` with no preloading show a spinner on click. Worse, if the chunk imports CSS, the bundler gates JS evaluation on CSS load — turning a click into a multi-step network waterfall.\n- **Rule of thumb:** Only lazy-load genuinely heavy routes/libraries (editors, charts, PDF/canvas engines), and preload them on hover/focus. Bundle small interactive dialogs statically.\n\n### 2. Auth & DB middleware taxing every byte\n- **Symptom:** Putting Worker auth (`run_worker_first`), crypto JWT verification, and a DB lookup in front of every JS chunk, image, and MP4 `206 Range` scrub chunk multiplies latency 50× on media-heavy screens.\n- **Rule of thumb:** Cache verified JWT claims briefly in-isolate (clamped to `exp`), cache immutable `id → storageKey` lookups in an in-isolate LRU, and push static hashed assets to immutable browser caching.\n\n### 3. Treating immutable media as mutable\n- **Symptom:** Defaulting to `private, no-cache` out of security caution forces `304` revalidations on every reload, scroll, and video seek.\n- **Rule of thumb:** Separate *privacy* (`private`, `Vary: Cookie` — never shared-CDN cached) from *freshness* (`max-age=..., immutable` on completed outputs and `?v=<rev>` versioned URLs).\n\n### 4. Startup fan-out & accidental reactive polling loops\n- **Symptom:** Mounting a page fires 6–10 independent `useEffect` calls; active-item polling re-fetches entire list endpoints instead of just the active ID; derived hooks (like a badge count keyed on `items.length`) accidentally re-fire on every background page load.\n- **Rule of thumb:** Collapse initial boot into one batched `/api/bootstrap` call, poll only active IDs at higher frequency, and keep pagination state decoupled from live-delta watchers.\n\n### 5. Background traffic starving foreground interactions\n- **Symptom:** Eager full-history pagination, unbounded `for` loops of `fetch()`, or `<video preload=\"metadata\">` inside thumbnail strips saturate the same origin's connection pool and main thread right when the user clicks something.\n- **Rule of thumb:** Pause or throttle background sync while active jobs or modals are open, cap concurrency (e.g. 3–4) + batch state updates, never mount `<video>` for thumbnails, and use `content-visibility: auto` + `decoding=\"async\"` on long grids.\n\n### 6. Serial I/O & cold starts inside AI/inference pipelines\n- **Symptom:** Uploading inputs in a sequential `for` loop, awaiting DB writes on every stream progress tick, paying durable Workflow checkpoint overhead for no-op steps, and waiting until *Submit* to boot a cold browser/sandbox/model container.\n- **Rule of thumb:** Parallelize independent prep reads/uploads, batch DB writes, throttle non-critical progress writes, fold idempotent steps, and **pre-warm heavy infrastructure on user intent** (e.g. focusing the composer).\n\n### 7. Re-paying multimodal/extraction costs on the hot path\n- **Symptom:** Reading megabytes from object storage, base64-encoding, and sending full images to a vision model on every generation instead of once.\n- **Rule of thumb:** Extract structured text descriptors asynchronously on upload/import (`waitUntil`), so generation-time inference runs on a fast text-only path.\n\n### 8. Missing perceived-performance scaffolding\n- **Symptom:** Even a 300ms API feels slow if every reload shows a blank spinner, every toggle freezes until the server responds, images pop in with layout shift, and long AI jobs hide intermediate output until 100%.\n- **Rule of thumb:**\n  - **Stale-while-revalidate caches** (`localStorage` for boot, module memory for dialogs) → 0 ms repeat opens.\n  - **Optimistic UI** with rollback on toggles, deletes, and submits.\n  - **Progressive output** (surface 50% previews / streamed tokens immediately).\n  - **Known dimensions + skeletons + ±2 prefetching** in galleries, lightboxes, and swipe stacks.",
-   "date": "2026-12-01T22:05:39.000Z",
-   "summaryZh": "他总结全栈 AI 应用变慢的 8 类常见原因，比如过度代码分割造成点击瀑布、鉴权和数据库中间件拖慢每个请求。"
-  },
-  {
-   "id": "https://x.com/rauchg/status/2127882907654172787",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Guillermo Rauch",
-   "handle": "rauchg",
-   "text": "3,000*",
-   "date": "2026-12-01T21:49:53.000Z",
-   "summaryZh": "他只发了一个数字“3,000*”，没有上下文。"
-  },
-  {
-   "id": "https://x.com/petergyang/status/2127875894249480476",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Peter Yang",
-   "handle": "petergyang",
-   "text": "Hot take: Whatever lab is in the worst spot in AI rotates every few months or weeks.\n\nI still remember just a few months ago people were saying Gemini was over.\n\nOpenAI's 6.2 models aren't my favorite but they still have the best browser/computer use and a big opportunity to figure out relevant ads and shopping products for free users.",
-   "date": "2026-12-01T21:22:01.000Z",
-   "summaryZh": "他说“哪家实验室最惨”几个月就轮换一次，OpenAI 的 6.2 模型不是他最爱但浏览器操作最强，还有免费用户广告和购物机会。"
-  },
-  {
-   "id": "https://x.com/swyx/status/2127866793515688334",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Swyx",
-   "handle": "swyx",
-   "text": "anyway here's GDM on Gemini 4 posttraining https://t.co/PV7iSd6u4K\n\npodcast plug!",
-   "date": "2026-12-01T20:45:52.000Z",
-   "summaryZh": "他推荐一期播客，讲 Google DeepMind 在 Gemini 4 后训练上的工作。"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=RxhG9QCs7bI",
+   "id": "https://www.youtube.com/watch?v=lOqm7UGEbwo",
    "type": "podcast",
    "kind": "播客",
    "name": "Latent Space",
    "handle": "",
-   "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson &amp; Omar Sanseviero",
+   "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
    "text": "",
-   "date": "2026-12-01T20:18:12.000Z",
-   "summaryZh": "Latent Space 播客请来 Melvin Johnson 和 Omar Sanseviero，聊 Gemini 4 如何让 Google DeepMind 重回前沿。"
+   "date": "2026-12-03T02:15:24.000Z",
+   "summaryZh": "Latent Space 播客请 Sri Kosuri 聊为什么 LLM 可能先掌握科学方法、再掌握生物学。"
   },
   {
-   "id": "https://x.com/swyx/status/2127851987467444559",
+   "id": "https://x.com/garrytan/status/2128295393352200618",
    "type": "x",
    "kind": "X 动态",
-   "name": "Swyx",
-   "handle": "swyx",
-   "text": "ok i know im kind of late to the bandwagon but holy shit gemini neon is the best performance engineer i've ever seen. fast, knowledgeable, comprehensive.\n\n2 prompts:\n- \"find speed issues\"\n- \"fix for perf and perceived perf\"\n\nand its basically unlimited for $200/mo lol.\n\nonly gripe i have is CUA is still kinda ass compared to Codex",
-   "date": "2026-12-01T19:47:02.000Z",
-   "summaryZh": "他惊呼 Gemini Neon 是他见过最强的性能工程师，两个提示词就能找并修性能问题，200 美元/月基本不限量，只是 CUA 还不如 Codex。"
+   "name": "Garry Tan",
+   "handle": "garrytan",
+   "text": "Yes, Codex or whatever code harness... but with frontier models unavailable to the public that are several generations farther along https://t.co/CX1jXim4jE",
+   "date": "2026-12-03T01:08:58.000Z",
+   "summaryZh": "garrytan 说 Codex 这类编码工具虽好，但真正前沿模型比公开版本领先好几代。"
   },
   {
-   "id": "https://x.com/amasad/status/2127843137121128519",
+   "id": "https://x.com/garrytan/status/2128295066825625763",
    "type": "x",
    "kind": "X 动态",
-   "name": "Amjad Masad",
-   "handle": "amasad",
-   "text": "Replit for government-related research! https://t.co/HAbdn2pssq",
-   "date": "2026-12-01T19:11:51.000Z",
-   "summaryZh": "他说 Replit 也能用来做政府相关的研究。"
+   "name": "Garry Tan",
+   "handle": "garrytan",
+   "text": "Asian Americans of NYC need to organize because the same thing that happened to Asian Americans in San Francisco under Chesa Boudin is coming for NYC.\n\nWe organized, and you need to also. https://t.co/FDGgBnPhnk",
+   "date": "2026-12-03T01:07:40.000Z",
+   "summaryZh": "garrytan 呼吁纽约亚裔组织起来，防止旧金山发生的事在纽约重演。"
   },
   {
-   "id": "https://x.com/nikunj/status/2127810835884208490",
+   "id": "https://x.com/trq212/status/2128294166715380114",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Thariq",
+   "handle": "trq212",
+   "text": "this seems like a good idea. beyond the RSI pacing benefits, having internal models that are more powerful than public ones has always felt against the spirit of fairness and abundance\n\nthough there are still tricky questions to work out with pricing and classifiers https://t.co/S6vJDApjbW",
+   "date": "2026-12-03T01:04:05.000Z",
+   "summaryZh": "trq212 认为内部模型比公开模型强违背公平和丰裕精神，但定价和分类器问题还需解决。"
+  },
+  {
+   "id": "https://x.com/nikunj/status/2128287792371503303",
    "type": "x",
    "kind": "X 动态",
    "name": "Nikunj Kothari",
    "handle": "nikunj",
-   "text": "It’s kind of sad that most X accounts with a large following* end up becoming a paid promoter in the long run.. what initially got them the following was signal and eventually now they are all mostly noise. \n\nIt’s gotten so bad that my mute / block list are these very large accounts or brand new accounrs that are simply reply bots. \n\nI guess this is the natural arc of any platform - X used to be anti fragile till they pushed more and more videos, and it’s still the best one, but alas engagement farming comes for us all. \n\nPS: Grok bot and its in built unlimited X API has been great at finding them via the paid partnership tags. \n\n* this a subtweet/ reminder to self to not become one as I get more followers. And I have nothing against making money for creators. I get it, you gotta eat. For a lot of them this is their livelihood. But it’s just sad to see them just post promoted content vs. the high signal they used to have before.",
-   "date": "2026-12-01T17:03:30.000Z",
-   "summaryZh": "他感叹 X 上大号最终都变成付费推广号，从信号变噪音，他用 Grok 靠付费合作标签找出这些账号。"
+   "text": "After years of following the 🐐, it was so fun to have @jeff_weinstein sharing his candid thoughts on all things infra. Thank you for coming! \n\nPS: he’s even funnier IRL 😅 https://t.co/GjU2h9xW7x https://t.co/IxVJ8d8ELK",
+   "date": "2026-12-03T00:38:46.000Z",
+   "summaryZh": "nikunj 感谢 Jeff Weinstein 来聊基础设施，说他现实中更有趣。"
   },
   {
-   "id": "https://x.com/mattturck/status/2127806358716092765",
+   "id": "https://x.com/claudeai/status/2128280617129275698",
    "type": "x",
    "kind": "X 动态",
-   "name": "Matt Turck",
-   "handle": "mattturck",
-   "text": "And providing real value add to my technical founders lol \n\nLike “hill climb faster” and “tweet more” https://t.co/NhiGeuPaqO",
-   "date": "2026-12-01T16:45:43.000Z",
-   "summaryZh": "他开玩笑说自己给技术创始人提供的价值是“爬坡快点”和“多发推”。"
+   "name": "Claude",
+   "handle": "claudeai",
+   "text": "New Claude models will be available as they launch in AWS Regions, with availability varying by geography.\n\nRead more: https://t.co/HA1UdeTXOa",
+   "date": "2026-12-03T00:10:15.000Z",
+   "summaryZh": "Claude 官方说新模型上线即随 AWS 区域提供，可用范围因地区而异。"
   },
   {
-   "id": "https://x.com/mattturck/status/2127806352030634392",
+   "id": "https://x.com/claudeai/status/2128280613883162826",
    "type": "x",
    "kind": "X 动态",
-   "name": "Matt Turck",
-   "handle": "mattturck",
-   "text": "this is me being as cheesy in private meetings as I am online 🤣 https://t.co/XXrToKNikU",
-   "date": "2026-12-01T16:45:41.000Z",
-   "summaryZh": "他自嘲私下开会和网上一样肉麻。"
+   "name": "Claude",
+   "handle": "claudeai",
+   "text": "Claude is now available on premises through AWS AI Factories in approved geographies.\n\nOrganizations can run Claude in their own data centers, so prompts and outputs stay in their data centers. AWS builds and runs the infrastructure. https://t.co/kIU2FmeAFt",
+   "date": "2026-12-03T00:10:14.000Z",
+   "summaryZh": "Claude 通过 AWS AI Factories 支持本地部署，企业可在自己数据中心跑，提示和输出不出机房。"
   },
   {
-   "id": "https://x.com/trq212/status/2127804892097994848",
+   "id": "https://x.com/amasad/status/2128279527873028432",
    "type": "x",
    "kind": "X 动态",
-   "name": "Thariq",
-   "handle": "trq212",
-   "text": "This is why what I put in my Agents.MD now is not like specific instructions anymore, but the philosophy and core ideas of what I'm building, so that when agents do need to make design decisions on my behalf, they understand the goal.",
-   "date": "2026-12-01T16:39:53.000Z",
-   "summaryZh": "他说现在 Agents.MD 里写的不再是具体指令，而是产品的哲学和核心想法，好让 agent 替你做设计决策时懂目标。"
+   "name": "Amjad Masad",
+   "handle": "amasad",
+   "text": "The best AI safety proposals are ones that harness the competitive dynamics of the industry rather than fight them. Tying RSI to public deployment is an elegant example of this. https://t.co/eN3gk6Ie5o",
+   "date": "2026-12-03T00:05:55.000Z",
+   "summaryZh": "amasad 认为最好的 AI 安全方案应利用行业竞争，把 RSI 和公开部署挂钩是个优雅例子。"
   },
   {
-   "id": "https://x.com/trq212/status/2127804890743193701",
+   "id": "https://x.com/petergyang/status/2128277775169814739",
    "type": "x",
    "kind": "X 动态",
-   "name": "Thariq",
-   "handle": "trq212",
-   "text": "This is also what makes building with AI hard. You need to  make sure the agent is also aligned with your continually evolving thinking, or you will end up with a product with a bunch of conflicting ideas in it.\n\n(though this is also what made building products with a team hard)",
-   "date": "2026-12-01T16:39:53.000Z",
-   "summaryZh": "他认为用 AI 构建的难点是让 agent 跟你不断变化的想法保持一致，否则产品会充满互相冲突的点子。"
+   "name": "Peter Yang",
+   "handle": "petergyang",
+   "text": "This woman is a visionary https://t.co/ppSy0GB1ST",
+   "date": "2026-12-02T23:58:57.000Z",
+   "summaryZh": "petergyang 转发并称赞一位女性是远见者。"
   },
   {
-   "id": "https://x.com/trq212/status/2127804889002566007",
+   "id": "https://x.com/sama/status/2128248766792618217",
    "type": "x",
    "kind": "X 动态",
-   "name": "Thariq",
-   "handle": "trq212",
-   "text": "I think a similar dynamic applies to building/coding. \n\nYou can have an idea, but until you sit down to actually tease it apart and understand the tensions in that idea and how different audiences want different things, you don't really understand what you're making. https://t.co/VQp1ucgjyP",
-   "date": "2026-12-01T16:39:52.000Z",
-   "summaryZh": "他说做产品也一样：不坐下来拆解想法里的张力和不同用户的需求，就不算真正理解自己在做什么。"
+   "name": "Sam Altman",
+   "handle": "sama",
+   "text": "Dots come to Plus today! And the EU.\n\nAlso a redesign of the ChatGPT app I like much better. https://t.co/OvL062Dp7C",
+   "date": "2026-12-02T22:03:41.000Z",
+   "summaryZh": "sama 宣布 Dots 今天向 Plus 用户和欧盟开放，ChatGPT App 也重新设计，他更喜欢新版。"
+  },
+  {
+   "id": "https://x.com/joshwoodward/status/2128229984515006638",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Josh Woodward",
+   "handle": "joshwoodward",
+   "text": "We’re hoping to enable it for Europe next… stay tuned! Let us know how you’re liking it or how we can make it better!",
+   "date": "2026-12-02T20:49:03.000Z",
+   "summaryZh": "joshwoodward 说希望下一步在欧洲启用该功能，并请大家反馈体验。"
+  },
+  {
+   "id": "https://x.com/joshwoodward/status/2128229982975689048",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Josh Woodward",
+   "handle": "joshwoodward",
+   "text": "New in Gemini: You can now give tasks to Gemini in 184 more countries for free! \n\nWith the new Gemini models, we've been able to go from 6 to 184 countries/territories in the last 15 days.\n\nMost people still treat AI like a Q&A machine. Over the last couple of weeks, lots of people on @geminiapp have started learning a new habit. You can hand off tasks to Gemini, and it works as your personal assistant to save you time and money in the background.",
+   "date": "2026-12-02T20:49:03.000Z",
+   "summaryZh": "joshwoodward 宣布 Gemini 免费任务功能新增 184 个国家，15 天内从 6 个扩到 184 个，鼓励用户把任务交给它。"
+  },
+  {
+   "id": "https://x.com/rauchg/status/2128193805446746423",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Guillermo Rauch",
+   "handle": "rauchg",
+   "text": "🆒 We shipped AI Gateway MCP tools in Vercel MCP (e.g.: 𝚐𝚎𝚗𝚎𝚛𝚊𝚝𝚎_𝚊𝚒_𝚐𝚊𝚝𝚎𝚠𝚊𝚢_𝚝𝚎𝚡𝚝 and 𝚐𝚎𝚗𝚎𝚛𝚊𝚝𝚎_𝚊𝚒_𝚐𝚊𝚝𝚎𝚠𝚊𝚢_𝚍𝚎𝚌𝚒𝚜𝚒𝚘𝚗).\n\nFor example, if your coding agent is connected to our MCP to read traces and logs, it can now also generate images.\n\nImagine how powerful this gets once MCP Events are widely deployed, getting callbacks on image/video generation, scheduling batch AI inference… 🤩",
+   "date": "2026-12-02T18:25:17.000Z",
+   "summaryZh": "rauchg 宣布 Vercel MCP 上线 AI Gateway 工具，coding agent 连上后能生成图片，并展望 MCP Events 的潜力。"
+  },
+  {
+   "id": "https://x.com/rauchg/status/2128184275874746566",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Guillermo Rauch",
+   "handle": "rauchg",
+   "text": "We’re shipping experimental native (Go) routes support in @nextjs to ease the transition into a more performant and predictable world. And the compiler is now much faster! https://t.co/03pDGFRIuQ",
+   "date": "2026-12-02T17:47:25.000Z",
+   "summaryZh": "rauchg 说 Next.js 实验性支持原生 Go 路由，编译器也快了很多。"
+  },
+  {
+   "id": "https://x.com/thsottiaux/status/2128180097371021400",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Thibault Sottiaux",
+   "handle": "thsottiaux",
+   "text": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!). https://t.co/uLDeRdXTxQ",
+   "date": "2026-12-02T17:30:49.000Z",
+   "summaryZh": "thsottiaux 宣布欧盟和 Plus 用户都能用 Dots，且包含在套餐里，鼓励给点难任务试试。"
+  },
+  {
+   "id": "https://x.com/danshipper/status/2128176755274113260",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Dan Shipper",
+   "handle": "danshipper",
+   "text": "Andrew Ambrosino (@ajambrosino) helped build the Codex app, and he’s the first to admit it has too much stuff in it.\n\nThat’s partly the cost of how @OpenAI builds: it ships the minute clicks internally, and because the next model can make a polished feature obsolete, Andrew says you have to hold everything loosely. Now, he says, they’re “teetering on the edge of needing to delete some stuff.”\nAndrew and I talked at Thesis: 2027, @every's conference on what great human work looks like after automation. Here’s what we covered:\n\n• Why certain features are a crutch. Features like plan mode and goal mode exist  to address a gap that a model struggles to cover on its own. But newer models don't need the help. Andrew says one of the hardest parts of the job is building for the  40 million people use Codex and ChatGPT Work, knowing the next model might make the  form factor outdated.\n\n• Why Dot is skeuomorphic on purpose. Like the leather-and-paper Notes app on the 2007 iPhone, an agent that acts like a coworker makes something new feel familiar. Instead of an empty box that waits for you to know what to ask, it comes to you with suggestions. (Mine reads meeting transcripts and flags the 50/50 decisions I should weigh in on.)\n\n• Getting back to fast. Because of OpenAI’s bottom-up culture, no single person approves every feature, so Andrew sometimes opens the app in production and finds a tab he's never seen. Now he wants to get the app back to being simple and fast, with  every click under 100 milliseconds and the toggles out of the way.\n\nThis is a must-listen for anyone building products on models that change every three months.\n\nListen to the full conversation on The Every Podcast!\n\n00:00 Introduction\n02:00 Why the next model can make today's product decisions obsolete\n04:06 Why OpenAI shipped Dot inside ChatGPT instead of as a standalone app\n08:05 Why agents that act like coworkers are easier to use \n10:30 How the Codex team uses a Dot to run desktop app releases\n13:47 What happens to third-party agents if everyone uses Dot\n15:29 Reducing app clutter and getting back to a fast, simple product \n17:34 The trade-offs of OpenAI's bottoms-up culture\n21:39 Why Andrew still spends time listening to users on X\n24:16 How to keep your workflows from breaking every time a new model drops https://t.co/0hbUeVNwl6",
+   "date": "2026-12-02T17:17:32.000Z",
+   "summaryZh": "danshipper 访谈 Codex App 开发者 Andrew Ambrosino，对方承认功能太多，新模型可能让旧功能过时，得随时准备删。"
+  },
+  {
+   "id": "https://x.com/claudeai/status/2128148913991397700",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Claude",
+   "handle": "claudeai",
+   "text": "A look inside Sydney’s @garvaninstitute, where scientists are working with Claude to understand what causes disease and develop new medicines. https://t.co/ppSuzR7DvZ",
+   "date": "2026-12-02T15:26:54.000Z",
+   "summaryZh": "Claude 官方展示悉尼 Garvan 研究所的科学家用 Claude 研究疾病成因和开发新药。"
+  },
+  {
+   "id": "https://x.com/swyx/status/2128126172194373954",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Swyx",
+   "handle": "swyx",
+   "text": "once again we have built the Torment Nexus from the hit tv show, Don’t Build the Torment Nexus https://t.co/BXcNxvm8TQ https://t.co/JgZCIiZHN1",
+   "date": "2026-12-02T13:56:32.000Z",
+   "summaryZh": "swyx 用「我们又一次造出了 Torment Nexus」梗吐槽某个 AI 产品。"
+  },
+  {
+   "id": "https://x.com/adityaag/status/2128084519899341085",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Aditya Agarwal",
+   "handle": "adityaag",
+   "text": "Very excited to welcome @HMadan_24 to @spc as a partner. https://t.co/l8rUwFEYbk",
+   "date": "2026-12-02T11:11:02.000Z",
+   "summaryZh": "adityaag 欢迎 HMadan_24 加入 spc 成为合伙人。"
   }
  ]
 }
