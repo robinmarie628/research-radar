@@ -1,279 +1,249 @@
 {
- "date": "2026-12-06",
- "generatedAt": "2026-12-06T02:53:22Z",
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-07T02:57:57Z",
  "model": "deepseek-flash",
- "headline": "Google 开放 Project Genie，AI 服务公司 Ode 获 15 亿美元融资",
+ "headline": "Gemini iOS 重写砍掉 90% 代码，模型强到不再需要 CLI",
  "bullets": [
-  "Google Labs 的 Project Genie 向 Google AI Ultra 订阅者开放，Pro 会员可排队候补。",
-  "Anthropic 投资的 AI 服务公司 Ode 融资 15 亿美元，团队仅约 100 人。",
-  "有公司靠一支 agent 团队 7 个月做到 8000 万美元年化收入。",
-  "Builder 们热议：agent 当主力后，10 人公司能打出 100 人的产出。",
-  "DSPy 被推荐用来代替手写 prompt，给例子和评分标准就能自动生成。"
+  "Gemini iOS 聊天界面从 6.4 万行重写到 6 千行，加载更快、动画更顺，团队称靠 Gemini 4 模型完成。",
+  "有开发者感叹最新模型直接打开 sqlite 就能干活，自己写的命令行工具已经用不上了。",
+  "X 的 MCP 被评价很好用，能让任何 agent 基于实时动态做 grounding。",
+  "Nuance Labs 的新虚拟形象被认为刚跨过恐怖谷，引发一波「AI 精神病」式讨论。",
+  "OpenAI 的 sama 转发并称赞了 Anthropic 的一条内容，同时提到一个「有趣的现象」。"
  ],
- "sentiment": "整体偏兴奋，主要对 agent 带来的公司规模跃迁和 AI 服务新模式感到乐观。",
- "count": 26,
- "summarised": 26,
+ "sentiment": "整体偏兴奋，主要对模型能力跃升和 agent 落地速度感到乐观，也夹杂对工具被模型取代的轻微感慨。",
+ "count": 23,
+ "summarised": 23,
  "posts": [
   {
-   "id": "https://x.com/petergyang/status/2129099347719782838",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Peter Yang",
-   "handle": "petergyang",
-   "text": "If you enjoyed this, sign up for free to my newsletter to get my best AI and product guides.\n\nJoin 110,000+ subscribers here:\nhttps://t.co/yz9xcsfrhF",
-   "date": "2026-12-05T06:23:35.000Z",
-   "summaryZh": "Peter Yang 推广自己的免费 newsletter，称已有 11 万+ 订阅者，主打 AI 和产品指南。"
-  },
-  {
-   "id": "https://x.com/levie/status/2129092696388354389",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Aaron Levie",
-   "handle": "levie",
-   "text": "This is increasingly true. Companies that are primarily focused on knowledge work - software, IT, consulting, design, trading, and so on - that get started today easily have a major leg up on any traditional enterprise in their space.\n\nThe way you drive workflows when agents are executing in most of the work, how you manage information so agents and people can easily work together, and even how you think about outputs and goals changes dramatically when you design a company with agents as the central driver of productivity. \n\nThis today lets 10 person companies increasingly act like 100 person companies. And 1,000 person companies eventually will operate with the output of 10,000 person companies. And so on.\n\nAs a result, this will change the competitive dynamics in many industries. Lots of industries will have new startups that start their companies from scratch this way, and deliver for more customers, higher quality, or at lower prices. But also you’ll see adjacent players enter new categories as a result of AI allowing companies to increase their ambitions and get into spaces next to them.\n\nGoing to be a very dynamic period in the coming years, but companies if they choose can totally get ahead of this. This is the work ahead for most organizations.",
-   "date": "2026-12-05T05:57:10.000Z",
-   "summaryZh": "Levie 认为以 agent 为核心设计公司，能让 10 人公司干出 100 人的活，传统企业会被新创公司冲击。"
-  },
-  {
-   "id": "https://x.com/rauchg/status/2129077574764732546",
+   "id": "https://x.com/rauchg/status/2129406860239520128",
    "type": "x",
    "kind": "X 动态",
    "name": "Guillermo Rauch",
    "handle": "rauchg",
-   "text": "https://t.co/0XcPpIskiC 2.0 is beautiful https://t.co/1E7u3garwR",
-   "date": "2026-12-05T04:57:04.000Z",
-   "summaryZh": "Rauchg 夸某个产品 2.0 版本设计得很漂亮。"
+   "text": "https://t.co/3Z4NESzNKd has passed 20,000 core tests, out of ~30,000 total verifications for each release. It's a compounding investment… the stronger the verification loop, the faster agents can land PRs, the higher the quality of the product… https://t.co/M2WSZxMaoK",
+   "date": "2026-12-06T02:45:32.000Z",
+   "summaryZh": "rauchg 说某项目每次发布要跑约 3 万项验证、已过 2 万核心测试，验证越强 agent 提 PR 越快、产品质量越高。"
   },
   {
-   "id": "https://x.com/rauchg/status/2129060506384380266",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Guillermo Rauch",
-   "handle": "rauchg",
-   "text": "Free tokens on ▲ AI Gateway\nNot ZDR, but it's 🇺🇸 US inference and by a major lab https://t.co/nMMl4zSFDM",
-   "date": "2026-12-05T03:49:15.000Z",
-   "summaryZh": "Rauchg 宣传 AI Gateway 送免费 token，由美国主要实验室提供美国境内推理。"
-  },
-  {
-   "id": "https://x.com/rauchg/status/2129048868176507177",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Guillermo Rauch",
-   "handle": "rauchg",
-   "text": "I’ve found the best sushi in San Francisco",
-   "date": "2026-12-05T03:03:00.000Z",
-   "summaryZh": "Rauchg 闲聊，说找到了旧金山最好吃的寿司。"
-  },
-  {
-   "id": "https://x.com/thenanyu/status/2129013217884270813",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Nan Yu",
-   "handle": "thenanyu",
-   "text": "I'm forever long accomplished WoW and Magic players https://t.co/IiHCoed4dn",
-   "date": "2026-12-05T00:41:20.000Z",
-   "summaryZh": "Nanyu 表示长期看好有成就的《魔兽世界》和《万智牌》玩家。"
-  },
-  {
-   "id": "https://x.com/nikunj/status/2129012237709004931",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Nikunj Kothari",
-   "handle": "nikunj",
-   "text": "I have done four (lead) investments in the last two years and all of them have involved some serious miles..\n\n> first was a 3 hour walk in golden gate park. and our quarterly hangouts are still hour long walks in golden gate park.\n\n> second was a 2 hour car drive to tracy to experience the product at multiple locations. \n\n> third was an overnight flight to NY and showing up at the founders house to convince them. \n\n> fourth started out as a 90 minute argument on why this company doesn’t work followed by two hours of why it does. all on the embarcadero. \n\nEven the one I did lose (😢) was a 3 hour walk in crane cove park and followed by a hangout at the rooftop of RH. \n\nI say this not to brag but a self reflection that the best partnerships are forged over time. There is simply no substitute to deeply understanding the person, the business and the market. At least for me. You can accelerate diligence or market understanding maybe but not the feeling. \n\nIt’s also a good signal for me too that if I get the privilege of investing in that company I should ONLY do it if I want the privilege of spending time with them (and vice versa).\n\nAnd yes you often don’t have the luxury of doing this when there’s time pressure and deal heat. But I will often find a way to extend the same amount of time that day!",
-   "date": "2026-12-05T00:37:27.000Z",
-   "summaryZh": "Nikunj 回顾两年四笔领投，都是靠长时间散步、开车、飞纽约面谈建立的深度关系。"
-  },
-  {
-   "id": "https://x.com/garrytan/status/2128996104624832709",
+   "id": "https://x.com/garrytan/status/2129401771231785389",
    "type": "x",
    "kind": "X 动态",
    "name": "Garry Tan",
    "handle": "garrytan",
-   "text": "Zero to $80M annualized run rate in 7 months, 3 cofounders, fleet of agents\n\nA new era of scale through agentmaxxing is now here https://t.co/r7JuPbuihd",
-   "date": "2026-12-04T23:33:20.000Z",
-   "summaryZh": "Garry Tan 举例：3 个创始人加一支 agent 团队，7 个月做到 8000 万美元年化收入。"
+   "text": "I would consider this a real canary for true ASI https://t.co/cvveAdMSwf",
+   "date": "2026-12-06T02:25:19.000Z",
+   "summaryZh": "garrytan 转发某内容，称这可以看作真正 ASI 的早期信号。"
   },
   {
-   "id": "https://x.com/mattturck/status/2128970909243330820",
+   "id": "https://x.com/garrytan/status/2129401196611793354",
    "type": "x",
    "kind": "X 动态",
-   "name": "Matt Turck",
-   "handle": "mattturck",
-   "text": "Introducing Temporary Ventures https://t.co/cZThhW5jRK",
-   "date": "2026-12-04T21:53:13.000Z",
-   "summaryZh": "Matt Turck 宣布成立新机构 Temporary Ventures。"
+   "name": "Garry Tan",
+   "handle": "garrytan",
+   "text": "Bring back the SAT. The University of California system must re-dedicate itself to academic excellence and merit instead of convenient virtue signaling https://t.co/wqjZ2cH9ZD",
+   "date": "2026-12-06T02:23:02.000Z",
+   "summaryZh": "garrytan 呼吁加州大学系统恢复 SAT、回归学术卓越和择优，而不是做廉价的道德表态。"
   },
   {
-   "id": "https://x.com/swyx/status/2128964998018019495",
+   "id": "https://x.com/rauchg/status/2129391942257746216",
    "type": "x",
    "kind": "X 动态",
-   "name": "Swyx",
-   "handle": "swyx",
-   "text": "@lennysan @latentspacepod @OdeDevs https://t.co/LTUrPevlya",
-   "date": "2026-12-04T21:29:44.000Z",
-   "summaryZh": "swyx 转发并 @ 了 Lenny、Latent Space 和 Ode 相关账号。"
+   "name": "Guillermo Rauch",
+   "handle": "rauchg",
+   "text": "Cool! Will keep getting faster :) https://t.co/dsayFoW73d",
+   "date": "2026-12-06T01:46:15.000Z",
+   "summaryZh": "rauchg 回复称会继续变快，语气轻松。"
   },
   {
-   "id": "https://x.com/swyx/status/2128964891298144590",
+   "id": "https://x.com/joshwoodward/status/2129386299610267982",
    "type": "x",
    "kind": "X 动态",
-   "name": "Swyx",
-   "handle": "swyx",
-   "text": "Forward Deployed Engineering is the fastest growing tech job sector according to @lennysan — and we're excited to launch our new FDE @latentspacepod!\n\nThis is the first podcast that @OdeDevs with Anthropic has EVER done — revealing the entire story from founding to raising $1.5B from Ant, Blackstone, Hellman & Friedman, Goldman Sachs etc as a team of ~100 people for a SERVICES business — and why quality FDE is both so hard and so valuable. \n\nstay a while and listen! and subscribe ofc",
-   "date": "2026-12-04T21:29:18.000Z",
-   "summaryZh": "swyx 推出新播客，称 FDE 是增长最快的技术岗位，并首度披露 Ode 从创立到融资 15 亿美元的故事。"
+   "name": "Josh Woodward",
+   "handle": "joshwoodward",
+   "text": "✅ Papercut fixed: Gemini iOS app has faster message loading, smoother animations, and better layout precision.\n\nOver time, our Gemini iOS chat view controller had ballooned to 64k lines of architectural debt and paper cuts. One of our engineers rewrote it to 6k lines. 90% less code. Metrics are up across the board. Arm your engineers with the incredible Gemini 4 models!\n\nWe have multiple rewrites like this happening across the app right now. More soon!",
+   "date": "2026-12-06T01:23:50.000Z",
+   "summaryZh": "Gemini iOS 聊天界面从 6.4 万行重写到 6 千行、代码少 90%，加载更快动画更顺，靠 Gemini 4 模型完成。"
   },
   {
-   "id": "https://x.com/zarazhangrui/status/2128948875327349053",
+   "id": "https://x.com/amasad/status/2129380162903130561",
    "type": "x",
    "kind": "X 动态",
-   "name": "Zara Zhang",
-   "handle": "zarazhangrui",
-   "text": "Update: I found the perfect cafe, it’s happening! \n\nhttps://t.co/cXxRb8suIX",
-   "date": "2026-12-04T20:25:40.000Z",
-   "summaryZh": "Zara 说找到了理想的咖啡馆，线下活动确定要办。"
+   "name": "Amjad Masad",
+   "handle": "amasad",
+   "text": "These new avatars from Nuance Labs seems to have barely crossed the uncanny valley and it’s unlocking a new level of AI psychosis https://t.co/acGfVLlEoa",
+   "date": "2026-12-06T00:59:27.000Z",
+   "summaryZh": "amasad 说 Nuance Labs 的新虚拟形象刚跨过恐怖谷，带来一种新的「AI 精神病」体验。"
   },
   {
-   "id": "https://x.com/zarazhangrui/status/2128939420158169112",
+   "id": "https://x.com/rauchg/status/2129347953827668189",
    "type": "x",
    "kind": "X 动态",
-   "name": "Zara Zhang",
-   "handle": "zarazhangrui",
-   "text": "Come redesign your personal website next Sat in SF!\n\nhttps://t.co/YVblfit7VP",
-   "date": "2026-12-04T19:48:06.000Z",
-   "summaryZh": "Zara 邀请大家下周六在旧金山一起重做个人网站。"
+   "name": "Guillermo Rauch",
+   "handle": "rauchg",
+   "text": "The 𝕏 MCP has been so useful. Gives any agent the ability to ground on what’s happening!",
+   "date": "2026-12-05T22:51:28.000Z",
+   "summaryZh": "rauchg 夸 X 的 MCP 很好用，能让任何 agent 基于当下发生的事做 grounding。"
   },
   {
-   "id": "https://x.com/zarazhangrui/status/2128939130004570338",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Zara Zhang",
-   "handle": "zarazhangrui",
-   "text": "I'm hosting a pop-up cafe in SF next sat! This is for people who want their digital stuff to look good but aren't pro designers. Come give a makeover using a product I've been working on.\n\nNo design skills required! We will provide the pastries, the coffee, and the vibes 🥐 Drop in any time from 10am to 1:30pm\n\nRSVP: https://t.co/Hmlf9yMDEI",
-   "date": "2026-12-04T19:46:57.000Z",
-   "summaryZh": "Zara 下周六在旧金山办快闪咖啡馆，用她做的产品帮非设计师美化数字内容，无需设计基础。"
-  },
-  {
-   "id": "https://x.com/GoogleLabs/status/2128938416318677249",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Google Labs",
-   "handle": "GoogleLabs",
-   "text": "Project Genie is available for Google AI Ultra subscribers and Google AI Pro members can join the waitlist (we're letting more users off as we speak!)\n\nTry it today: https://t.co/2UNMXtCjWl",
-   "date": "2026-12-04T19:44:06.000Z",
-   "summaryZh": "Google Labs 宣布 Project Genie 向 Google AI Ultra 订阅者开放，Pro 会员可排队候补。"
-  },
-  {
-   "id": "https://x.com/GoogleLabs/status/2128937977393095009",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Google Labs",
-   "handle": "GoogleLabs",
-   "text": "While building Genie 4, we partnered with filmmakers &amp; artists like Anand Gandhi (@Memewala) and Will (@BLVCKLIGHTai) to push Project Genie on real creative ideas and build a tool that works the way storytellers think.\n\nSee behind-the-scenes here: https://t.co/ARf0adjQvI",
-   "date": "2026-12-04T19:42:22.000Z",
-   "summaryZh": "Google Labs 称做 Genie 4 时与导演和艺术家合作，让工具贴合创作者的思维方式。"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=KpqDOP3YoTo",
-   "type": "podcast",
-   "kind": "播客",
-   "name": "Latent Space",
-   "handle": "",
-   "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel &amp; Hugh Wimberly",
-   "text": "",
-   "date": "2026-12-04T19:38:29.000Z",
-   "summaryZh": "Latent Space 播客聊 Ode 与 Anthropic 的 15 亿美元 AI 服务赌注，嘉宾是 Eddie Siegel 和 Hugh Wimberly。"
-  },
-  {
-   "id": "https://x.com/swyx/status/2128936645152170067",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Swyx",
-   "handle": "swyx",
-   "text": "YESS https://t.co/EuEa9jMU8h",
-   "date": "2026-12-04T19:37:04.000Z",
-   "summaryZh": "swyx 用一句 YESS 表达兴奋，未展开具体内容。"
-  },
-  {
-   "id": "https://x.com/trq212/status/2128935186499063961",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Thariq",
-   "handle": "trq212",
-   "text": "Really glad for all the transparency from AI companies to the public recently.\n\nCan’t overstate how much some of these were closely held secrets.",
-   "date": "2026-12-04T19:31:16.000Z",
-   "summaryZh": "trq212 感谢 AI 公司近期对公众的透明披露，称其中一些原本是高度机密。"
-  },
-  {
-   "id": "https://x.com/danshipper/status/2128932460205388143",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Dan Shipper",
-   "handle": "danshipper",
-   "text": "if you're rewriting your prompts by hand every time a new model comes out, try DSPy\n\nyou give it examples and a way to score the results and it writes the prompts for you\n\n@hammer_mt who runs evals at @every wrote the ultimate guide:\nhttps://t.co/JBIM53mxyN",
-   "date": "2026-12-04T19:20:26.000Z",
-   "summaryZh": "Dan Shipper 建议别每次出新模型就手改 prompt，改用 DSPy 给例子和评分让它自动写。"
-  },
-  {
-   "id": "https://x.com/petergyang/status/2128920435064816074",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Peter Yang",
-   "handle": "petergyang",
-   "text": "My \"work day\" now is getting my agents to start some ambitious tasks with some vague prompts and then playing a GTA 6 mission while checking in with the agents on my phone.",
-   "date": "2026-12-04T18:32:39.000Z",
-   "summaryZh": "Peter Yang 说现在的工作日就是给 agent 下模糊指令启动任务，然后边玩 GTA 6 边用手机查看进度。"
-  },
-  {
-   "id": "https://x.com/nikunj/status/2128917967144648760",
+   "id": "https://x.com/nikunj/status/2129344905403412983",
    "type": "x",
    "kind": "X 动态",
    "name": "Nikunj Kothari",
    "handle": "nikunj",
-   "text": "People are still sleeping on this. \nPeople are still sleeping on this.\nPeople are still sleeping on this.\n\nExhibit A https://t.co/EVk8sshlS3",
-   "date": "2026-12-04T18:22:51.000Z",
-   "summaryZh": "Nikunj 连说三遍「大家还在睡大觉」，暗示某个机会被严重低估。"
+   "text": "Exhibit 34\n\nhttps://t.co/OKNDj2lrak https://t.co/2EmMthJQuO",
+   "date": "2026-12-05T22:39:21.000Z",
+   "summaryZh": "nikunj 只发了一张图并标注「Exhibit 34」，没有更多文字说明。"
   },
   {
-   "id": "https://x.com/danshipper/status/2128905274945872095",
+   "id": "https://x.com/steipete/status/2129344796506657146",
    "type": "x",
    "kind": "X 动态",
-   "name": "Dan Shipper",
-   "handle": "danshipper",
-   "text": "What is the future of Basecamp in a world where anyone can vibe code a rough version over a weekend?\n\nI put that question to Jason Fried (@jasonfried), cofounder and CEO of Basecamp. For 20+ years, Basecamp and his product methodology, Shape Up, have defined how great software gets built. Now agents are making code cheap, and projects that used to take his team six weeks can take six days. In the process, it’s upending both how his team builds products and the traditional SaaS playbook itself.\n\nIn this episode of the @Every Podcast we discuss:\n\n• How one of the OG SaaS companies went all in on AI. A year ago, his team wasn’t using AI to write code. Now they’re rebuilding HEY from scratch as six native apps at the same time in about 10 weeks, which would have taken a year plus before. People on the support team are submitting PRs for the first time ever.\n\n• Why the SaaSpocalypse is “too broad a term.” Price point matters: if you’re paying $79 a month for Basecamp, there’s a lot less incentive to build your own. And group software is a very different challenge, because making something for yourself is “a thousand times easier” than making something that 60 people rely on to run their business.\n\n• Why it’s harder than ever to start a software company. Jason thinks his career couldn’t happen today. If you already have momentum, customers and a reputation, you’re in good shape, but “it’s a lot harder to merge onto the highway these days.”\n\n• What Shape Up looks like with agents. Appetites are a lot smaller, but the discipline needs to stay. Otherwise you end up with “suburban sprawl” in your product, when Jason wants products that feel like “tight city packages.”\n\n• Moving from “what if” to “let’s find out.” Exploring is so cheap now that if someone at 37signals has an idea, they don’t write a pitch. Jason tells them to “just go make it. And then we can look at it together.”\n\n• Designing for two species. Agents in Basecamp are so fast and prolific that they drown out the humans in the activity view. In Jason’s words: “It’s almost like we’re just two species working together now in the same space, and one just runs faster than the other.”\n\nThis is a must-watch for anyone building software right now, and for anyone wondering whether SaaS is really over. Watch below!\n\n00:00 Why Jason Fried changed his mind about AI\n05:41 How AI changed the way 37signals builds\n13:54 Designing products for humans and agents\n25:45 Building with AI—and knowing what to change\n37:30 Is the SaaSpocalypse real?\n45:42 Why group software is harder to replace\n52:04 What comes next for AI and work",
-   "date": "2026-12-04T17:32:25.000Z",
-   "summaryZh": "Dan Shipper 对话 Jason Fried：agent 让写代码变便宜，Basecamp 团队六周的项目缩到六天，HEY 正用约 10 周重建成六个原生应用。"
+   "name": "Peter Steinberger",
+   "handle": "steipete",
+   "text": "bitter lesson strikes again. Latest gen models don’t need my clis anymore, they just crack open sqlite without issues. https://t.co/loPxgArtJ6",
+   "date": "2026-12-05T22:38:55.000Z",
+   "summaryZh": "steipete 感叹「苦涩教训」再现：最新模型不需要他的 CLI，直接就能打开 sqlite 干活。"
   },
   {
-   "id": "https://x.com/trq212/status/2128900569637208571",
+   "id": "https://x.com/mattturck/status/2129334177736904812",
    "type": "x",
    "kind": "X 动态",
-   "name": "Thariq",
-   "handle": "trq212",
-   "text": "swyx and I talk about why so many cracked pretraining and RL leads used to be guild leaders and games as proxies for achievement https://t.co/2QiFMC0JsC",
-   "date": "2026-12-04T17:13:43.000Z",
-   "summaryZh": "trq212 和 swyx 聊为什么很多预训练和 RL 负责人当年是公会会长，游戏成了成就的替代指标。"
+   "name": "Matt Turck",
+   "handle": "mattturck",
+   "text": "American AI, Chinese Roots? Who is distilling whom - @natolambert https://t.co/pZwAbPhosc https://t.co/ToeZuYPRcB",
+   "date": "2026-12-05T21:56:43.000Z",
+   "summaryZh": "mattturck 转发 natolambert 的内容，抛出「美国 AI 中国根？到底谁在蒸馏谁」的问题。"
   },
   {
-   "id": "https://x.com/adityaag/status/2128900194662277348",
+   "id": "https://x.com/steipete/status/2129332031926800569",
    "type": "x",
    "kind": "X 动态",
-   "name": "Aditya Agarwal",
-   "handle": "adityaag",
-   "text": "Proud!!!! https://t.co/JxIwGwUrt5",
-   "date": "2026-12-04T17:12:14.000Z",
-   "summaryZh": "Aditya Agarwal 发了一句「骄傲」，未说明具体指什么。"
+   "name": "Peter Steinberger",
+   "handle": "steipete",
+   "text": "/r/dot/claw,grokbot or whatever you use these days.",
+   "date": "2026-12-05T21:48:12.000Z",
+   "summaryZh": "steipete 随口提到自己现在用 /r/dot/claw、grokbot 之类的工具。"
   },
   {
-   "id": "https://x.com/petergyang/status/2128900038587998660",
+   "id": "https://x.com/steipete/status/2129331569391550546",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Peter Steinberger",
+   "handle": "steipete",
+   "text": "You can share your location to your dot via iMessage. \n\nCombine this with https://t.co/fz4chu9IHW and my dot now plays dj anytime I go to the gym.",
+   "date": "2026-12-05T21:46:21.000Z",
+   "summaryZh": "steipete 说可以通过 iMessage 把位置分享给 dot，配合另一工具后他一去健身房 dot 就自动当 DJ。"
+  },
+  {
+   "id": "https://x.com/sama/status/2129317661616337322",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Sam Altman",
+   "handle": "sama",
+   "text": "The little dot that could: https://t.co/7HH3cayq3f",
+   "date": "2026-12-05T20:51:05.000Z",
+   "summaryZh": "sama 发了一句「The little dot that could」并附链接，表达对某个小项目的欣赏。"
+  },
+  {
+   "id": "https://x.com/nikunj/status/2129290781945213287",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Nikunj Kothari",
+   "handle": "nikunj",
+   "text": "If you like basketball, slides, swings and airplanes (wait till the end), no better park than Cuernavaca Park in Burlingame https://t.co/gQF9e5vAwq",
+   "date": "2026-12-05T19:04:17.000Z",
+   "summaryZh": "nikunj 推荐 Burlingame 的 Cuernavaca Park，说喜欢篮球、滑梯、秋千和飞机的人别错过。"
+  },
+  {
+   "id": "https://x.com/sama/status/2129287327281508447",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Sam Altman",
+   "handle": "sama",
+   "text": "This is an interesting phenomenon: https://t.co/yKbrVCZbX3",
+   "date": "2026-12-05T18:50:33.000Z",
+   "summaryZh": "sama 转发某内容并评论「这是个有趣的现象」。"
+  },
+  {
+   "id": "https://x.com/sama/status/2129286759980941733",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Sam Altman",
+   "handle": "sama",
+   "text": "Very much appreciate this from Anthropic! https://t.co/qN8lEzNz2E",
+   "date": "2026-12-05T18:48:18.000Z",
+   "summaryZh": "sama 转发并表示感谢 Anthropic 的某个做法。"
+  },
+  {
+   "id": "https://x.com/petergyang/status/2129282978430001171",
    "type": "x",
    "kind": "X 动态",
    "name": "Peter Yang",
    "handle": "petergyang",
-   "text": "Maybe I'm a dinosaur, but I don't get the hype around cloud threads for everyday knowledge work.\n\n1. They can't use my main browser or computer, so they struggle to work with any site I need to stay signed in to. Yes, I can sign in on a VM, but it logs me out too often.\n\n2. For video editing and content work, I don't want to upload multiple GB to the cloud just to make edits.\n\nI get how cloud threads are great for coding though. \n\nAm I missing something?",
-   "date": "2026-12-04T17:11:36.000Z",
-   "summaryZh": "Peter Yang 说自己不懂云端 agent 的炒作：登录态难保持、大文件上传麻烦，但承认写代码场景确实好用。"
+   "text": "Common sense steps that the US should take in the short term:\n\n1. Introduce more severe consequences for repeat offenders. Criminals (including minors) who have committed violent crime should NOT be released after a short period of time and should be closely monitored even after they're released. \n\n2. Install cameras in high crime areas. Say what you want about China but they have cameras everywhere and as a result violent crime is very low. I feel safer walking in cities there at night with my family than in any major city in the US.\n\nThere are probably longer-term solutions to improve the family environment that these criminals are growing up in. Someone more informed than me can talk about that.\n\nDonate to Jacky's family here: https://t.co/D3soPXGqzR",
+   "date": "2026-12-05T18:33:16.000Z",
+   "summaryZh": "petergyang 提出美国短期治安建议：对累犯加重惩罚、暴力犯罪者不得短期释放、在高犯罪区装摄像头。"
+  },
+  {
+   "id": "https://x.com/mattturck/status/2129257899452948713",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Matt Turck",
+   "handle": "mattturck",
+   "text": "Turns out “irrelevant” France actually produces incredible missiles https://t.co/QthzHzxr8o",
+   "date": "2026-12-05T16:53:37.000Z",
+   "summaryZh": "mattturck 调侃说被称「无关紧要」的法国其实造出了很厉害的导弹。"
+  },
+  {
+   "id": "https://x.com/AmandaAskell/status/2129255966562722047",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Amanda Askell",
+   "handle": "AmandaAskell",
+   "text": "I've been heads down for a bit, what did I miss?",
+   "date": "2026-12-05T16:45:56.000Z",
+   "summaryZh": "AmandaAskell 说自己埋头忙了一阵，问大家最近错过了什么。"
+  },
+  {
+   "id": "https://x.com/petergyang/status/2129229507030831527",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Peter Yang",
+   "handle": "petergyang",
+   "text": "Please donate to Jacky's family here. \n\nThe man was working 11 hour shifts trying to make some money for his 11-year old son and 75-year old mother before being murdered: https://t.co/XLg2PADiYQ",
+   "date": "2026-12-05T15:00:48.000Z",
+   "summaryZh": "petergyang 呼吁为 Jacky 的家人捐款，Jacky 生前打 11 小时班养 11 岁儿子和 75 岁母亲，后遭杀害。"
+  },
+  {
+   "id": "https://x.com/adityaag/status/2129159307354931521",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Aditya Agarwal",
+   "handle": "adityaag",
+   "text": "Ok so why is it that food on Indian airlines (Indigo) is so much better than US airlines? \n\nIt is fresher, more flavorful and feels like a better fit for in-the-air food.\n\nThe quality difference is huge!",
+   "date": "2026-12-05T10:21:51.000Z",
+   "summaryZh": "adityaag 吐槽印度 Indigo 航空的飞机餐比美国航司新鲜好吃得多，差距很大。"
+  },
+  {
+   "id": "https://x.com/petergyang/status/2129102952338260449",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Peter Yang",
+   "handle": "petergyang",
+   "text": "Hope his attackers rot in jail https://t.co/1anBTHMX4y",
+   "date": "2026-12-05T06:37:55.000Z",
+   "summaryZh": "petergyang 希望袭击 Jacky 的凶手在监狱里烂掉。"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=8EVMh017XPk",
+   "type": "podcast",
+   "kind": "播客",
+   "name": "AI & I by Every",
+   "handle": "",
+   "title": "Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried",
+   "text": "",
+   "date": "2026-12-04T18:53:36.000Z",
+   "summaryZh": "Every 的播客请来 Basecamp CEO Jason Fried，讨论「SaaS 大灭绝」到底是不是真的。"
   }
  ]
 }
