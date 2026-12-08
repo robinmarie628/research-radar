@@ -1,249 +1,289 @@
 {
- "date": "2026-12-07",
- "generatedAt": "2026-12-07T02:57:57Z",
+ "date": "2026-12-08",
+ "generatedAt": "2026-12-08T07:23:51Z",
  "model": "deepseek-flash",
- "headline": "Gemini iOS 重写砍掉 90% 代码，模型强到不再需要 CLI",
+ "headline": "Google Labs 连发创意工具，agent 能替千人干活，知识管理成新战场",
  "bullets": [
-  "Gemini iOS 聊天界面从 6.4 万行重写到 6 千行，加载更快、动画更顺，团队称靠 Gemini 4 模型完成。",
-  "有开发者感叹最新模型直接打开 sqlite 就能干活，自己写的命令行工具已经用不上了。",
-  "X 的 MCP 被评价很好用，能让任何 agent 基于实时动态做 grounding。",
-  "Nuance Labs 的新虚拟形象被认为刚跨过恐怖谷，引发一波「AI 精神病」式讨论。",
-  "OpenAI 的 sama 转发并称赞了 Anthropic 的一条内容，同时提到一个「有趣的现象」。"
+  "Google Labs 的 Pillowfort 支持 Remix 二创，Pomelli 能把手机相册变成品牌宣传视频。",
+  "Spawn 创始人说 agent 能干约一千人的活，公司可以做到极少人也能 IPO。",
+  "Levie 认为 agent 时代知识管理从最不受待见变成最重要，因为信息过时是失败主因。",
+  "swyx 注意到 Codex 悄悄停更日增长数据，而 Antigravity 已报 500 万用户。",
+  "Vercel 每 3 个月的部署量超过前 10 年总和，rauchg 说自主运营公司的 agent 已经出现。"
  ],
- "sentiment": "整体偏兴奋，主要对模型能力跃升和 agent 落地速度感到乐观，也夹杂对工具被模型取代的轻微感慨。",
- "count": 23,
- "summarised": 23,
+ "sentiment": "整体偏兴奋又带点感慨：兴奋于 agent 和创意工具落地飞快，感慨传统手艺人的价值被重估。",
+ "count": 27,
+ "summarised": 27,
  "posts": [
   {
-   "id": "https://x.com/rauchg/status/2129406860239520128",
+   "id": "https://x.com/levie/status/2130181274728046692",
    "type": "x",
    "kind": "X 动态",
-   "name": "Guillermo Rauch",
-   "handle": "rauchg",
-   "text": "https://t.co/3Z4NESzNKd has passed 20,000 core tests, out of ~30,000 total verifications for each release. It's a compounding investment… the stronger the verification loop, the faster agents can land PRs, the higher the quality of the product… https://t.co/M2WSZxMaoK",
-   "date": "2026-12-06T02:45:32.000Z",
-   "summaryZh": "rauchg 说某项目每次发布要跑约 3 万项验证、已过 2 万核心测试，验证越强 agent 提 PR 越快、产品质量越高。"
+   "name": "Aaron Levie",
+   "handle": "levie",
+   "text": "Context is everything for agents, and will entirely determine whether companies can actually get real leverage from AI or not. If people need access to right data to be productive, agents need it 100X more.\n\nKnowledge management has been one of the most thankless categories of enterprise work for basically the entire history of IT. Now, suddenly it may become one of the most important. \n\nIn most enterprises these projects and programs fail because information becomes stale and out of date. The upside was quite limited because at best you may save employees an hour a day when they’re searching for information they need. Lots of maintenance work, limited upside.\n\nNow, enter Agents. Agents are the first time we have information that can be read and processed at machine speed. And at essentially infinite scale. This means the leverage on accessing the right information goes up dramatically, and the disasters with working with the wrong information are proportionally bad.\n\nThat context lives inside our enterprise information, and the way companies organize, govern, and connect it between people and agents will all but determine how fast they can go with AI. \n\nThis is a huge problem to solve in businesses of all sizes. Tons of opportunity for anyone that can build this out for enterprises today. None of it comes organically - it requires real discipline and effort, but the output gains become enormous.",
+   "date": "2026-12-08T06:02:47.000Z",
+   "summaryZh": "Levie 说 agent 对正确数据的依赖是人 100 倍，知识管理将从最不受待见变成企业 AI 杠杆的关键。"
   },
   {
-   "id": "https://x.com/garrytan/status/2129401771231785389",
+   "id": "https://x.com/swyx/status/2130162035245937082",
    "type": "x",
    "kind": "X 动态",
-   "name": "Garry Tan",
-   "handle": "garrytan",
-   "text": "I would consider this a real canary for true ASI https://t.co/cvveAdMSwf",
-   "date": "2026-12-06T02:25:19.000Z",
-   "summaryZh": "garrytan 转发某内容，称这可以看作真正 ASI 的早期信号。"
+   "name": "Swyx",
+   "handle": "swyx",
+   "text": "basically how @ScottWu46 recruits avengers https://t.co/oK5HoxmRsz https://t.co/ftuhrxJnct",
+   "date": "2026-12-08T04:46:20.000Z",
+   "summaryZh": "swyx 调侃 Scott Wu 招募牛人的方式，配图展示这套“复仇者联盟”式招人法。"
   },
   {
-   "id": "https://x.com/garrytan/status/2129401196611793354",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Garry Tan",
-   "handle": "garrytan",
-   "text": "Bring back the SAT. The University of California system must re-dedicate itself to academic excellence and merit instead of convenient virtue signaling https://t.co/wqjZ2cH9ZD",
-   "date": "2026-12-06T02:23:02.000Z",
-   "summaryZh": "garrytan 呼吁加州大学系统恢复 SAT、回归学术卓越和择优，而不是做廉价的道德表态。"
-  },
-  {
-   "id": "https://x.com/rauchg/status/2129391942257746216",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Guillermo Rauch",
-   "handle": "rauchg",
-   "text": "Cool! Will keep getting faster :) https://t.co/dsayFoW73d",
-   "date": "2026-12-06T01:46:15.000Z",
-   "summaryZh": "rauchg 回复称会继续变快，语气轻松。"
-  },
-  {
-   "id": "https://x.com/joshwoodward/status/2129386299610267982",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Josh Woodward",
-   "handle": "joshwoodward",
-   "text": "✅ Papercut fixed: Gemini iOS app has faster message loading, smoother animations, and better layout precision.\n\nOver time, our Gemini iOS chat view controller had ballooned to 64k lines of architectural debt and paper cuts. One of our engineers rewrote it to 6k lines. 90% less code. Metrics are up across the board. Arm your engineers with the incredible Gemini 4 models!\n\nWe have multiple rewrites like this happening across the app right now. More soon!",
-   "date": "2026-12-06T01:23:50.000Z",
-   "summaryZh": "Gemini iOS 聊天界面从 6.4 万行重写到 6 千行、代码少 90%，加载更快动画更顺，靠 Gemini 4 模型完成。"
-  },
-  {
-   "id": "https://x.com/amasad/status/2129380162903130561",
+   "id": "https://x.com/amasad/status/2130156093502579165",
    "type": "x",
    "kind": "X 动态",
    "name": "Amjad Masad",
    "handle": "amasad",
-   "text": "These new avatars from Nuance Labs seems to have barely crossed the uncanny valley and it’s unlocking a new level of AI psychosis https://t.co/acGfVLlEoa",
-   "date": "2026-12-06T00:59:27.000Z",
-   "summaryZh": "amasad 说 Nuance Labs 的新虚拟形象刚跨过恐怖谷，带来一种新的「AI 精神病」体验。"
+   "text": "It’s great they’re paying engineers with Repetitive Stress Injury (RSI) well https://t.co/pN8msfOX1K",
+   "date": "2026-12-08T04:22:43.000Z",
+   "summaryZh": "Amjad 讽刺给患重复性劳损的工程师高薪，暗指这活干得伤身。"
   },
   {
-   "id": "https://x.com/rauchg/status/2129347953827668189",
+   "id": "https://x.com/swyx/status/2130149628951793938",
    "type": "x",
    "kind": "X 动态",
-   "name": "Guillermo Rauch",
-   "handle": "rauchg",
-   "text": "The 𝕏 MCP has been so useful. Gives any agent the ability to ground on what’s happening!",
-   "date": "2026-12-05T22:51:28.000Z",
-   "summaryZh": "rauchg 夸 X 的 MCP 很好用，能让任何 agent 基于当下发生的事做 grounding。"
+   "name": "Swyx",
+   "handle": "swyx",
+   "text": "i think it is interesting how codex suddenly stopped reporting daily growth numbers one day and nobody complained or missed it\n\nlast updated chart from @petergostev \n\nmeanwhile @_mohansolo now reports 5m antigravity users, where Codex was in May. https://t.co/LtwFo5tysl https://t.co/F9RFec8og9",
+   "date": "2026-12-08T03:57:02.000Z",
+   "summaryZh": "swyx 发现 Codex 某天起不再公布日增长数据也没人追问，而 Antigravity 已报 500 万用户，相当于 Codex 五月的水平。"
   },
   {
-   "id": "https://x.com/nikunj/status/2129344905403412983",
+   "id": "https://x.com/joshwoodward/status/2130138895178506438",
    "type": "x",
    "kind": "X 动态",
-   "name": "Nikunj Kothari",
-   "handle": "nikunj",
-   "text": "Exhibit 34\n\nhttps://t.co/OKNDj2lrak https://t.co/2EmMthJQuO",
-   "date": "2026-12-05T22:39:21.000Z",
-   "summaryZh": "nikunj 只发了一张图并标注「Exhibit 34」，没有更多文字说明。"
+   "name": "Josh Woodward",
+   "handle": "joshwoodward",
+   "text": "Most creative tools force you to start from zero. With Pillowfort by @GoogleLabs, you create from zero or can grab a fun example, hit Remix, and spin it into something new. Remix is popular for memes, videos, and games today, but we think it'll spread to a whole lot more over time!",
+   "date": "2026-12-08T03:14:23.000Z",
+   "summaryZh": "Google Labs 的 Pillowfort 支持从零创作或拿示例点 Remix 二创，作者认为 Remix 会从梗图视频游戏扩散到更多场景。"
   },
   {
-   "id": "https://x.com/steipete/status/2129344796506657146",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Peter Steinberger",
-   "handle": "steipete",
-   "text": "bitter lesson strikes again. Latest gen models don’t need my clis anymore, they just crack open sqlite without issues. https://t.co/loPxgArtJ6",
-   "date": "2026-12-05T22:38:55.000Z",
-   "summaryZh": "steipete 感叹「苦涩教训」再现：最新模型不需要他的 CLI，直接就能打开 sqlite 干活。"
-  },
-  {
-   "id": "https://x.com/mattturck/status/2129334177736904812",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Matt Turck",
-   "handle": "mattturck",
-   "text": "American AI, Chinese Roots? Who is distilling whom - @natolambert https://t.co/pZwAbPhosc https://t.co/ToeZuYPRcB",
-   "date": "2026-12-05T21:56:43.000Z",
-   "summaryZh": "mattturck 转发 natolambert 的内容，抛出「美国 AI 中国根？到底谁在蒸馏谁」的问题。"
-  },
-  {
-   "id": "https://x.com/steipete/status/2129332031926800569",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Peter Steinberger",
-   "handle": "steipete",
-   "text": "/r/dot/claw,grokbot or whatever you use these days.",
-   "date": "2026-12-05T21:48:12.000Z",
-   "summaryZh": "steipete 随口提到自己现在用 /r/dot/claw、grokbot 之类的工具。"
-  },
-  {
-   "id": "https://x.com/steipete/status/2129331569391550546",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Peter Steinberger",
-   "handle": "steipete",
-   "text": "You can share your location to your dot via iMessage. \n\nCombine this with https://t.co/fz4chu9IHW and my dot now plays dj anytime I go to the gym.",
-   "date": "2026-12-05T21:46:21.000Z",
-   "summaryZh": "steipete 说可以通过 iMessage 把位置分享给 dot，配合另一工具后他一去健身房 dot 就自动当 DJ。"
-  },
-  {
-   "id": "https://x.com/sama/status/2129317661616337322",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Sam Altman",
-   "handle": "sama",
-   "text": "The little dot that could: https://t.co/7HH3cayq3f",
-   "date": "2026-12-05T20:51:05.000Z",
-   "summaryZh": "sama 发了一句「The little dot that could」并附链接，表达对某个小项目的欣赏。"
-  },
-  {
-   "id": "https://x.com/nikunj/status/2129290781945213287",
+   "id": "https://x.com/nikunj/status/2130134221817802837",
    "type": "x",
    "kind": "X 动态",
    "name": "Nikunj Kothari",
    "handle": "nikunj",
-   "text": "If you like basketball, slides, swings and airplanes (wait till the end), no better park than Cuernavaca Park in Burlingame https://t.co/gQF9e5vAwq",
-   "date": "2026-12-05T19:04:17.000Z",
-   "summaryZh": "nikunj 推荐 Burlingame 的 Cuernavaca Park，说喜欢篮球、滑梯、秋千和飞机的人别错过。"
+   "text": "Inside AI, there are two wolves..\n\nPeople who've spent their entire lives dedicated to a craft, suddenly feeling powerless. Imagine all the people who wrote code for five to ten years waking up to the possibility that they never have to write code again. Writing code by hand is not important anymore. It's more about the abstractions above it. A lot of my friends who have been coding are feeling that loss of \"I don't even want to code anymore.\" \n\nSame for the people who have been working on a math problem for 5 to 10 years, as experiment after experiment, like Navier-Stokes or the Riemann hypothesis, falls, done with AI. I have definitely seen a lot of FUD with mathematicians. As someone who's not in either of those fields, I have so much deep empathy for this. I'm by no means saying it's done. But you can feel a bit of apathy from them, like oh shit, what was I doing my entire life honing this craft? And it’s completely justified. \n\nAnd then there's the other side, where people are suddenly so free. Think about the average consumer or a product person like me. The people I end up talking to are more on that bright side, people with agency who are suddenly unshackled. Someone who has strong distribution or sales is finally able to build the product of their dreams. \n\nThe surgeon who was shackled with software has now built their own software to run things end to end. A friend's grandma, who discovered this just by chatting through Muse, can now set up a shop and build tools to teach. Those people are on cloud nine. They don't have to be limited to their knowledge of doing things. Just them and AI, with a lot of persistence and agency and asking deep, curious questions, are going to achieve something that was not even possible for me to think about in my lifetime. Their greatest barrier is just time and agency.\n\nIt's crazy that this is the bifurcated world we live in, where people are having either an existential crisis or bliss, with a huge valley in the middle. I don't think anybody wins per se. The abstraction levels will keep getting higher as recursive self-improvement from these models increases, and we need to be open to the mindset that the future is about continuing to be more ambitious, and it's us AND AI.",
+   "date": "2026-12-08T02:55:49.000Z",
+   "summaryZh": "Nikunj 说写代码和攻数学难题的人正感到失落，因为 AI 让手写代码不再重要，重点转向更高层抽象。"
   },
   {
-   "id": "https://x.com/sama/status/2129287327281508447",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Sam Altman",
-   "handle": "sama",
-   "text": "This is an interesting phenomenon: https://t.co/yKbrVCZbX3",
-   "date": "2026-12-05T18:50:33.000Z",
-   "summaryZh": "sama 转发某内容并评论「这是个有趣的现象」。"
-  },
-  {
-   "id": "https://x.com/sama/status/2129286759980941733",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Sam Altman",
-   "handle": "sama",
-   "text": "Very much appreciate this from Anthropic! https://t.co/qN8lEzNz2E",
-   "date": "2026-12-05T18:48:18.000Z",
-   "summaryZh": "sama 转发并表示感谢 Anthropic 的某个做法。"
-  },
-  {
-   "id": "https://x.com/petergyang/status/2129282978430001171",
+   "id": "https://x.com/petergyang/status/2130132842059534504",
    "type": "x",
    "kind": "X 动态",
    "name": "Peter Yang",
    "handle": "petergyang",
-   "text": "Common sense steps that the US should take in the short term:\n\n1. Introduce more severe consequences for repeat offenders. Criminals (including minors) who have committed violent crime should NOT be released after a short period of time and should be closely monitored even after they're released. \n\n2. Install cameras in high crime areas. Say what you want about China but they have cameras everywhere and as a result violent crime is very low. I feel safer walking in cities there at night with my family than in any major city in the US.\n\nThere are probably longer-term solutions to improve the family environment that these criminals are growing up in. Someone more informed than me can talk about that.\n\nDonate to Jacky's family here: https://t.co/D3soPXGqzR",
-   "date": "2026-12-05T18:33:16.000Z",
-   "summaryZh": "petergyang 提出美国短期治安建议：对累犯加重惩罚、暴力犯罪者不得短期释放、在高犯罪区装摄像头。"
+   "text": "Still can't believe a f'ing 12-year-old jumped in the air and stomped on the head and neck of Jacky while he was already down. Honestly am still angry about this.",
+   "date": "2026-12-08T02:50:20.000Z",
+   "summaryZh": "Peter Yang 对一名 12 岁孩子踩踏已倒地的 Jacky 头部颈部感到愤怒，至今难以释怀。"
   },
   {
-   "id": "https://x.com/mattturck/status/2129257899452948713",
+   "id": "https://x.com/garrytan/status/2130125584378528197",
    "type": "x",
    "kind": "X 动态",
-   "name": "Matt Turck",
-   "handle": "mattturck",
-   "text": "Turns out “irrelevant” France actually produces incredible missiles https://t.co/QthzHzxr8o",
-   "date": "2026-12-05T16:53:37.000Z",
-   "summaryZh": "mattturck 调侃说被称「无关紧要」的法国其实造出了很厉害的导弹。"
+   "name": "Garry Tan",
+   "handle": "garrytan",
+   "text": "AI means if you can talk, you can build\n\nhttps://t.co/me2vJrhTih https://t.co/jzFf5nuE4R",
+   "date": "2026-12-08T02:21:29.000Z",
+   "summaryZh": "Garry Tan 说 AI 让“会说话就能做产品”，门槛被彻底拉低。"
   },
   {
-   "id": "https://x.com/AmandaAskell/status/2129255966562722047",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Amanda Askell",
-   "handle": "AmandaAskell",
-   "text": "I've been heads down for a bit, what did I miss?",
-   "date": "2026-12-05T16:45:56.000Z",
-   "summaryZh": "AmandaAskell 说自己埋头忙了一阵，问大家最近错过了什么。"
-  },
-  {
-   "id": "https://x.com/petergyang/status/2129229507030831527",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Peter Yang",
-   "handle": "petergyang",
-   "text": "Please donate to Jacky's family here. \n\nThe man was working 11 hour shifts trying to make some money for his 11-year old son and 75-year old mother before being murdered: https://t.co/XLg2PADiYQ",
-   "date": "2026-12-05T15:00:48.000Z",
-   "summaryZh": "petergyang 呼吁为 Jacky 的家人捐款，Jacky 生前打 11 小时班养 11 岁儿子和 75 岁母亲，后遭杀害。"
-  },
-  {
-   "id": "https://x.com/adityaag/status/2129159307354931521",
+   "id": "https://x.com/adityaag/status/2130122426575204644",
    "type": "x",
    "kind": "X 动态",
    "name": "Aditya Agarwal",
    "handle": "adityaag",
-   "text": "Ok so why is it that food on Indian airlines (Indigo) is so much better than US airlines? \n\nIt is fresher, more flavorful and feels like a better fit for in-the-air food.\n\nThe quality difference is huge!",
-   "date": "2026-12-05T10:21:51.000Z",
-   "summaryZh": "adityaag 吐槽印度 Indigo 航空的飞机餐比美国航司新鲜好吃得多，差距很大。"
+   "text": "Give this kid a Fields Medal already. https://t.co/M46eA2mO7x",
+   "date": "2026-12-08T02:08:56.000Z",
+   "summaryZh": "Aditya 感叹某个孩子太厉害，直接该给菲尔兹奖。"
   },
   {
-   "id": "https://x.com/petergyang/status/2129102952338260449",
+   "id": "https://x.com/petergyang/status/2130105107627102466",
    "type": "x",
    "kind": "X 动态",
    "name": "Peter Yang",
    "handle": "petergyang",
-   "text": "Hope his attackers rot in jail https://t.co/1anBTHMX4y",
-   "date": "2026-12-05T06:37:55.000Z",
-   "summaryZh": "petergyang 希望袭击 Jacky 的凶手在监狱里烂掉。"
+   "text": "\"We will never hire a thousand people.\"\n\nFrom @jsnnsa at @spawn:\n\n\"This is mostly because agents can now do about a thousand people's worth of work.\n\nIn 2024, when I started Spawn, I tweeted something like, I think it's possible to build a company that IPOs with less than 20 people.\n\nThis view hasn't changed. If anything, I think it's fewer people.\"\n\n📌 Watch our full episode here: https://t.co/DQer8P4J21",
+   "date": "2026-12-08T01:00:07.000Z",
+   "summaryZh": "Spawn 的 jsnnsa 说不会招一千人，因为 agent 能干约一千人的活，他 2024 年就认为不到 20 人也能做出 IPO 公司。"
   },
   {
-   "id": "https://www.youtube.com/watch?v=8EVMh017XPk",
+   "id": "https://x.com/petergyang/status/2130101382900510794",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Peter Yang",
+   "handle": "petergyang",
+   "text": "@ahuja_karan @grok what are the top 5 questions people want to know",
+   "date": "2026-12-08T00:45:19.000Z",
+   "summaryZh": "Peter Yang 让 Grok 列出人们最想知道的五个问题。"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=Ra9R_egIXLQ",
    "type": "podcast",
    "kind": "播客",
-   "name": "AI & I by Every",
+   "name": "Latent Space",
    "handle": "",
-   "title": "Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried",
+   "title": "🔬 How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
    "text": "",
-   "date": "2026-12-04T18:53:36.000Z",
-   "summaryZh": "Every 的播客请来 Basecamp CEO Jason Fried，讨论「SaaS 大灭绝」到底是不是真的。"
+   "date": "2026-12-07T22:44:03.000Z",
+   "summaryZh": "Latent Space 播客请 Multiply Labs 的 Fred Parietti 讲如何为单个病人建“工厂”，即个性化制药生产。"
+  },
+  {
+   "id": "https://x.com/swyx/status/2130027441737568402",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Swyx",
+   "handle": "swyx",
+   "text": "@pangram my keynote is about 20 mins in to the livestream https://t.co/Y0rIGYoml7",
+   "date": "2026-12-07T19:51:30.000Z",
+   "summaryZh": "swyx 提醒自己的主题演讲在直播约 20 分钟处开始。"
+  },
+  {
+   "id": "https://x.com/joshwoodward/status/2130022205451026576",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Josh Woodward",
+   "handle": "joshwoodward",
+   "text": "Most small businesses already have the photos and phone clips. Editing is the bottleneck. Pomelli in @GoogleLabs now turns them into vertical promo videos, highlight reels, and looping clips in your brand's colors and fonts. Enjoy! https://t.co/1C91QUuvBJ",
+   "date": "2026-12-07T19:30:42.000Z",
+   "summaryZh": "Google Labs 的 Pomelli 能把小企业现成的照片和手机片段变成品牌配色的竖版宣传视频、集锦和循环短片，解决剪辑瓶颈。"
+  },
+  {
+   "id": "https://x.com/amasad/status/2130021644710396273",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Amjad Masad",
+   "handle": "amasad",
+   "text": "Enterprise Vibe Coding with Replit is #1 business best seller in one of Japan’s largest bookstores. https://t.co/oadL8NUJku",
+   "date": "2026-12-07T19:28:28.000Z",
+   "summaryZh": "Amjad 晒出《Enterprise Vibe Coding with Replit》成为日本一家大型书店商业类畅销榜第一。"
+  },
+  {
+   "id": "https://x.com/rauchg/status/2130009338416951585",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Guillermo Rauch",
+   "handle": "rauchg",
+   "text": "I was going to post a “request for startups” for agents that build autonomous companies. \n\nBut they’re already here. The future is happening so fast 😊 https://t.co/qyhxCJI7zt",
+   "date": "2026-12-07T18:39:34.000Z",
+   "summaryZh": "rauchg 本想征集做自主运营公司的 agent 创业项目，结果发现这类公司已经出现了，感叹未来来得太快。"
+  },
+  {
+   "id": "https://x.com/rauchg/status/2130002505111400901",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Guillermo Rauch",
+   "handle": "rauchg",
+   "text": "Vercel Sandbox can now stream VTA6 at 120fps https://t.co/ynR5fqnFaC",
+   "date": "2026-12-07T18:12:25.000Z",
+   "summaryZh": "rauchg 宣布 Vercel Sandbox 现在能以 120fps 串流 VTA6。"
+  },
+  {
+   "id": "https://x.com/GoogleLabs/status/2129999575306187070",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Google Labs",
+   "handle": "GoogleLabs",
+   "text": "Turn your camera roll into promotional videos for your business 🤯\n\nStarting today, Pomelli is adding THREE new video formats:\n\n—Multi-scene promo videos\n—Highlight reels\n—Hands-on product demos\n\nTry it today: https://t.co/ocuo0qRaKy https://t.co/0HcFZ1YgjL",
+   "date": "2026-12-07T18:00:46.000Z",
+   "summaryZh": "Google Labs 宣布 Pomelli 新增三种视频格式：多场景宣传片、集锦和实操产品演示，把相册变成商业宣传视频。"
+  },
+  {
+   "id": "https://x.com/thenanyu/status/2129986998673068457",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Nan Yu",
+   "handle": "thenanyu",
+   "text": "there's a lot of alpha in muting things that pyo https://t.co/Sw3FDxkvwE",
+   "date": "2026-12-07T17:10:48.000Z",
+   "summaryZh": "Nanyu 说把某些东西静音能带来很多额外收益。"
+  },
+  {
+   "id": "https://x.com/joshwoodward/status/2129985085416042684",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Josh Woodward",
+   "handle": "joshwoodward",
+   "text": "Neon has unlocked a new era of coding, and Easter eggs. Fun awaits! :)",
+   "date": "2026-12-07T17:03:12.000Z",
+   "summaryZh": "Josh Woodward 说 Neon 开启了编码和彩蛋的新时代，趣味十足。"
+  },
+  {
+   "id": "https://x.com/ryolu_/status/2129983303457579247",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Ryo Lu",
+   "handle": "ryolu_",
+   "text": "works on iPhone, iPad, iPhone Duo\nget it here:\n\nhttps://t.co/ylBy8Ms5gX",
+   "date": "2026-12-07T16:56:07.000Z",
+   "summaryZh": "Ryan Lu 宣布产品支持 iPhone、iPad 和 iPhone Duo，并给出下载链接。"
+  },
+  {
+   "id": "https://x.com/rauchg/status/2129983256737259716",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Guillermo Rauch",
+   "handle": "rauchg",
+   "text": "Every 3 months, Vercel is adding more deployments than the first 10 years of its existence combined https://t.co/qFbMHIFqph",
+   "date": "2026-12-07T16:55:56.000Z",
+   "summaryZh": "rauchg 说 Vercel 现在每 3 个月新增的部署量超过它前 10 年总和。"
+  },
+  {
+   "id": "https://x.com/ryolu_/status/2129983077518922230",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Ryo Lu",
+   "handle": "ryolu_",
+   "text": "how about high density UI… \non a phone?\n\nryOS now available on the App Store https://t.co/I619V7jNOe https://t.co/87v5Ekzyjo",
+   "date": "2026-12-07T16:55:13.000Z",
+   "summaryZh": "Ryan Lu 宣布 ryOS 上架 App Store，主打在手机上做高密度 UI。"
+  },
+  {
+   "id": "https://x.com/amasad/status/2129955003079250084",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Amjad Masad",
+   "handle": "amasad",
+   "text": "In 1956, the year AI was established as a field, the first major application was an automated theorem prover.\n\nBertrand Russell, who had spent a decade working on Principia Mathematica, loved it and predicted that “everything in deductive logic can be done by a machine.”\n\nIt only took 70 years.",
+   "date": "2026-12-07T15:03:40.000Z",
+   "summaryZh": "Amjad 回顾 1956 年 AI 领域确立时首个大应用是自动定理证明，罗素预言机器能做演绎逻辑的一切，这花了 70 年。"
+  },
+  {
+   "id": "https://x.com/nikunj/status/2129951697485328598",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Nikunj Kothari",
+   "handle": "nikunj",
+   "text": "Fastest way to get your phone to panic is to have \n\na) two overlapping meetings and \n\nb) have agents reading that calendar\n\nMuse, Instinct, Wabi, Dots, Poke, Grok Bot all woke up and mass panicked 😅 https://t.co/q13DPx8k5Q",
+   "date": "2026-12-07T14:50:31.000Z",
+   "summaryZh": "Nikunj 调侃两个会议撞车、又有多个 agent 读日历，结果 Muse、Instinct、Wabi、Dots、Poke、Grok Bot 集体恐慌。"
+  },
+  {
+   "id": "https://x.com/garrytan/status/2129937329930518559",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Garry Tan",
+   "handle": "garrytan",
+   "text": "AI has real world benefits and we are seeing it in healthcare now \n\nJust scratching the surface https://t.co/TEif4FERvP",
+   "date": "2026-12-07T13:53:26.000Z",
+   "summaryZh": "Garry Tan 说 AI 在医疗等现实领域已有实际收益，目前才刚起步。"
+  },
+  {
+   "id": "https://x.com/ryolu_/status/2129929845006303729",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Ryo Lu",
+   "handle": "ryolu_",
+   "text": "went on a Taiwanese podcast where i shared my life story, how hot pot with @ivanhzhao and Grok @bot led me to Taipei, and a choice we face now: use software to replace humans, or unlock a new renaissance\n\nwatch on YouTube: https://t.co/zjROql0yTn",
+   "date": "2026-12-07T13:23:41.000Z",
+   "summaryZh": "Ryan Lu 在台湾播客讲自己因火锅和 Grok 聊天机器人来到台北，并提出选择：用软件替代人，还是开启新文艺复兴。"
   }
  ]
 }
