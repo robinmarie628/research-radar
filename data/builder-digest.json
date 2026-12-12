@@ -1,369 +1,409 @@
 {
- "date": "2026-12-11",
- "generatedAt": "2026-12-11T11:16:30Z",
+ "date": "2026-12-12",
+ "generatedAt": "2026-12-12T11:37:26Z",
  "model": "deepseek-flash",
- "headline": "Claude Duet 正式上线，AI 助手开始接管你的邮箱和日程",
+ "headline": "GPT-6.3 Astra 发布，OpenAI 11 岁生日当天重置额度",
  "bullets": [
-  "Claude Duet 登陆 iOS、Android、Mac 和网页，Pro/Max/Ultra/Team 计划免排队可用，能直接启动 Claude Code 会话。",
-  "Duet 减少了约三分之一的确认询问，邮件、日历、文档类操作可以少问直接做，但付款和删除仍要你点头。",
-  "Vercel 用内部最难的问题做了 stealth 评测，结论是 Fable 最聪明、Neon 性价比最高，但模型离完美还远。",
-  "Replit 的 Amasad 主张用公开数据训练的基座模型应该开源，还做了件印着模型权重的 T 恤叫板监管。",
-  "Builder 们反复在聊：agent 跑得越久越难管，评测工程正在取代开发体验工程。"
+  "OpenAI 发布 GPT-6.3 Astra，官方称用量是 3 倍，重置额度也 3 倍更猛。",
+  "Builder 们实测 Astra 写代码、做 3D 场景、突破 ML 瓶颈，但吐槽模型选择器太乱。",
+  "Levie 说 agent 产品管理变了：以前要层层约束模型，现在要拆掉限制、扩大安全工具范围。",
+  "Google Labs 的 Project Genie 开放给所有人免订阅体验，Ultra 用户还能自己开直播。",
+  "Vercel 用 AI 加速自己造自己，rauchg 感叹当初质疑 AI 写代码的人现在没话说了。"
  ],
- "sentiment": "兴奋中带着焦虑——兴奋的是 Duet 这类 agent 真能干活了，焦虑的是模型和工具每周都在变，跟不上就掉队。",
- "count": 35,
- "summarised": 35,
+ "sentiment": "整体兴奋偏观望：兴奋于 Astra 的能力跃升，但也在吐槽模型版本太多、选择困难，以及 AI 生成内容同质化。",
+ "count": 39,
+ "summarised": 39,
  "posts": [
   {
-   "id": "https://x.com/amasad/status/2131273343470915880",
+   "id": "https://x.com/thsottiaux/status/2131634402371518654",
    "type": "x",
    "kind": "X 动态",
-   "name": "Amjad Masad",
-   "handle": "amasad",
-   "text": "AI trained on public data should be a public good.\n\nAt Replit we were one of the first companies to train coding models back in 22-23, and to me it made obvious ethical sense that since the model was trained on open-source it had to be open-source.\n\nAt minimum pretrained base models should be public while companies can keep private models post-trained on private data and environments.",
-   "date": "2026-12-11T06:22:16.000Z",
-   "summaryZh": "Amasad 认为用公开数据训练的基座模型就该开源，私有数据后训练的模型可以闭源，这是伦理底线。"
+   "name": "Thibault Sottiaux",
+   "handle": "thsottiaux",
+   "text": "GPT-6.3 Astra answers well to time-based constraints. \n\nTry telling it \"Quick, I need this in 2 mins\" or \"You can take 20 mins on this, no problem it's not urgent and I prefer it to be very polished\".",
+   "date": "2026-12-12T06:17:00.000Z",
+   "summaryZh": "GPT-6.3 Astra 对时间约束反应好，告诉它“2 分钟内要”或“可以花 20 分钟做精细”效果不同。"
   },
   {
-   "id": "https://x.com/garrytan/status/2131265227027312837",
+   "id": "https://x.com/swyx/status/2131621015105294557",
    "type": "x",
    "kind": "X 动态",
-   "name": "Garry Tan",
-   "handle": "garrytan",
-   "text": "Keep open weight models legal https://t.co/Rw7c40ApJx",
-   "date": "2026-12-11T05:50:01.000Z",
-   "summaryZh": "Garry Tan 呼吁保住开放权重模型的合法地位。"
+   "name": "Swyx",
+   "handle": "swyx",
+   "text": "@pangram few more takes, mostly slop\n\n- https://t.co/idzmetKLfO\n- https://t.co/gr5TYflTbp\n- https://t.co/Ce8d1Iz8Lk\n\nslop has always existed, the game is finding the signal",
+   "date": "2026-12-12T05:23:48.000Z",
+   "summaryZh": "swyx 说大部分内容都是垃圾，垃圾一直存在，关键是找到信号。"
   },
   {
-   "id": "https://x.com/nikunj/status/2131236854351704359",
+   "id": "https://x.com/nikunj/status/2131605451796275568",
    "type": "x",
    "kind": "X 动态",
    "name": "Nikunj Kothari",
    "handle": "nikunj",
-   "text": "Excited to head home (Ahmedabad) after what seems like an eon. \n\n(Sent in the ✈️ courtesy @Starlink) https://t.co/WdvJeGRqHe",
-   "date": "2026-12-11T03:57:17.000Z",
-   "summaryZh": "Nikunj 用 Starlink 在飞机上发帖，说终于要回老家 Ahmedabad 了。"
+   "text": "I’m excited for 6.3 Astra but @OpenAI what in the model picker is going on here..\n\nWhat’s default vs latest vs 6.3 Astra?\n\nEven someone like me that spends 3 hours+ a day on models, I can no longer understand what to use for what 😅 https://t.co/S4lyoRsibN",
+   "date": "2026-12-12T04:21:57.000Z",
+   "summaryZh": "nikunj 吐槽 OpenAI 模型选择器太乱，每天花 3 小时用模型也搞不清默认、最新和 Astra 该用哪个。"
   },
   {
-   "id": "https://x.com/steipete/status/2131220746634695036",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Peter Steinberger",
-   "handle": "steipete",
-   "text": "Pushing releases while ignoring security reports is pretty wild. \n238 million downloads per month. https://t.co/qLikiy4HvO",
-   "date": "2026-12-11T02:53:16.000Z",
-   "summaryZh": "steipete 吐槽某项目月下载 2.38 亿次却无视安全报告，照样发版，太离谱。"
-  },
-  {
-   "id": "https://x.com/petergyang/status/2131199082932977989",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Peter Yang",
-   "handle": "petergyang",
-   "text": "LinkedIn is so trash with the AI slop. \n\nAt least with X I can have my Grok @bot blocking all the AI slop reply douches. \n\nI swear we're going to see the death of social media if this doesn't come under control soon. https://t.co/9jKRd7vjW1",
-   "date": "2026-12-11T01:27:11.000Z",
-   "summaryZh": "Peter Yang 嫌 LinkedIn 上 AI 垃圾内容太多，靠 Grok 机器人屏蔽 X 上的 AI 回复，担心社媒会因此死掉。"
-  },
-  {
-   "id": "https://x.com/garrytan/status/2131197890781679832",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Garry Tan",
-   "handle": "garrytan",
-   "text": "NIMBYs gonna NIMBY https://t.co/O3ELpty0PW",
-   "date": "2026-12-11T01:22:27.000Z",
-   "summaryZh": "Garry Tan 一句吐槽：反对建设的 NIMBY 永远还是 NIMBY。"
-  },
-  {
-   "id": "https://x.com/realmadhuguru/status/2131193127457403283",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Madhu Guru",
-   "handle": "realmadhuguru",
-   "text": "model intelligence is growing exponentially. can our larp game keep up ?\n\nit’s been a great year for larping on X -  we pretended to be mind blown over navier stokes and riemann hypothesis like we’ve been thinking about it our whole life, argued about what true math is and confidently posted about p = bqp .\n\nbut our larping needs to generalize across domains. \n\nsoon there will be breakthroughs in biology, medicine, and materials science. \n\nwe’ll need to develop strong opinions on all of them within hours.\n\nprepare.",
-   "date": "2026-12-11T01:03:31.000Z",
-   "summaryZh": "Madhu Guru 调侃模型智能指数增长，大家装懂数学的表演也得跟上，接下来该装懂生物和医学了。"
-  },
-  {
-   "id": "https://x.com/thenanyu/status/2131187733632803158",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Nan Yu",
-   "handle": "thenanyu",
-   "text": "product manager https://t.co/mipmcMw4ux",
-   "date": "2026-12-11T00:42:05.000Z",
-   "summaryZh": "Nan Yu 发了个产品经理相关的链接，没多说什么。"
-  },
-  {
-   "id": "https://x.com/petergyang/status/2131183066236465495",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Peter Yang",
-   "handle": "petergyang",
-   "text": "I had dinner with @kevinhou22 from the @antigravity team last night and naturally had to complain to him about various missing features and let's just say they're cooking something with the harness akin to the jump from Gemini 3.5 to Neon.",
-   "date": "2026-12-11T00:23:33.000Z",
-   "summaryZh": "Peter Yang 和 antigravity 团队的人吃饭，听说他们正在打磨 harness，幅度堪比 Gemini 3.5 到 Neon 的跃升。"
-  },
-  {
-   "id": "https://x.com/mattturck/status/2131170165882773775",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Matt Turck",
-   "handle": "mattturck",
-   "text": "So Datadog built a database on ClickHouse's turf; ClickHouse had been building into Datadog's turf; everyone overlaps with Databricks, which overlaps with Snowflake &amp; ClickHouse, and Microsoft competes &amp; partners with all of them\n\nFollow for more helpful data infra clarification https://t.co/ky3Sz145kU",
-   "date": "2026-12-10T23:32:17.000Z",
-   "summaryZh": "Matt Turck 梳理数据基础设施混战：Datadog、ClickHouse、Databricks、Snowflake 互相踩地盘，微软既竞争又合作。"
-  },
-  {
-   "id": "https://x.com/petergyang/status/2131165678736740736",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Peter Yang",
-   "handle": "petergyang",
-   "text": "I basically only read my emails through my agents now but @rsg's app might just bring me back to visit my inbox.\n\nIt's beautifully designed and the onboarding is quite thoughtful as well. Check it out below for iOS/Android.\n\nNot a paid promo I just like the app 🙂 https://t.co/yCONaR6x6e https://t.co/dZWBGN9DGZ",
-   "date": "2026-12-10T23:14:27.000Z",
-   "summaryZh": "Peter Yang 说自己现在只通过 agent 读邮件，但 rsg 的邮件 App 设计漂亮、引导用心，可能把他拉回收件箱。"
-  },
-  {
-   "id": "https://x.com/thsottiaux/status/2131157105940038072",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Thibault Sottiaux",
-   "handle": "thsottiaux",
-   "text": "What else should we improvel? https://t.co/KntPA2mMe7",
-   "date": "2026-12-10T22:40:23.000Z",
-   "summaryZh": "thsottiaux 发帖问大家还希望他们改进什么。"
-  },
-  {
-   "id": "https://x.com/thsottiaux/status/2131156698006159392",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Thibault Sottiaux",
-   "handle": "thsottiaux",
-   "text": "Entering an era of leaps and breakthroughs https://t.co/NT5pOKp8f9",
-   "date": "2026-12-10T22:38:46.000Z",
-   "summaryZh": "thsottiaux 宣布进入一个飞跃和突破的时代。"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=BSh9_j5MtOA",
-   "type": "podcast",
-   "kind": "播客",
-   "name": "Latent Space",
-   "handle": "",
-   "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
-   "text": "",
-   "date": "2026-12-10T21:51:50.000Z",
-   "summaryZh": "Latent Space 与 Syntax.fm 联合做了一期节目，拆解估值 130 亿美元的 vibe coding 产品 Lovable 的工程内幕。"
-  },
-  {
-   "id": "https://x.com/mattturck/status/2131126602989760644",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Matt Turck",
-   "handle": "mattturck",
-   "text": "This conversation with the excellent @matanSF on AI vs encryption, software factories and self-writing code is also available on Spotify, Apple Podcasts and here on YouTube:\n\nhttps://t.co/45YbXNnKpW",
-   "date": "2026-12-10T20:39:11.000Z",
-   "summaryZh": "Matt Turck 推荐他与 Factory CEO Matan 关于 AI 与加密、软件工厂和自写代码的对话，各播客平台都能听。"
-  },
-  {
-   "id": "https://x.com/mattturck/status/2131126601186189373",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Matt Turck",
-   "handle": "mattturck",
-   "text": "\"Every piece of software will need to be continuously rewritten\": my conversation with @matanSF, CEO of @factory \n\n0:58 AI vs. encryption: worry, but don't panic\n3:53 \"Haul ass\": how urgent is the migration?\n5:22 Factory shipped an open-source fix in 24 hours\n7:03 Why agents crush needle-in-a-haystack work\n10:16 Why engineers will become security engineers\n10:58 Are AI models too powerful to release fast?\n13:18 Why all software will be rewritten, nonstop\n15:30 Software factories: you already have one\n18:58 Why bragging about 50 agents misses the point\n22:17 The IDE isn't dead, but it's not the future\n29:09 Where enterprises start: cyber comes first\n32:15 More code, same output: the review bottleneck\n33:45 Why coding was never the hard part of software\n37:41 Agents that run for weeks: Missions, Workstreams\n40:48 Beating context rot in long-running agents\n42:46 Should agents approve other agents' code?\n44:11 Why model-agnostic harnesses perform better\n46:19 MCP tools or a sandbox? Give agents a computer\n47:29 Will the model labs swallow the harness?\n49:05 Do enterprises actually use open models? \n51:00 Open vs. closed: how enterprises really choose\n55:39 In parts of Factory, 70% of code is AI-written\n56:42 A foot in both worlds: frontier and enterprise\n58:41 Think 2x, not 10%: who wins with agents\n1:00:58 \"Live every moment to the point of tears\"",
-   "date": "2026-12-10T20:39:10.000Z",
-   "summaryZh": "Factory CEO Matan 认为所有软件都要被持续重写，agent 擅长大海捞针式工作，工程师将变成安全工程师，评审才是瓶颈。"
-  },
-  {
-   "id": "https://x.com/amasad/status/2131109776130252818",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Amjad Masad",
-   "handle": "amasad",
-   "text": "In the spirit of the '90s RSA T-shirts that protested government restrictions on encryption, I made a T-shirt containing the full weight of a language model downloaded from Hugging Face.\n\nCOME AND TRACE IT. https://t.co/dZoUmMd8id",
-   "date": "2026-12-10T19:32:19.000Z",
-   "summaryZh": "Amasad 效仿 90 年代 RSA 抗议 T 恤，做了件印着 Hugging Face 模型全部权重的 T 恤，叫板监管：来追踪啊。"
-  },
-  {
-   "id": "https://x.com/bcherny/status/2131105499487887415",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Boris Cherny",
-   "handle": "bcherny",
-   "text": "I talk through my to-do list with Duet on walks, and by the time I’m back Claude either has a working PR or the code is already landed and ready for me to use. From the same thread, I can start a Project or a Claude Code session, or check on one that’s running on my computer.\n\nReally excited that it’s out of research preview and in many more places today. No waitlist on Pro, Max, Ultra and Team plans where it’s available. Try it and tell me what you’d change.",
-   "date": "2026-12-10T19:15:19.000Z",
-   "summaryZh": "Boris 说散步时跟 Duet 聊待办，回来 Claude 已经开好 PR 或代码落地，Duet 已结束研究预览，多个付费计划免排队。"
-  },
-  {
-   "id": "https://x.com/garrytan/status/2131100120309694571",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Garry Tan",
-   "handle": "garrytan",
-   "text": "Speech to speech is a huge deal for multi-modal models doing real work https://t.co/kN0wN0ZXy1",
-   "date": "2026-12-10T18:53:57.000Z",
-   "summaryZh": "Garry Tan 认为语音对语音对多模态模型干实事是件大事。"
-  },
-  {
-   "id": "https://x.com/claudeai/status/2131090980371575010",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Claude",
-   "handle": "claudeai",
-   "text": "Claude Duet is on iOS, Android, Mac, and web. Enterprise plans can request private beta access through our sales team, and we're working to bring it to the EEA, the UK, and Switzerland next.\n\nGet the app: https://t.co/kNwzHHeqCg\nRead more: https://t.co/Y2v5T3fI9o",
-   "date": "2026-12-10T18:17:38.000Z",
-   "summaryZh": "Claude Duet 已上 iOS、Android、Mac 和网页，企业版可申请私测，下一步进 EEA、英国和瑞士。"
-  },
-  {
-   "id": "https://x.com/claudeai/status/2131090978971033981",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Claude",
-   "handle": "claudeai",
-   "text": "Many early users enjoy having a separate app that's built for coordinating their work across Claude.\n\nYou can start a project or Claude Code session from Claude Duet, and choose what it can read and act on.",
-   "date": "2026-12-10T18:17:37.000Z",
-   "summaryZh": "Claude 官方说很多早期用户喜欢用独立 App 统一调度 Claude 工作，可从 Duet 启动项目或 Claude Code 会话并限定权限。"
-  },
-  {
-   "id": "https://x.com/claudeai/status/2131090975585914994",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Claude",
-   "handle": "claudeai",
-   "text": "Claude Duet now asks about a third less often before starting email, calendar, and document-related work. You can also tell it once which steps it can take without asking.\n\nIt's still designed to ask for your approval before higher-risk actions like payments and deletions. https://t.co/SCvqsFdNpy",
-   "date": "2026-12-10T18:17:36.000Z",
-   "summaryZh": "Claude Duet 在邮件、日历、文档任务前少问约三分之一，可一次性授权步骤，但付款和删除仍要审批。"
-  },
-  {
-   "id": "https://x.com/amasad/status/2131086456257167603",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Amjad Masad",
-   "handle": "amasad",
-   "text": "Cool use case of Missions https://t.co/FM0LnIe3ga",
-   "date": "2026-12-10T17:59:39.000Z",
-   "summaryZh": "Amasad 分享了一个 Missions 的酷炫用法。"
-  },
-  {
-   "id": "https://x.com/swyx/status/2131084461878235156",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Swyx",
-   "handle": "swyx",
-   "text": "@sanmikoyejo and @LesterMackey and @mark_riedl i'd be happy to put us at https://t.co/wePnOvERaw forward to host neurips in sf",
-   "date": "2026-12-10T17:51:44.000Z",
-   "summaryZh": "swyx 表示愿意牵头在旧金山办 NeurIPS 卫星会。"
-  },
-  {
-   "id": "https://x.com/rauchg/status/2131082259918938388",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Guillermo Rauch",
-   "handle": "rauchg",
-   "text": "We made much harder, stealth @nextjs evals with @harborframework (which powers terminal-bench).\n\nWe based them on the hardest internal problems we've solved in @vercel codebases, like subtle edge cases that led to product defects.\n\nThe data confirms the vibes. Fable is the smartest model in the world by IQ. Neon is the best price-performance, most effective model you can get today.\n\nBut models have a long way to go still. Our job has shifted from \"DX engineering\" to \"eval engineering,\" to get the agents to perform the best they can.",
-   "date": "2026-12-10T17:42:59.000Z",
-   "summaryZh": "Rauchg 用 Vercel 内部最难的问题做了 stealth 评测，结论是 Fable 最聪明、Neon 性价比最高，但模型还差得远，工作重心已转向评测工程。"
-  },
-  {
-   "id": "https://x.com/swyx/status/2131082118365319305",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Swyx",
-   "handle": "swyx",
-   "text": "ok who do i gotta ask to host NeurIPS 2027 satellite in SF?\n\nwe host good conferences https://t.co/t94UzxRJmP",
-   "date": "2026-12-10T17:42:25.000Z",
-   "summaryZh": "swyx 问该找谁才能在旧金山办 NeurIPS 2027 卫星会，自夸他们办会质量好。"
-  },
-  {
-   "id": "https://x.com/danshipper/status/2131080867108069781",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Dan Shipper",
-   "handle": "danshipper",
-   "text": "every company needs a frontier team 🎯 https://t.co/aLkyUqDC5N",
-   "date": "2026-12-10T17:37:26.000Z",
-   "summaryZh": "Dan Shipper 认为每家公司都需要一个前沿团队。"
-  },
-  {
-   "id": "https://x.com/thenanyu/status/2131080812401737931",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Nan Yu",
-   "handle": "thenanyu",
-   "text": "We've heard your feedback about the app becoming too complex and the design team has done a big round of simplification.\n\nThings are starting to feel much nicer in codex and we will continue to push the quality and usability bar further https://t.co/1qZtIGcSjt",
-   "date": "2026-12-10T17:37:13.000Z",
-   "summaryZh": "Nan Yu 说收到 App 太复杂的反馈，设计团队做了一轮大简化，codex 体验变好，还会继续提升质量。"
-  },
-  {
-   "id": "https://x.com/joshwoodward/status/2131074440427688400",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Josh Woodward",
-   "handle": "joshwoodward",
-   "text": "https://t.co/adTKC3n5km",
-   "date": "2026-12-10T17:11:54.000Z",
-   "summaryZh": "Josh Woodward 发了个链接，没配文字说明。"
-  },
-  {
-   "id": "https://x.com/joshwoodward/status/2131074439009947711",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Josh Woodward",
-   "handle": "joshwoodward",
-   "text": "Get your glasses, starting today! They weigh 41g, last up to 9 hours on a single charge, translate 70+ languages live, and have a physical off switch. The audio is great - so good for phone calls on the go or listening to music. https://t.co/8kdSgSrBxB",
-   "date": "2026-12-10T17:11:54.000Z",
-   "summaryZh": "Josh Woodward 宣布眼镜开卖：41 克、续航 9 小时、实时翻译 70 多种语言、带物理关闭开关，音质适合通话和听歌。"
-  },
-  {
-   "id": "https://x.com/swyx/status/2131065225428529346",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Swyx",
-   "handle": "swyx",
-   "text": "@pangram https://t.co/YhkkFbIv6J",
-   "date": "2026-12-10T16:35:17.000Z",
-   "summaryZh": "swyx 发帖提到了 Pangram。"
-  },
-  {
-   "id": "https://x.com/joshwoodward/status/2131063669878616302",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Josh Woodward",
-   "handle": "joshwoodward",
-   "text": "Glasses are out! https://t.co/JlGwGWrpPJ",
-   "date": "2026-12-10T16:29:06.000Z",
-   "summaryZh": "Josh Woodward 宣布眼镜正式发布。"
-  },
-  {
-   "id": "https://x.com/danshipper/status/2131059703350210770",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Dan Shipper",
-   "handle": "danshipper",
-   "text": "proud that @every is a small early investor \n\nNicole is killing it!! https://t.co/ESSM5AgYqc",
-   "date": "2026-12-10T16:13:21.000Z",
-   "summaryZh": "Dan Shipper 为 Every 早期投了 Nicole 感到自豪，夸她干得漂亮。"
-  },
-  {
-   "id": "https://x.com/rauchg/status/2131026567585521758",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Guillermo Rauch",
-   "handle": "rauchg",
-   "text": "We’ll look back on our pre-AI software engineering and think: “we accomplished all of that by hand!?”",
-   "date": "2026-12-10T14:01:40.000Z",
-   "summaryZh": "Rauchg 感慨以后回看前 AI 时代的软件工程会惊叹：这些居然全是手工做出来的？"
-  },
-  {
-   "id": "https://x.com/levie/status/2130921538115469704",
+   "id": "https://x.com/levie/status/2131605029044044078",
    "type": "x",
    "kind": "X 动态",
    "name": "Aaron Levie",
    "handle": "levie",
-   "text": "Whatever you want to call these roles, keeping up with the pace of change in AI is insanely hard which is why there’s substantial arbitrage in being able to bridge the frontier of AI with the the real work inside companies.\n\nImplementing AI in enterprises is often hard enough due to the technical and process change required, but the pace of change multiplies the complexity. Almost weekly there’s a new harness best practice, a new model, a new category of capability that’s been unlocked, a new security paradigm, an entirely new way to orchestrate agents, and so on. Some of the advancements build on prior ideas, other times new systems obliterate the old ones. Keeping track is which alone is insanely hard.\n\nThis is why there’s a ton of opportunity in the diffusion of AI. Every enterprise on the planet is going to struggle with keeping up, not just with the tech, but also evolving their processes to modernize in a way to use the tech. \n\nSo many opportunities in very vertical and segment across:\n\n1. AI and FDE roles inside companies to help them transform \n\n2. Deployment cos that help bring the best practices into companies \n\n3. Applied AI companies that deliver end-to-end solutions vs. horizontal building blocks \n\n4. Services firms that are agent-native that just deliver the full outcome to the customer so they don’t even worry about it",
-   "date": "2026-12-10T07:04:19.000Z",
-   "summaryZh": "Levie 说 AI 变化太快，每周都有新 harness、新模型、新安全范式，能桥接前沿与企业实际的人有巨大套利空间。"
+   "text": "As each quarter goes by, you find yourself removing more and more things that you built up to make agents even barely effective, and simultaneously expanding the surrounding systems that agents can safely work with to do far more than before.\n\nTo do even the most basic tasks before, you had to bubble wrap the AI models a ton, and give highly precise workflows and rules for them to follow. Now all of that is in the way of having agents do their best work as models are substantially better at staying on track, thinking of better ways to handle a task than you could have described.\n\nThe work now of agent product management is spent heavily on figuring out how to safely support a growing set of skills that the agent can handle, enabling sandboxes, broader tool use, and then hill climbing on tasks with evals. It’s no longer about constraining the AI to a specific task so it can be successful, but instead safely enabling the AI to do much bigger work.\n\nWe’re not there yet, but the final end state may be just letting the model handle almost everything, and the work largely is about defining the domain, UX, and working on security, compute, data access, tools, and so on.",
+   "date": "2026-12-12T04:20:16.000Z",
+   "summaryZh": "Levie 说 agent 产品管理变了：以前要层层约束模型，现在要拆掉限制、扩大安全工具范围，靠 evals 爬坡。"
+  },
+  {
+   "id": "https://x.com/thsottiaux/status/2131602423676641488",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Thibault Sottiaux",
+   "handle": "thsottiaux",
+   "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
+   "date": "2026-12-12T04:09:55.000Z",
+   "summaryZh": "thsottiaux 庆祝 GPT-6.3 Astra 发布日，额度重置已到账。"
+  },
+  {
+   "id": "https://x.com/garrytan/status/2131598959835853265",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Garry Tan",
+   "handle": "garrytan",
+   "text": "Capy Captains changed the way I even understand how my software factory can work\n\nIt is almost certainly SOTA for what it can do for your agentic coding https://t.co/a9NpWXuh6R",
+   "date": "2026-12-12T03:56:09.000Z",
+   "summaryZh": "garrytan 说 Capy Captains 改变了他对软件工厂的理解，可能是 agentic coding 的 SOTA。"
+  },
+  {
+   "id": "https://x.com/trq212/status/2131588023511032238",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Thariq",
+   "handle": "trq212",
+   "text": "you have to start somewhere https://t.co/YCq4EknZi1",
+   "date": "2026-12-12T03:12:42.000Z",
+   "summaryZh": "trq212 发了一张图配文“总得从某处开始”。"
+  },
+  {
+   "id": "https://x.com/petergyang/status/2131582821026369825",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Peter Yang",
+   "handle": "petergyang",
+   "text": "Since everyone is saying how Astra 6.3 is AGI, I asked it to recreate 4 scenes from the GTA 6 trailer using threeJS and Blender. \n\nI pointed it to the video trailer itself, set it to extra high, and gave it 5 revision attempts.\n\nHere's a side by side collage. It's decent but I was expecting better.\n\nAny tips? Am I doing something wrong?",
+   "date": "2026-12-12T02:52:02.000Z",
+   "summaryZh": "petergyang 让 Astra 6.3 用 threeJS 和 Blender 复刻 GTA 6 预告片 4 个场景，结果还行但没达到预期。"
+  },
+  {
+   "id": "https://x.com/petergyang/status/2131576138317336586",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Peter Yang",
+   "handle": "petergyang",
+   "text": "I finally made $2M with my virtual gf Lucia and am ready to finish GTA6 tonight. No spoilers please.\n\nAlso, I don't care how good AI is it's not going to be as good as 5,000+ people spending 10+ years working on every corner of this masterpiece.",
+   "date": "2026-12-12T02:25:28.000Z",
+   "summaryZh": "petergyang 说 AI 再强也比不过 5000 多人花 10 多年打磨的 GTA6 每个角落。"
+  },
+  {
+   "id": "https://x.com/sama/status/2131570395572842785",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Sam Altman",
+   "handle": "sama",
+   "text": "check out its wave simulation lol\n\nhttps://t.co/B9xYkTdpug",
+   "date": "2026-12-12T02:02:39.000Z",
+   "summaryZh": "sama 让人看 Astra 的波浪模拟效果。"
+  },
+  {
+   "id": "https://x.com/sama/status/2131569901655429287",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Sam Altman",
+   "handle": "sama",
+   "text": "GPT-5.2 launched a year ago today\n\n🫡",
+   "date": "2026-12-12T02:00:41.000Z",
+   "summaryZh": "sama 纪念 GPT-5.2 发布一周年。"
+  },
+  {
+   "id": "https://x.com/petergyang/status/2131563954426290339",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Peter Yang",
+   "handle": "petergyang",
+   "text": "The weird thing is 99% of these generations don't turn into any real playable games or things that last.\n\nIf \"OMGZZZ I made GTA 7\" was real then why don't people actually continue to invest in making the game good? Publish it in the App Store or Steam and make it fun?\n\nOr is that too much effort beyond a 20s twitter tech demo?",
+   "date": "2026-12-12T01:37:03.000Z",
+   "summaryZh": "petergyang 质疑 99% 的 AI 生成游戏都活不下来，真觉得好就该上架 App Store 或 Steam 做成好玩的游戏。"
+  },
+  {
+   "id": "https://x.com/rauchg/status/2131560563985756662",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Guillermo Rauch",
+   "handle": "rauchg",
+   "text": "Made a Vercel store demo based on Neural Deformable Optimizer (NeDO) by @nvidia &amp; Dalian University.\n\nhttps://t.co/FhpF4YRGre\n\nAbsolutely incredible open research contribution by @AnkaHeChen. Not only did she \"solve\" (get it?!) cloth physics, it runs beautifully in the browser. https://t.co/cAQONFDYM6",
+   "date": "2026-12-12T01:23:35.000Z",
+   "summaryZh": "rauchg 用 NVIDIA 和大连大学的 NeDO 做了 Vercel 商店 demo，夸它解决了布料物理且能在浏览器跑。"
+  },
+  {
+   "id": "https://x.com/amasad/status/2131551171441827898",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Amjad Masad",
+   "handle": "amasad",
+   "text": "We’re always working to find our customers the best token at the cheapest price. https://t.co/0rYYBHLyeq",
+   "date": "2026-12-12T00:46:16.000Z",
+   "summaryZh": "amasad 说一直在帮客户找最便宜最好的 token。"
+  },
+  {
+   "id": "https://x.com/sama/status/2131546209353634026",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Sam Altman",
+   "handle": "sama",
+   "text": "i love to see this https://t.co/RRkc0cm1sl",
+   "date": "2026-12-12T00:26:33.000Z",
+   "summaryZh": "sama 转发表示喜欢看到这个。"
+  },
+  {
+   "id": "https://x.com/swyx/status/2131536328760393744",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Swyx",
+   "handle": "swyx",
+   "text": "review drive https://t.co/a3BibEE9iL",
+   "date": "2026-12-11T23:47:17.000Z",
+   "summaryZh": "swyx 发了一个“review drive”的链接。"
+  },
+  {
+   "id": "https://x.com/amasad/status/2131534965041205721",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Amjad Masad",
+   "handle": "amasad",
+   "text": "I have an ML project that hit a plateau, and the models from the last 3 generations made no progress, but 6.3 Astra finally broke through! https://t.co/g9HCBcEMLM",
+   "date": "2026-12-11T23:41:52.000Z",
+   "summaryZh": "amasad 说一个 ML 项目卡了三代模型没进展，6.3 Astra 终于突破了。"
+  },
+  {
+   "id": "https://x.com/garrytan/status/2131531718616400305",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Garry Tan",
+   "handle": "garrytan",
+   "text": "Protect general purpose technologies against monopoly capture, and every American wins https://t.co/nCHrrqUJmg https://t.co/6bt3y5LF3V",
+   "date": "2026-12-11T23:28:58.000Z",
+   "summaryZh": "garrytan 主张保护通用技术不被垄断，这样每个美国人都受益。"
+  },
+  {
+   "id": "https://x.com/garrytan/status/2131531131057213619",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Garry Tan",
+   "handle": "garrytan",
+   "text": "ghardwarestack is coming :-)",
+   "date": "2026-12-11T23:26:38.000Z",
+   "summaryZh": "garrytan 预告“ghardwarestack 要来了”。"
+  },
+  {
+   "id": "https://x.com/GoogleLabs/status/2131529602875174973",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Google Labs",
+   "handle": "GoogleLabs",
+   "text": "Did you know that anyone can experience Project Genie live? No subscription or invite required!\n\nJust sign in, drop into a live session, and help steer events in real time alongside others. Ready to host your own? Google AI Ultra subscribers can pick from the livestream apps and go live today.\n\nTry it today: https://t.co/c8aHYNFaFI",
+   "date": "2026-12-11T23:20:33.000Z",
+   "summaryZh": "Google Labs 说 Project Genie 任何人免订阅免邀请就能玩，Ultra 用户还能自己开直播。"
+  },
+  {
+   "id": "https://x.com/realmadhuguru/status/2131527015643902347",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Madhu Guru",
+   "handle": "realmadhuguru",
+   "text": "How to write docs in 2026:\n\nBased:\nDump your thoughts into AI.\nKick off multiple parallel agents.\nGive increasingly nitpicky feedback.\n3 days and 50 versions later, give up and write the doc yourself.\nTell everyone a fleet of agents did the heavy lifting.\n\nCringe:\nOpen an empty doc.\nStare at it.\nWrite every word yourself.\nFeel stuck.\nFight through it.\nFinish in a day.\nGet called a boomer.",
+   "date": "2026-12-11T23:10:17.000Z",
+   "summaryZh": "realmadhuguru 讽刺 2026 年写文档：让一堆 agent 并行改 3 天 50 版，最后自己写，还说是 agent 干的。"
+  },
+  {
+   "id": "https://x.com/swyx/status/2131522834652692482",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Swyx",
+   "handle": "swyx",
+   "text": "our ai tracker is here https://t.co/HTU80myqR0",
+   "date": "2026-12-11T22:53:40.000Z",
+   "summaryZh": "swyx 发布了他们的 AI tracker。"
+  },
+  {
+   "id": "https://x.com/trq212/status/2131522629748375631",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Thariq",
+   "handle": "trq212",
+   "text": "I think millennials and zoomers see nonprofits and NGOs as forms of grifting which is why measuring utility of them is so important, but that is imo more of a measure of decline of these instiutions.\n\nGood non-profits are possible and important!",
+   "date": "2026-12-11T22:52:51.000Z",
+   "summaryZh": "trq212 认为千禧一代和 Z 世代把非营利当骗局，所以衡量其效用很重要，但好非营利是可能且重要的。"
+  },
+  {
+   "id": "https://x.com/trq212/status/2131522628024488300",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Thariq",
+   "handle": "trq212",
+   "text": "This definitely exists in SF but it's centered towards very specific communities and I would love to see more diversity of people serving more diverse causes and communities.\n\nIf you have friends you think would be excellent at this, you should encourage them and back them.",
+   "date": "2026-12-11T22:52:50.000Z",
+   "summaryZh": "trq212 说旧金山的非营利圈子太窄，希望看到更多元的人服务更多元的事业。"
+  },
+  {
+   "id": "https://x.com/zarazhangrui/status/2131510289493622913",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Zara Zhang",
+   "handle": "zarazhangrui",
+   "text": "latest exploration for personal website https://t.co/CyhNn0R99G",
+   "date": "2026-12-11T22:03:49.000Z",
+   "summaryZh": "zarazhangrui 展示个人网站的最新探索。"
+  },
+  {
+   "id": "https://x.com/steipete/status/2131510053069087090",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Peter Steinberger",
+   "handle": "steipete",
+   "text": "persistent reasoning is way better than /goal https://t.co/0QJFL2oLM5",
+   "date": "2026-12-11T22:02:52.000Z",
+   "summaryZh": "steipete 说持久推理比 /goal 好用多了。"
+  },
+  {
+   "id": "https://x.com/thenanyu/status/2131499527731589212",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Nan Yu",
+   "handle": "thenanyu",
+   "text": "At this point, the model is good enough where the most effective way to distribute single-player software is to send someone a pretty complete specification and just have their codex build it on their machine for them.\n\nIf they don't like exactly how it works out of the box, just prompt a couple of times and customize to their needs.\n\nThis is the real malleable software, not a bucket of parts that you stick together and it never fits quite right.",
+   "date": "2026-12-11T21:21:03.000Z",
+   "summaryZh": "thenanyu 说模型够好了，分发单机软件最好的方式是发一份完整规格让对方用 codex 在自己机器上构建，这才是真正的可塑软件。"
+  },
+  {
+   "id": "https://x.com/thenanyu/status/2131495587371712803",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Nan Yu",
+   "handle": "thenanyu",
+   "text": "old gf and new gf are friends https://t.co/1Skr2Yf0FU",
+   "date": "2026-12-11T21:05:23.000Z",
+   "summaryZh": "thenanyu 发了一张图配文“旧女友和新女友是朋友”。"
+  },
+  {
+   "id": "https://x.com/thsottiaux/status/2131494304573215049",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Thibault Sottiaux",
+   "handle": "thsottiaux",
+   "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4",
+   "date": "2026-12-11T21:00:18.000Z",
+   "summaryZh": "thsottiaux 说 GPT-6.3 Astra 用量 3 倍所以重置也 3 倍猛，今天还是 OpenAI 11 岁生日，两条理由庆祝。"
+  },
+  {
+   "id": "https://x.com/zarazhangrui/status/2131493777907003718",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Zara Zhang",
+   "handle": "zarazhangrui",
+   "text": "AI is turning everyone into sameness\n\nPeople need a better way to express their individuality and taste https://t.co/DNKiNgWY8S",
+   "date": "2026-12-11T20:58:12.000Z",
+   "summaryZh": "zarazhangrui 说 AI 让所有人变得千篇一律，人们需要更好的方式表达个性和品味。"
+  },
+  {
+   "id": "https://x.com/levie/status/2131487204321202420",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Aaron Levie",
+   "handle": "levie",
+   "text": "GPT-6.3 Astra is another insane jump in model progress across a variety of domains. \n\nThe biggest implication from Astra (and the latest class of models) is that anything adjacent to coding is going to be in for a major step up in acceleration. \n\nWe tend to think of progress in code as just being related to software engineering tasks. But in reality, coding bleeds directly into a number of other domains like design, cyber, manufacturing, life sciences, architecture, and tons of other fields.\n\nAs agents can use computers, leverage any tool, or write code to solve any problem, they can bring automation to a wider variety of tasks.",
+   "date": "2026-12-11T20:32:05.000Z",
+   "summaryZh": "Levie 说 GPT-6.3 Astra 又是巨大跃升，最大影响是任何跟编程沾边的领域都会加速，因为编程会渗透到设计、制造、生命科学等。"
+  },
+  {
+   "id": "https://x.com/mattturck/status/2131484834409111726",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Matt Turck",
+   "handle": "mattturck",
+   "text": "New level of success in tech unlocked: are you even adorable https://t.co/lIRnTYoFZU",
+   "date": "2026-12-11T20:22:40.000Z",
+   "summaryZh": "mattturck 调侃解锁科技圈新成就：“你够可爱吗”。"
+  },
+  {
+   "id": "https://x.com/danshipper/status/2131471281119977977",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Dan Shipper",
+   "handle": "danshipper",
+   "text": "Astra 6.3 seems to have more casual and relatable writing patterns than 6.2 and every other frontier model\n\nit tends to use \"you\" and talk about concrete things in the world much more than other models: https://t.co/6NKDicvDYb",
+   "date": "2026-12-11T19:28:48.000Z",
+   "summaryZh": "danshipper 说 Astra 6.3 写作比其他前沿模型更随意亲切，更多用“你”和具体事物。"
+  },
+  {
+   "id": "https://x.com/danshipper/status/2131471022029160857",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Dan Shipper",
+   "handle": "danshipper",
+   "text": "here's how Astra 6.3 writes vs other frontier models\n\neach line is a sentence as long as its word count, when a new sentence starts the line turns right. grey is meta commentary\n\nyou can see astra has short sentences and short answers. its concision is its strenght and its weakness\n\nyou can also see why people love Neon—its shapes are just fresh:",
+   "date": "2026-12-11T19:27:47.000Z",
+   "summaryZh": "danshipper 用可视化对比 Astra 6.3 和其他模型的写作，Astra 句子短、回答短，简洁既是优点也是缺点。"
+  },
+  {
+   "id": "https://x.com/danshipper/status/2131469106389905879",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Dan Shipper",
+   "handle": "danshipper",
+   "text": "really interesting perspective on Astra 6.3 from Katie: https://t.co/NdWotjyv9f",
+   "date": "2026-12-11T19:20:10.000Z",
+   "summaryZh": "danshipper 分享 Katie 对 Astra 6.3 的有趣看法。"
+  },
+  {
+   "id": "https://x.com/rauchg/status/2131440812827525386",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Guillermo Rauch",
+   "handle": "rauchg",
+   "text": "The shipping acceleration at Vercel is genuinely astonishing. And the more we use Vercel to build Vercel, the faster we get. Remember when people questioned whether AI for coding was was worth it? 😁 Pepperidge farm remembers…",
+   "date": "2026-12-11T17:27:44.000Z",
+   "summaryZh": "rauchg 感叹 Vercel 发布速度惊人，用 Vercel 造 Vercel 越来越快，当初质疑 AI 写代码的人现在没话说了。"
+  },
+  {
+   "id": "https://x.com/alexalbert__/status/2131429732638142839",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Alex Albert",
+   "handle": "alexalbert__",
+   "text": "listen to the first episodes wherever you get your pods\nhttps://t.co/KnPOTjCFY0",
+   "date": "2026-12-11T16:43:42.000Z",
+   "summaryZh": "alexalbert__ 让人去播客平台听首集。"
+  },
+  {
+   "id": "https://x.com/alexalbert__/status/2131429731061146017",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Alex Albert",
+   "handle": "alexalbert__",
+   "text": "They let me host a podcast\n\nIf you could ask anyone at Anthropic one question, what would it be? Hard ones welcome\n\nReply here or send a voice note to podcast at anthropic dot com and you might end up on the show https://t.co/pRjxzU1yJ6",
+   "date": "2026-12-11T16:43:42.000Z",
+   "summaryZh": "alexalbert__ 说他们让他主持播客，征集向 Anthropic 任何人提的难题，可能上节目。"
+  },
+  {
+   "id": "https://www.youtube.com/@DataDrivenNYC/videos",
+   "type": "podcast",
+   "kind": "播客",
+   "name": "The MAD Podcast with Matt Turck",
+   "handle": "",
+   "title": "Every Piece of Software Will Need to Be Rewritten | Matan Grinberg (Factory)",
+   "text": "",
+   "date": "2026-12-10T12:30:00.000Z",
+   "summaryZh": "Factory 的 Matan Grinberg 在播客里说每款软件都需要重写。"
   }
  ]
 }
