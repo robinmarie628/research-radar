@@ -1,319 +1,319 @@
 {
- "date": "2026-12-20",
- "generatedAt": "2026-12-20T00:18:07Z",
+ "date": "2026-12-21",
+ "generatedAt": "2026-12-21T00:52:38Z",
  "model": "deepseek-flash",
- "headline": "ChatGPT 全付费版上线实时视频音频，Gemini 推新模型 Helium",
+ "headline": "Vercel 紧急修补 Node.js 漏洞，AI 游戏和 agent 工作流成热议焦点",
  "bullets": [
-  "ChatGPT 向所有付费计划推出实时视频和音频，语音质量与智能大幅升级。",
-  "Gemini 发布新模型 Helium，主打多步骤、多轮任务的速度与准确度。",
-  "Vercel 推出 5 美元套餐，其 Security Review 上线 6 周修复 11 万+ 漏洞。",
-  "多位 builder 预测 2027 年白领岗位将面临真实冲击，AI 同时带来科学突破。",
-  "Atlassian CEO 在播客中直言「黑灯工厂」是胡扯，强调人机协作。"
+  "Vercel 已修补所有 Node.js 26.x Functions，覆盖 19 个区域，无需重新部署。",
+  "有人用 gpt-6.3 astra 在浏览器里做出了开放世界多人游戏，日月潭变成可开车开船、有天气和语音的 screensaver。",
+  "Levie 认为 AI 原生团队和传统企业之间的生产力差距已从 10-20% 拉大到 10-20 倍。",
+  "Vercel 推出 10 美元节日 bundle（Pro + Token Pass），rauchg 还免费送一个月。",
+  "streamer mode 上线，但发现模型很难输出敏感信息，实际效果有限。"
  ],
- "sentiment": "整体是兴奋中带焦虑：一边为 ChatGPT 实时音视频、Gemini 新模型等能力升级叫好，一边反复讨论 2027 年白领岗位被替代的阵痛。",
+ "sentiment": "整体偏兴奋和吐槽并存：一边惊叹 AI 做游戏和 agent 的杠杆，一边担心安全漏洞和 AI 能力被少数人把持。",
  "count": 30,
  "summarised": 30,
  "posts": [
   {
-   "id": "https://x.com/amasad/status/2134167242871042178",
+   "id": "https://x.com/garrytan/status/2134507027468845080",
    "type": "x",
    "kind": "X 动态",
-   "name": "Amjad Masad",
-   "handle": "amasad",
-   "text": "We’ve democratized schitzoanalysis. https://t.co/AkhpMXQMUd",
-   "date": "2026-12-19T06:01:36.000Z",
-   "summaryZh": "Amasad 调侃说他们「民主化」了 schitzoanalysis，配图未明说。"
+   "name": "Garry Tan",
+   "handle": "garrytan",
+   "text": "The singularity happening private is a very bad thing \n\nhttps://t.co/YUhBUC3MOz",
+   "date": "2026-12-20T04:31:47.000Z",
+   "summaryZh": "Garry Tan 认为奇点如果只发生在私下、不公开，是非常糟糕的事。"
   },
   {
-   "id": "https://x.com/thsottiaux/status/2134162240869916889",
+   "id": "https://x.com/ryolu_/status/2134499860426732031",
    "type": "x",
    "kind": "X 动态",
-   "name": "Thibault Sottiaux",
-   "handle": "thsottiaux",
-   "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
-   "date": "2026-12-19T05:41:43.000Z",
-   "summaryZh": "Thibault 说重置额度明天太平洋时间下午 4 点前落地，并祝「GPT-6.3 Astra」快乐。"
+   "name": "Ryo Lu",
+   "handle": "ryolu_",
+   "text": "play here, solo or with friends:\nhttps://t.co/8utjl19Zi0",
+   "date": "2026-12-20T04:03:18.000Z",
+   "summaryZh": "作者邀请大家来玩这个游戏，可以单人也可以和朋友一起。"
   },
   {
-   "id": "https://x.com/thsottiaux/status/2134161957360218387",
+   "id": "https://x.com/ryolu_/status/2134499713105920390",
    "type": "x",
    "kind": "X 动态",
-   "name": "Thibault Sottiaux",
-   "handle": "thsottiaux",
-   "text": "Microsoft Windows https://t.co/lswlEP6ypm",
-   "date": "2026-12-19T05:40:36.000Z",
-   "summaryZh": "Thibault 只发了一句「Microsoft Windows」，配图内容未说明。"
+   "name": "Ryo Lu",
+   "handle": "ryolu_",
+   "text": "you can now walk into my screensaver\n\n日月潭 is now an open world multiplayer game with cars, boats, live weather, voice acting, side quests, a radio station and a phone with 9 apps\n\nall in your browser\nmade with gpt-6.3 astra\n\nhttps://t.co/8utjl19Zi0 https://t.co/kPqLWGLp7o https://t.co/ROnW1ZGeyQ",
+   "date": "2026-12-20T04:02:43.000Z",
+   "summaryZh": "作者用 gpt-6.3 astra 在浏览器里把日月潭 screensaver 做成了开放世界多人游戏，有车、船、实时天气、配音、支线任务、电台和 9 个 app 的手机。"
   },
   {
-   "id": "https://x.com/swyx/status/2134158944625111167",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Swyx",
-   "handle": "swyx",
-   "text": "still my #1 KPI of all time https://t.co/t2zwZe0Xvz",
-   "date": "2026-12-19T05:28:37.000Z",
-   "summaryZh": "swyx 说这仍是他有史以来第一名的 KPI，配图未说明。"
-  },
-  {
-   "id": "https://x.com/danshipper/status/2134118494547726536",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Dan Shipper",
-   "handle": "danshipper",
-   "text": "very silly https://t.co/N8WO7Wdgzh",
-   "date": "2026-12-19T02:47:53.000Z",
-   "summaryZh": "Dan Shipper 吐槽某件事「非常傻」，配图未说明。"
-  },
-  {
-   "id": "https://x.com/mattturck/status/2134115367664406568",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Matt Turck",
-   "handle": "mattturck",
-   "text": "Breaking: entire venture capital industry at risk https://t.co/wwStRipIMh",
-   "date": "2026-12-19T02:35:28.000Z",
-   "summaryZh": "Matt Turck 开玩笑说「突发：整个风投行业面临风险」，配图未说明。"
-  },
-  {
-   "id": "https://x.com/amasad/status/2134106173506978244",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Amjad Masad",
-   "handle": "amasad",
-   "text": "GPT2 could come up with more convincing AGI takeover scenarios. https://t.co/tLps0tjkMb",
-   "date": "2026-12-19T01:58:56.000Z",
-   "summaryZh": "Amasad 讽刺说 GPT2 都能编出更有说服力的 AGI 接管剧本。"
-  },
-  {
-   "id": "https://x.com/petergyang/status/2134097316382695785",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Peter Yang",
-   "handle": "petergyang",
-   "text": "Based @TimSweeneyEpic https://t.co/EAuHu6oJCB",
-   "date": "2026-12-19T01:23:44.000Z",
-   "summaryZh": "Peter Yang 表示支持 Tim Sweeney，配图未说明。"
-  },
-  {
-   "id": "https://x.com/rauchg/status/2134095581467529300",
+   "id": "https://x.com/rauchg/status/2134495279487549595",
    "type": "x",
    "kind": "X 动态",
    "name": "Guillermo Rauch",
    "handle": "rauchg",
-   "text": "It’s so fast and efficient https://t.co/l63Iewedn3",
-   "date": "2026-12-19T01:16:50.000Z",
-   "summaryZh": "Rauch 夸某样东西又快又高效，配图未说明。"
+   "text": "We've patched all Node.js 26.x Functions on Vercel, across 19 regions. No redeploy needed.\n\nVery thankful to the Vercel teams keeping the platform safe 24x7.\n\nRead on for Sandbox, Builds, Containers (𝙳𝚘𝚌𝚔𝚎𝚛𝚏𝚒𝚕𝚎) mitigation details ↓ https://t.co/k1DJN4QN1a",
+   "date": "2026-12-20T03:45:06.000Z",
+   "summaryZh": "rauchg 说 Vercel 已在 19 个区域修补所有 Node.js 26.x Functions，无需重新部署，并感谢团队 24x7 保障平台安全。"
   },
   {
-   "id": "https://x.com/adityaag/status/2134088547909210272",
+   "id": "https://x.com/levie/status/2134492217263935788",
    "type": "x",
    "kind": "X 动态",
-   "name": "Aditya Agarwal",
-   "handle": "adityaag",
-   "text": "My 10-year old decided to solve P=NP last week (this is not a joke).\n\nThis is obviously insane and silly....but at the same time, kinda awesome?\n\nI found out when I noticed that my browser would keep on opening a new tab called \"P = NP Relay\".\n\nWhen I harassed him about it, he said that he needed to access \"all the accounts he could\".\n\nHis motivation? If that \"Anthropic dude\" could solve the Riemann Hypothesis (which his math teacher had told him about), then why couldn't he also solve a big problem? \n\nThis is exactly what I wish for my children: to realize that these AI systems can work with you to expand your ambition. You can do so much more. You are not limited.\n\nAll of us will face a profound choice in the coming years. Either revel in the glory of what is possible or be angry about what is taken away.\n\nAs always, the children already know the right path.",
-   "date": "2026-12-19T00:48:53.000Z",
-   "summaryZh": "Aditya 讲 10 岁儿子想解 P=NP，他感慨 AI 能帮孩子放大野心，孩子已知道该走哪条路。"
+   "name": "Aaron Levie",
+   "handle": "levie",
+   "text": "It’s pretty wild seeing the delta between how an AI-pilled team or startup can adopt and design agentic workflows from scratch compared to the work of changing complex workflows in existing enterprises. So much of the delta we’re seeing in impact of AI is singularly driven by this difference. \n\nWhen AI didn’t require any change in the workflow, and adoption just meant asking some questions of a chat tool, this difference in productivity was negligible. But in a world where an agent or swarm of agents can go off and do a bunch of work in the background, this is a markedly different amount of leverage. \n\nMaybe a cracked team using AI 2-3 years ago vs. a team using AI in an average way meant a 10-20% difference in productivity. That difference is probably closer to 10-20X today. This is causing a widening gap between those that can design from the ground up with AI vs. everyone else. \n\nYou can see this most clearly in startups with no existing baggage. One of the biggest differences between small and large companies adopting AI is that large companies’ workflows necessarily span multiple departments and teams, whereas startups can design these workflows from scratch with agents at the center. \n\nWhen you design the workflow from scratch, you get to decide at the start what people (or lack thereof) are accountable for which parts of a process, and how to drive as much automation in the process as possible. When you graft agents onto an existing workflow (especially one spanning many orgs), you often keep all the same people and steps in place, just accelerating each one individually. You also have to deal with the fact that no one org fully owns the process and can drive it end-to-end, further causing difficulty in throwing agents into the mix.\n\nThe latter approach could lead to a 2X gain in output, but it’s unlikely going to 10X the workflow. And most importantly, it may not be able to compound in improvement at the same rate of AI progress overall, because the bottlenecks in the flows ultimately don’t improve with model improvements. Whereas the AI-native workflow or team gets to capture almost all the upside of AI progress. When computer use or domain specific intelligence gets better, the whole process can be improved. \n\nThis is going to drive a greater divide between AI-native teams vs. slower-adopting companies over time, and it will become stark how different the outputs can be. Going to be wild next few years.",
+   "date": "2026-12-20T03:32:56.000Z",
+   "summaryZh": "Levie 认为 AI 原生团队和传统企业改造工作流的差距，已从两三年前的 10-20% 生产力差拉大到今天的 10-20 倍。"
   },
   {
-   "id": "https://x.com/joshwoodward/status/2134088383207256338",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Josh Woodward",
-   "handle": "joshwoodward",
-   "text": "Agree https://t.co/6V16XPwoWY",
-   "date": "2026-12-19T00:48:14.000Z",
-   "summaryZh": "Josh Woodward 对某条内容表示同意，配图未说明。"
-  },
-  {
-   "id": "https://x.com/trq212/status/2134084249175404705",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Thariq",
-   "handle": "trq212",
-   "text": "over the holidays I’ll try and do a livestream with some cracked game design friends like @OdyLUNCHBOY (one of the creators of TFT) https://t.co/9J1FpZoSRJ",
-   "date": "2026-12-19T00:31:49.000Z",
-   "summaryZh": "trq212 说假期想和 TFT 创作者等游戏设计朋友做直播。"
-  },
-  {
-   "id": "https://x.com/petergyang/status/2134078960518762551",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Peter Yang",
-   "handle": "petergyang",
-   "text": "I am very optimistic about AI but job displacement is going to be very real in 2027 around the world. \n\nThe reality is that most white collar work at most companies AI can handle end to end or maybe you need 1/10th of the headcount to handle.\n\nLong term I hope it'll let us all have more fulfilling jobs. Short term there's going to be pain unfortunately.",
-   "date": "2026-12-19T00:10:48.000Z",
-   "summaryZh": "Peter Yang 对 AI 乐观，但认为 2027 年全球岗位替代会很真实，多数白领工作 AI 能端到端搞定或只需 1/10 人手。"
-  },
-  {
-   "id": "https://x.com/amasad/status/2134077116895658399",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Amjad Masad",
-   "handle": "amasad",
-   "text": "No better testament to Replit’s security than being trusted by the companies that secure everyone else’s software. https://t.co/3YK97pkW4W",
-   "date": "2026-12-19T00:03:28.000Z",
-   "summaryZh": "Amasad 说被那些保护别人软件安全的公司信任，是 Replit 安全性的最好证明。"
-  },
-  {
-   "id": "https://x.com/rauchg/status/2134063735912460781",
+   "id": "https://x.com/rauchg/status/2134489649657852221",
    "type": "x",
    "kind": "X 动态",
    "name": "Guillermo Rauch",
    "handle": "rauchg",
-   "text": "The legendary $5 Vercel plan of the prophecy is here. Enjoy! 🎅 https://t.co/CxSZPwp6dZ",
-   "date": "2026-12-18T23:10:18.000Z",
-   "summaryZh": "Rauch 宣布传说中的 5 美元 Vercel 套餐终于上线。"
+   "text": "I will give a bunch of these away for people in the replies. Free Pro + Token Pass for a month.\n\nTell me what you want to ship ↓ https://t.co/OM6VjcHMAw",
+   "date": "2026-12-20T03:22:44.000Z",
+   "summaryZh": "rauchg 要在回复里送出一批免费 Pro + Token Pass 一个月，问大家想 ship 什么。"
   },
   {
-   "id": "https://x.com/danshipper/status/2134048974940074349",
+   "id": "https://x.com/garrytan/status/2134474546413744295",
    "type": "x",
    "kind": "X 动态",
-   "name": "Dan Shipper",
-   "handle": "danshipper",
-   "text": "read the rest from the whole @every team https://t.co/2CoiIlKXBn",
-   "date": "2026-12-18T22:11:38.000Z",
-   "summaryZh": "Dan Shipper 让大家去看 Every 团队其他人的完整内容。"
+   "name": "Garry Tan",
+   "handle": "garrytan",
+   "text": "Imagine how awesome the world could be if founders and scientists could have Model 7 https://t.co/Q5fUpKI0uk",
+   "date": "2026-12-20T02:22:43.000Z",
+   "summaryZh": "Garry Tan 畅想如果创始人和科学家能用上 Model 7，世界会有多棒。"
   },
   {
-   "id": "https://x.com/danshipper/status/2134048958423187788",
+   "id": "https://x.com/nikunj/status/2134464306989441529",
    "type": "x",
    "kind": "X 动态",
-   "name": "Dan Shipper",
-   "handle": "danshipper",
-   "text": "a few of my predictions for AI in 2027 https://t.co/6mlzeJm0Yw",
-   "date": "2026-12-18T22:11:35.000Z",
-   "summaryZh": "Dan Shipper 分享了他对 2027 年 AI 的几条预测。"
+   "name": "Nikunj Kothari",
+   "handle": "nikunj",
+   "text": "What are some apps that you ONLY use on your phone?",
+   "date": "2026-12-20T01:42:01.000Z",
+   "summaryZh": "Nikunj 在问大家有哪些 app 是只在手机上用的。"
   },
   {
-   "id": "https://x.com/mattturck/status/2134043672572289445",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Matt Turck",
-   "handle": "mattturck",
-   "text": "Seed investor when a startup they completely forgot about pivots and gets acquired for billions  https://t.co/HXeoMLvZqz",
-   "date": "2026-12-18T21:50:34.000Z",
-   "summaryZh": "Matt Turck 调侃种子投资人看到自己早忘了的创业公司转型后被数十亿收购时的表情。"
-  },
-  {
-   "id": "https://x.com/petergyang/status/2134041191406813392",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Peter Yang",
-   "handle": "petergyang",
-   "text": "I think 2027 is going to see knowledge workers around the world face layoffs and loss of purpose, even while AI leads to rapid breakthroughs in science and other fields. \n\nIf you've been trained your whole career to climb the corporate ladder and do manual knowledge work, it's very hard to switch to a high agency mode where you have to be comfortable with tinkering and choosing what you want to do instead of being told what your job is.",
-   "date": "2026-12-18T21:40:43.000Z",
-   "summaryZh": "Peter Yang 认为 2027 年知识工作者会面临裁员和失去目标感，从爬梯子切换到高自主模式很难。"
-  },
-  {
-   "id": "https://x.com/swyx/status/2134034142061011122",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Swyx",
-   "handle": "swyx",
-   "text": "another departure https://t.co/ndci44vo7T",
-   "date": "2026-12-18T21:12:42.000Z",
-   "summaryZh": "swyx 提到又有一位人离职，配图未说明。"
-  },
-  {
-   "id": "https://x.com/rauchg/status/2134027907999887617",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Guillermo Rauch",
-   "handle": "rauchg",
-   "text": "In its first 6 weeks, Vercel Security Review has fixed 110,000+ vulnerabilities. Of which 27,000 were critical or high\n\nThe biggest W here is that we're preventing vulnerabilities from being shipped in the first place.\n\nOur ambition is to help you build perfect software https://t.co/eTPvp3Q5Hz",
-   "date": "2026-12-18T20:47:56.000Z",
-   "summaryZh": "Rauch 说 Vercel Security Review 上线 6 周修复 11 万+ 漏洞，其中 2.7 万为严重或高危，目标是让漏洞根本不被发布。"
-  },
-  {
-   "id": "https://x.com/thsottiaux/status/2134009075126161575",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Thibault Sottiaux",
-   "handle": "thsottiaux",
-   "text": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now. https://t.co/o71aw1AIiQ",
-   "date": "2026-12-18T19:33:06.000Z",
-   "summaryZh": "Thibault 宣布 ChatGPT 向所有付费计划推出实时视频和音频，语音质量与智能也大幅升级。"
-  },
-  {
-   "id": "https://x.com/joshwoodward/status/2133975780048937262",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Josh Woodward",
-   "handle": "joshwoodward",
-   "text": "✅ Papercut fixed: adjust how fast Gemini talks\n\nYou can now set the speaking speed between 0.75x and 2x in Settings &gt; Voice on Android and iOS. The speed applies to Gemini Live and anything Gemini reads aloud. Any 2x’ers out there? https://t.co/F3p55nSljz",
-   "date": "2026-12-18T17:20:47.000Z",
-   "summaryZh": "Josh Woodward 说 Gemini 语音语速可在 0.75x 到 2x 间调节，适用于 Gemini Live 和朗读。"
-  },
-  {
-   "id": "https://x.com/adityaag/status/2133973351345295519",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Aditya Agarwal",
-   "handle": "adityaag",
-   "text": "If you're interested in joining @spc in early 2027, apply by January 10th: https://t.co/xWaXyqC7Rj",
-   "date": "2026-12-18T17:11:08.000Z",
-   "summaryZh": "Aditya 说想 2027 年初加入 SPC 的人可在 1 月 10 日前申请。"
-  },
-  {
-   "id": "https://x.com/adityaag/status/2133973349369892951",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Aditya Agarwal",
-   "handle": "adityaag",
-   "text": "Reflections on @spc_india with @prateekmehta42: \n\n- We want to work with world-class builders, whether it’s in BLR, SF, or NYC.\n- We exist in service of great founders and their ambition.\n- We are focused on people working on frontier technologies and markets. https://t.co/uNizn6c0cZ https://t.co/k1fbCJC74f",
-   "date": "2026-12-18T17:11:08.000Z",
-   "summaryZh": "Aditya 回顾 SPC India：想和班加罗尔、旧金山、纽约的世界级 builder 合作，专注前沿技术和市场。"
-  },
-  {
-   "id": "https://x.com/joshwoodward/status/2133966794465632637",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Josh Woodward",
-   "handle": "joshwoodward",
-   "text": "🎉 New in Gemini: Gemini Helium\n\nWe love how fast and accurate this model is on multi-step and multi-turn tasks. Enjoy! https://t.co/REv9GFsW1N",
-   "date": "2026-12-18T16:45:05.000Z",
-   "summaryZh": "Josh Woodward 宣布 Gemini 新模型 Helium，称其在多步骤、多轮任务上又快又准。"
-  },
-  {
-   "id": "https://x.com/swyx/status/2133952036786110841",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Swyx",
-   "handle": "swyx",
-   "text": "My history with Atlassian goes all the way back to the 2015 IPO, when I wrote my then biggest-ever bull case thesis for why $TEAM was one of the most enduring SaaS businesses of all time, with an unstoppable revenue engine at $300m and growing.\n\nNow with $7.8B ARR in sight, their AI story is both new and surprisingly timeless — Context is king, Collaboration is still the solution, Teamwork (between humans and agents) is how we orchestrate, plan, and deliver the most important work of our lives. \n\none of my favorite learnings is how deeply they are dogfooding the entire AI native engineering process internally —* @eduardo_sonnino built a Story Factory that runs all of Atlassian's content creation, including a COMPLETE VIBE CLONE of @loom just for presentation purposes (because you can just do that now)\n\nThe problems are the same, but the solutions are new: @Jira now connects specs and team decisions to Claude Code/Codex/Cursor and tracks every session and loop, Teamwork Graph helps pull in context for 44% better quality with 48% fewer tokens, Rovo agents turn all that context into search and chat available on every surface.\n\nI'm honored to finally have @mcannonbrookes on the pod and to have him cosign @dexhorthy's No AI Slop manifesto for a better approach to AI Engineering, software quality, and teamwork between humans and agents!\n\n*yes, that's a human written emdash, screw the haters, i used it before it was slop and i will use it in defiance... with disclaimers",
-   "date": "2026-12-18T15:46:27.000Z",
-   "summaryZh": "swyx 回顾 Atlassian 从 2015 年 IPO 到 78 亿美元 ARR，认为其 AI 故事核心仍是上下文、协作和人机团队合作，内部已深度 dogfooding AI 原生工程流程。"
-  },
-  {
-   "id": "https://x.com/claudeai/status/2133949120301912506",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Claude",
-   "handle": "claudeai",
-   "text": "EINDER is Boris Acket’s ongoing series about the pull between control and surrender. For this edition, Boris used Claude Code to build a 3D simulation, so he could sketch how the fabric might move before it was ever hung. https://t.co/69VvARK85O",
-   "date": "2026-12-18T15:34:51.000Z",
-   "summaryZh": "Claude 官方介绍艺术家 Boris Acket 用 Claude Code 做 3D 模拟，提前推演布料悬挂后的运动。"
-  },
-  {
-   "id": "https://www.youtube.com/@LatentSpacePod",
-   "type": "podcast",
-   "kind": "播客",
-   "name": "Latent Space",
-   "handle": "",
-   "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
-   "text": "",
-   "date": "2026-12-18T15:00:00.000Z",
-   "summaryZh": "Latent Space 播客请 Atlassian CEO Mike Cannon-Brookes 聊「黑灯工厂全是胡扯」。"
-  },
-  {
-   "id": "https://x.com/zarazhangrui/status/2133909089940062582",
+   "id": "https://x.com/zarazhangrui/status/2134463806915101100",
    "type": "x",
    "kind": "X 动态",
    "name": "Zara Zhang",
    "handle": "zarazhangrui",
-   "text": "Everyone should make their “2026 wrapped”:  https://t.co/wdBBlE50OW",
-   "date": "2026-12-18T12:55:47.000Z",
-   "summaryZh": "Zara Zhang 建议大家做自己的「2026 wrapped」年度总结。"
+   "text": "This is the cutest app I’ve used in a while, so delightful 😍 https://t.co/aSzn01CaMf",
+   "date": "2026-12-20T01:40:02.000Z",
+   "summaryZh": "Zara Zhang 说这是她最近用过最可爱的 app，非常讨喜。"
+  },
+  {
+   "id": "https://x.com/sama/status/2134459705598894566",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Sam Altman",
+   "handle": "sama",
+   "text": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:\n\nhttps://t.co/pm80XGnt8h",
+   "date": "2026-12-20T01:23:44.000Z",
+   "summaryZh": "sama 分享了一个关于 Q 上椭圆曲线 Birch and Swinnerton-Dyer 秩猜想的链接。"
+  },
+  {
+   "id": "https://x.com/swyx/status/2134431836256469350",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Swyx",
+   "handle": "swyx",
+   "text": "@ManifestHQ @_jasonwei https://t.co/8LlsQjDYdD",
+   "date": "2026-12-19T23:33:00.000Z",
+   "summaryZh": "swyx 转发并 @ 了 ManifestHQ 和 Jason Wei，没有附加评论。"
+  },
+  {
+   "id": "https://x.com/trq212/status/2134421595569709102",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Thariq",
+   "handle": "trq212",
+   "text": "all the really good vibecoded game content is on instagram and they don't say anything about AI or agents https://t.co/TWg4ODpeNE",
+   "date": "2026-12-19T22:52:18.000Z",
+   "summaryZh": "trq212 观察到最好的 vibecoded 游戏内容都在 Instagram 上，而且完全不提 AI 或 agent。"
+  },
+  {
+   "id": "https://x.com/petergyang/status/2134413847683600843",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Peter Yang",
+   "handle": "petergyang",
+   "text": "Can't believe I paid 2,000 yen for this GPT image 1 level AI 😂 https://t.co/HKmQNR9OmD",
+   "date": "2026-12-19T22:21:31.000Z",
+   "summaryZh": "Peter Yang 吐槽花 2000 日元买到的 AI 图像水平只有 GPT image 1 级别。"
+  },
+  {
+   "id": "https://x.com/thsottiaux/status/2134413765903069224",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Thibault Sottiaux",
+   "handle": "thsottiaux",
+   "text": "Back to 100%. What will you do this weekend? https://t.co/gjEoQM5ZWq",
+   "date": "2026-12-19T22:21:11.000Z",
+   "summaryZh": "thsottiaux 说服务已恢复到 100%，问大家周末打算做什么。"
+  },
+  {
+   "id": "https://x.com/petergyang/status/2134410824852873335",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Peter Yang",
+   "handle": "petergyang",
+   "text": "Hey @Blizzard_Ent @StarCraft I assume you're paying attention to what's happening in AI and gaming. \n\nHope it won't take another 4 years to cook Starcraft at this point? https://t.co/9j3Vn9Sfxw",
+   "date": "2026-12-19T22:09:30.000Z",
+   "summaryZh": "Peter Yang 喊话暴雪和 StarCraft，希望他们关注 AI 和游戏的变化，别再等 4 年。"
+  },
+  {
+   "id": "https://x.com/sama/status/2134404866571399541",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Sam Altman",
+   "handle": "sama",
+   "text": "Skydive for Windows.\n\nAnd some access for Plus users over the holidays! https://t.co/qskTUGHIY3",
+   "date": "2026-12-19T21:45:50.000Z",
+   "summaryZh": "sama 宣布 Skydive 登陆 Windows，并会在假期给 Plus 用户一些访问权限。"
+  },
+  {
+   "id": "https://x.com/thenanyu/status/2134403515871310011",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Nan Yu",
+   "handle": "thenanyu",
+   "text": "We are gonna reinvent remote work from first principles https://t.co/Ja14r27B3d",
+   "date": "2026-12-19T21:40:28.000Z",
+   "summaryZh": "thenanyu 说要按第一性原理重新发明远程办公。"
+  },
+  {
+   "id": "https://x.com/petergyang/status/2134399561766695339",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Peter Yang",
+   "handle": "petergyang",
+   "text": "lol it's the age of invention 😂 https://t.co/YW1egP5nPx",
+   "date": "2026-12-19T21:24:45.000Z",
+   "summaryZh": "Peter Yang 感叹现在真是发明的时代。"
+  },
+  {
+   "id": "https://x.com/rauchg/status/2134396859146019225",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Guillermo Rauch",
+   "handle": "rauchg",
+   "text": "Vercel 🎄🎅 ☃️ $10 bundle: Pro + Token Pass. \n\nEverything you need to ship the most ambitious projects during the holidays 😁  https://t.co/OM6VjcHMAw",
+   "date": "2026-12-19T21:14:01.000Z",
+   "summaryZh": "rauchg 推出 Vercel 节日 10 美元 bundle：Pro + Token Pass，适合假期里 ship 大项目。"
+  },
+  {
+   "id": "https://x.com/trq212/status/2134383293135200449",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Thariq",
+   "handle": "trq212",
+   "text": "one proposal we have is that is to hide your pinned chats and custom sections in streamer mode, or do what discord does and change the chat titles to only start with the first letter e.g. \"f...\"\n\nwhat do you guys think?",
+   "date": "2026-12-19T20:20:06.000Z",
+   "summaryZh": "trq212 提议在 streamer mode 下隐藏置顶聊天和自定义分区，或像 Discord 那样只显示标题首字母，征求大家意见。"
+  },
+  {
+   "id": "https://x.com/trq212/status/2134383291226787907",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Thariq",
+   "handle": "trq212",
+   "text": "streamer mode is live! though we've found that it's actually quite hard to get the model to output sensitive information at all so you may not see much of an effect\n\nI think there's more we could do with the sidebar in streamer mode, but it's quite unclear what to hide https://t.co/JPjyVvcrI5 https://t.co/QxfQtv9378",
+   "date": "2026-12-19T20:20:06.000Z",
+   "summaryZh": "trq212 宣布 streamer mode 上线，但发现模型很难输出敏感信息，实际效果可能不明显，侧边栏该隐藏什么还不清楚。"
+  },
+  {
+   "id": "https://x.com/zarazhangrui/status/2134347222343168054",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Zara Zhang",
+   "handle": "zarazhangrui",
+   "text": "Highly recommend this as a weekend/holiday project! \n\nThe dots only connect looking backward https://t.co/U3rMJL36fh",
+   "date": "2026-12-19T17:56:46.000Z",
+   "summaryZh": "Zara Zhang 强烈推荐把这个当作周末或假期项目，说回头才能把点连起来。"
+  },
+  {
+   "id": "https://x.com/swyx/status/2134336329618223613",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Swyx",
+   "handle": "swyx",
+   "text": "https://t.co/Jlx1Lz0P5U",
+   "date": "2026-12-19T17:13:29.000Z",
+   "summaryZh": "swyx 分享了一个链接，没有附加文字说明。"
+  },
+  {
+   "id": "https://x.com/swyx/status/2134336007386583532",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Swyx",
+   "handle": "swyx",
+   "text": "thanks to everyone who came, our guy is still working on the proshot of the show but excited to share my audition song. \n\nbeen roughly 1 year since i joined BOW and it’s the best thing i’ve done since moving back to SF. if you sing or play (especially brass, woodwinds), please dm, we are recruiting for 2027. shows every 6 months",
+   "date": "2026-12-19T17:12:12.000Z",
+   "summaryZh": "swyx 感谢来看演出的人，分享了自己的试唱曲，并说加入 BOW 一年是回 SF 后做过最好的事，正在为 2027 招募乐手。"
+  },
+  {
+   "id": "https://x.com/danshipper/status/2134325134206833023",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Dan Shipper",
+   "handle": "danshipper",
+   "text": "this makes me quite angry\n\nmorally bankrupt to say we made a thing so powerful only we can be trusted to use it. especially when the same move also cements your commercial position \n\nthe only viable, consistent moral position here is to treat yourself with the same level of suspicion and controls as you do everyone else. or to, for example, allow verified developers to access the technology at the same level you do \n\nif you use the sum total of human knowledge to make a thing, you can’t keep that thing only for yourself and call it moral",
+   "date": "2026-12-19T16:29:00.000Z",
+   "summaryZh": "Dan Shipper 愤怒批评「我们造了这么强的东西所以只有我们能信得过」的说法，认为用全人类知识造出的东西不能只留给自己还自称道德。"
+  },
+  {
+   "id": "https://x.com/zarazhangrui/status/2134316320389026099",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Zara Zhang",
+   "handle": "zarazhangrui",
+   "text": "This has been happening for at least a year\n\nBut the difference is that for software, people seem to enjoy the creation process more than the consumption. Not that any people actually consume software as content https://t.co/OTpwdUhHtl",
+   "date": "2026-12-19T15:53:59.000Z",
+   "summaryZh": "Zara Zhang 说这事至少持续一年了，但软件的不同在于人们更享受创造过程而不是消费，而且没人真把软件当内容消费。"
+  },
+  {
+   "id": "https://x.com/nikunj/status/2134288652058382737",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Nikunj Kothari",
+   "handle": "nikunj",
+   "text": "\"What are you so afraid of?\"\n\nI had originally joined the @CommunionIndia to spend some time with @vijayshekhar. But in his classic fashion, he thrust me on stage and rapid fire asked me a lot of heavy hitting questions primarily on AI, India's role, and how does one prepare for 2027. \n\nThere were two main threads to unspool in this discussion:\n\n1) A lot of fear of what AI will do and how do we take part of it: Time and again, the question kept coming up, how do we use AI? And time and again when I would probe if people have spent time with ChatGPT/Claude, they said they use it sparingly. There is so much fear in actually trying AI or asking AI itself to help you figure AI out. \n\nPart of it is ego, part of it is agency. But there's no better way to learn it then to use it a lot, and then asking it to keep going deeper. If you want to automate something, ask it. If you want an output to be better, show it. Stop treating it like a copilot and more as a supervisor. And keep pushing it to a point that its proactive. And leave your ego aside and stop being so afraid of it!!\n\n2) Parenting in the age of AI: Over lunch, I was prepared for a lot of questions for how to bring AI to the workplace. But instead, I was surprisingly asked about how does one prepare their kids. The audience was filled with parents who have kids from teenagers -> toddlers. Is college worth it? What should they learn? A budding senior (12th grade) came and asked what should see use AI for. \n\nI didn't have a lot of answers (since I only have kids <5), besides teaching them to love to learn and be curious. Might be a cop out, but I think that'll be the only thing left. And, then sit with the kids and learn things together. One parent had a great dinner ritual where they had to teach the family something and list the “questions” they asked ChatGPT that day. \n\nThe curious kids are doing incredible things with AI and will be alright. Just have them lean into their curiosity, increase their ambition and watch them fly. \n\nThanks @SandeepMall & crew for having me. It was fun to spend time with local entrepreneurs!",
+   "date": "2026-12-19T14:04:02.000Z",
+   "summaryZh": "Nikunj 在印度活动上被问 AI 和 2027 准备，发现大家普遍害怕 AI、很少真正用 ChatGPT/Claude，他认为最好的学习方式就是多用并让 AI 带你深入。"
+  },
+  {
+   "id": "https://x.com/levie/status/2134193749857042681",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Aaron Levie",
+   "handle": "levie",
+   "text": "The market is for sure under-appreciating how much talent will be necessary to go enable agents in enterprises. \n\nThe diffusion of agents into real workflows beyond coding won’t be able to happen without highly technical folks out there that are super AI-pilled and have an ability to drive change in organizations. \n\nAlmost every enterprise right now is constrained in some form in how they can keep up with AI, adopt the latest best practices, reengineer their workflows with AI, implement and maintain evals, let alone consider adding agent swarms, deal with cyber issues, post train models, and on and on. \n\nThis comes up in nearly every enterprise conversation I have. Companies of all sizes are going to need a ton of support to go and drive this change in general. You have to understand the tech, where it’s going, how to implement it, and understand the processes and change management necessary to get it adopted.\n\nGenerationally opportunity right now for those starting companies to do this, and for the folks getting trained up on being able to do this work. Definitely the era of the FDE right now.",
+   "date": "2026-12-19T07:46:56.000Z",
+   "summaryZh": "Levie 认为市场低估了企业落地 agent 所需的人才，几乎所有企业都卡在跟上 AI、改造工作流、做 eval 和应对安全问题上。"
+  },
+  {
+   "id": "https://x.com/amasad/status/2134173987920113918",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Amjad Masad",
+   "handle": "amasad",
+   "text": "Reading between the lines it seems like AI is about to make pretraining significantly more efficient (cheaper) and lower barriers to entry.\n\nWhich is exciting, even if it’s gate-kept for now. https://t.co/NNMv3JMR7g",
+   "date": "2026-12-19T06:28:24.000Z",
+   "summaryZh": "Amasad 从字里行间读出 AI 预训练即将变得更高效更便宜、门槛更低，虽然目前还被把持着，但很令人兴奋。"
+  },
+  {
+   "id": "https://www.youtube.com/@RedpointAI",
+   "type": "podcast",
+   "kind": "播客",
+   "name": "Unsupervised Learning",
+   "handle": "",
+   "title": "Ep 100: The State of Compute With Sail CEO Neil Movva",
+   "text": "",
+   "date": "2026-12-17T13:55:47.000Z",
+   "summaryZh": "Redpoint AI 播客第 100 期，与 Sail CEO Neil Movva 聊算力现状。"
   }
  ]
 }
