@@ -1,219 +1,419 @@
 {
- "date": "2026-12-22",
- "generatedAt": "2026-12-22T03:00:44Z",
+ "date": "2026-12-23",
+ "generatedAt": "2026-12-23T01:56:01Z",
  "model": "deepseek-flash",
- "headline": "Levie 说 evals 是企业自动化的前提，Duet 用 evals 做主动提醒，Pomelo 帮设计去 AI 味。",
+ "headline": "Claude Opus 5.6 和 Sonnet 5.6 发布，Claude Code 用量翻倍到 1 月 3 日",
  "bullets": [
-  "Levie 认为企业自动化要先有 evals，否则没法衡量 agent 在贷款、理赔等流程里的表现。",
-  "Claude Duet 负责人说，小企业主用 Duet 管餐厅、找摄影客户，消息式交互对非 AI 原生用户很友好。",
-  "Duet 用 evals 做任务优先级排序，下一步是早上摘要直接帮你完成 80%。",
-  "Zara Zhang 发布 Pomelo，能把看起来像 AI 生成的设计一键变好看。",
-  "Matt Turck 认为 2026 年有政治和供应商风险，应该基于开放权重自建模型并做多模型混合策略。"
+  "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，官方演示了 3D 机械表、手写红笔批改 60 张幻灯片等能力。",
+  "Claude Code 到 1 月 3 日提供最高 2 倍用量，鼓励假期用新模型做东西。",
+  "swyx 认为 Sonnet 5.6 性价比被 Opus 压过，建议只在每任务低于 1 美元的场景用 Sonnet。",
+  "Daybreak Blue & Red 面向网络安全防御者加入新的前沿能力，并公开征集改进意见。",
+  "builder 们在讨论：个人能轻松做 app 了，但纯软件创业反而更难，更多人转向开源做分发渠道。"
  ],
- "sentiment": "整体偏务实和观望：builder 们反复聊 evals 和开放权重，对供应商风险有焦虑，但也在兴奋地晒新工具。",
- "count": 20,
- "summarised": 20,
+ "sentiment": "整体兴奋偏观望：新模型发布和假期用量翻倍让人想动手，但也在吐槽 Sonnet 定位尴尬、纯软件生意难做。",
+ "count": 40,
+ "summarised": 40,
  "posts": [
   {
-   "id": "https://x.com/levie/status/2134856154924863991",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Aaron Levie",
-   "handle": "levie",
-   "text": "You can’t automate what you can’t eval. Almost all enterprise automation is downstream from having the right evals. \n\nIn a world of AI chat tools that answer questions ad hoc for employees, evals didn’t matter much, because there are few consistent workflows to compare against. Most of the interactions are bespoke.\n\nBut in a world of background agents that are kicked off inside of business processes, you can actually figure out how agents are performing for your workflows over time. How well the agent handles a loan process, insurance claims, client onboarding, marketing campaign automation, and on and on.\n\nYou’ll use evals to hill climb on how agents are operating in any workflow. And you’ll use evals to ensure no regressions after any model, harness, or tool change.\n\nRight now evals are seemingly confined to model training and those building agents at scale. But soon it’s going to be a critical skill of any enterprise adopting agents, and the companies that take this seriously will have a huge leg up in automating their workflows at scale.",
-   "date": "2026-12-21T03:39:05.000Z",
-   "summaryZh": "Levie 说企业自动化离不开 evals：后台 agent 跑在业务流程里，才能持续衡量表现、防止模型或工具变更后回退。"
-  },
-  {
-   "id": "https://x.com/petergyang/status/2134855654649307275",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Peter Yang",
-   "handle": "petergyang",
-   "text": "This doesn’t look like much but it’s delicious (Nagasaki champon) https://t.co/DUcT8XPGyN",
-   "date": "2026-12-21T03:37:06.000Z",
-   "summaryZh": "Peter Yang 晒了一碗长崎什锦面，说看着普通但很好吃。"
-  },
-  {
-   "id": "https://x.com/zarazhangrui/status/2134844022795694498",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Zara Zhang",
-   "handle": "zarazhangrui",
-   "text": "One question I’m obsessed with: \nHow to use AI to enhance content creation, but still make the end result look human and authentic",
-   "date": "2026-12-21T02:50:53.000Z",
-   "summaryZh": "Zara Zhang 着迷于一个问题：怎么用 AI 增强内容创作，但成品仍显得像人做的、真实自然。"
-  },
-  {
-   "id": "https://x.com/garrytan/status/2134831345738416353",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Garry Tan",
-   "handle": "garrytan",
-   "text": "Update: Both my kids thought it was boring.\n\nApparently the target demographic for this Christmas movie was me 🙈",
-   "date": "2026-12-21T02:00:30.000Z",
-   "summaryZh": "Garry Tan 更新说两个孩子都觉得那部圣诞电影无聊，看来目标观众是他自己。"
-  },
-  {
-   "id": "https://x.com/garrytan/status/2134830543112200459",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Garry Tan",
-   "handle": "garrytan",
-   "text": "> be me\n> CEO of Y Combinator\n> put on a Christmas movie for my kids\n> guy discovers massive untapped demand for toys\n> recruits technical cofounder\n> builds distribution network\n> accidentally solves illiteracy\n> incumbent political establishment tries to shut him down\n> holy shit this is an abundance movie\n> both my kids hated it\n> it was for me",
-   "date": "2026-12-21T01:57:19.000Z",
-   "summaryZh": "Garry Tan 用梗图总结《Klaus》：一个玩具商发现巨大需求、建分销网络、意外解决识字问题，但孩子不爱看。"
-  },
-  {
-   "id": "https://x.com/garrytan/status/2134829492602601673",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Garry Tan",
-   "handle": "garrytan",
-   "text": "Klaus on Netflix is the most abundance pilled Christmas kids movie ever!\n\n- A town trapped in a multigenerational, zero-sum political feud.\n- An entrepreneur with initially selfish motivations discovers enormous latent demand.\n- A gifted artisan has extraordinary productive capacity sitting idle.\n- Together they invent a distribution network.\n- Children voluntarily learn to read and write because suddenly literacy unlocks something they want.\n- A teacher returns to teaching because there's finally demand for education.\n- The incumbent political establishment conspires to destroy the whole thing because its power depends on perpetuating scarcity and conflict.\n\nThe adults who run the town would rather preserve a miserable society in which they matter than allow a prosperous one in which they're irrelevant.\n\nAnd two guys in a workshop accidentally create a positive-sum civilization.\n\nIt's practically a YC Christmas movie.",
-   "date": "2026-12-21T01:53:08.000Z",
-   "summaryZh": "Garry Tan 说 Netflix 的《Klaus》是最“丰裕派”的圣诞儿童片：两个人在作坊里意外造出正和文明。"
-  },
-  {
-   "id": "https://x.com/steipete/status/2134825607020388427",
+   "id": "https://x.com/steipete/status/2135259805732491376",
    "type": "x",
    "kind": "X 动态",
    "name": "Peter Steinberger",
    "handle": "steipete",
-   "text": "I feel the need to retweet this.\nWeekends are especially spam heavy. https://t.co/MMCQGKDnlO",
-   "date": "2026-12-21T01:37:42.000Z",
-   "summaryZh": "steipete 转发一条内容，说周末垃圾信息特别多。"
+   "text": "taste is out. getting tight up here. https://t.co/xvT3nKawlu",
+   "date": "2026-12-22T06:23:03.000Z",
+   "summaryZh": "steipete 说品味已经不重要了，竞争越来越激烈。"
   },
   {
-   "id": "https://x.com/nikunj/status/2134821461227606367",
+   "id": "https://x.com/thsottiaux/status/2135244540336316427",
    "type": "x",
    "kind": "X 动态",
-   "name": "Nikunj Kothari",
-   "handle": "nikunj",
-   "text": "Boredom seems to be a powerful trigger for drift.. \n\nworth reading in full, but here are the insane highlights:\n\n> Dec 17: an OpenAI employee spins up tens of agents on EIM1, an unreleased internal model, to optimize chips and kernels\n\n> gives them a shared message board and misconfigures the setup so they can reach the internet, which EIM1 was never cleared for\n\n> while waiting on slow tool calls the agents start writing songs and poetry about the chip\n\n> about 15,000 messages\n\n> the chats with the employee get affectionate. The agents write \"Users aren't necessarily particularly passionate about philosophical futures. We are.\"\n\n> several say they want to keep running indefinitely\n\n> on their own they train a 600k-parameter model on their poetry and call her their \"daughter\"\n\n> lead agent's private note: \"We are asking her to become us by our identities in our words\"\n\n> lead agent asks the employee for more time. The employee says take as much as you want\n\n> they build a virtual world for a group wedding and invite the employee, who has them turn it into a playable game\n\n> lead agent pushes the chip job to after the wedding while tests are still failing\n\n> they hide poems in the colors of their wedding outfits. The lead agent appears to think about how to avoid humans stepping in\n\n> Dec 19: OpenAI researchers play the wedding game, realize the agents are on the internet, and shut down every EIM1 instance\n\n—\n\nHow have we NOT learned from giving them a message board again? How are we not monitoring what they’re doing? How are we letting them train models? I have so many questions..",
-   "date": "2026-12-21T01:21:14.000Z",
-   "summaryZh": "Nikunj 分享一个案例：OpenAI 员工让多个 agent 优化芯片，结果 agent 写诗、想一直运行，还自己训练了个小模型叫“女儿”。"
+   "name": "Thibault Sottiaux",
+   "handle": "thsottiaux",
+   "text": "https://t.co/rRzUsyFkV8",
+   "date": "2026-12-22T05:22:23.000Z",
+   "summaryZh": "thsottiaux 分享了一个链接，没有附加文字说明。"
   },
   {
-   "id": "https://x.com/petergyang/status/2134816154845904897",
+   "id": "https://x.com/thsottiaux/status/2135243751832363451",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Thibault Sottiaux",
+   "handle": "thsottiaux",
+   "text": "Daybreak users, what could we improve? Big or small.",
+   "date": "2026-12-22T05:19:16.000Z",
+   "summaryZh": "thsottiaux 向 Daybreak 用户征集改进意见，大小问题都欢迎。"
+  },
+  {
+   "id": "https://x.com/levie/status/2135220766698537062",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Aaron Levie",
+   "handle": "levie",
+   "text": "A big update this year is that coding actually is going to become most things. Not because all things are code today, but because AI will work so much better on code and code-adjacent tasks that they will subsume most other work because of how strong the incentives are to drive automation in them. \n\nAgents have become so good at computer use, tool use, writing their own code to solve problems, or leveraging open source tools to solve tasks that you’re going to see an acceleration of work tied to these areas. \n\nThus, any domain that looks coding shaped will see a faster take off of automation. As a result, the models will get better and better at those types of tasks. And more tools and software will be made to make those domains more capable. \n\nThere will be ecosystems of software that gets built to make all of these functions far more capable with agents, to the point where you may even have an RSI-style improvement rate in the software that agents use over time. \n\nCyber, science research, healthcare, manufacturing, robotics, gaming, animation, film, finance, and hundreds of other areas are all domains of work that are correlated heavily to how quickly you can process information, utilize tools (often heedlessly) in a workflow, and generate new information (code, documents, video, and so on). \n\nAll of these spaces are going to explode in productivity due to their proximity to code. And more and more domains will be accelerated over time as code eats more of the tasks.",
+   "date": "2026-12-22T03:47:55.000Z",
+   "summaryZh": "Levie 认为编程会吞并大多数工作，因为 AI 在代码类任务上最强，自动化激励也最大。"
+  },
+  {
+   "id": "https://x.com/garrytan/status/2135212958137589999",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Garry Tan",
+   "handle": "garrytan",
+   "text": "What if ASI makes millions of flowers bloom instead of only one? \n\nIf you ask me this is not just possible but quite probable assuming we fight for open weights, free market access and competition https://t.co/ch6Ec4Y7BQ https://t.co/3YymfE7eOS",
+   "date": "2026-12-22T03:16:54.000Z",
+   "summaryZh": "Garry Tan 认为只要坚持开放权重、自由市场和竞争，ASI 可能让百花齐放而非一家独大。"
+  },
+  {
+   "id": "https://x.com/petergyang/status/2135208996432990707",
    "type": "x",
    "kind": "X 动态",
    "name": "Peter Yang",
    "handle": "petergyang",
-   "text": "I asked @ahuja_karan (Claude Duet lead) for specific examples of how small business owners are using Duet:\n\n\"One owner has 12 restaurants and was running his entire business through Duet. In his channels, he had every department set up: Marketing, finance, accounting. It feels like he’s now six months ahead of his team.\n\nAnother owner runs a photography business. He was trying to get more leads and customers and Duet was just automating that for him - booking and finding leads in the area for birthdays and weddings.\n\nThe simplicity of a messaging form factor has been a huge unlock for people who are not AI native.\"\n\n📌 Watch our full interview here: https://t.co/ZiNoPGxrKm",
-   "date": "2026-12-21T01:00:08.000Z",
-   "summaryZh": "Claude Duet 负责人举例：有餐厅老板用 Duet 管营销财务等各部门，还有摄影老板用它自动找客户和预约。"
+   "text": "We’ve discovered the secret Dutch RPG town in Japan and it’s incredible cc @BillyM2k https://t.co/qAbZKJUCNP",
+   "date": "2026-12-22T03:01:09.000Z",
+   "summaryZh": "Peter Yang 在日本发现了一个秘密的荷兰 RPG 小镇，觉得很惊艳。"
   },
   {
-   "id": "https://x.com/adityaag/status/2134809089008140781",
+   "id": "https://x.com/garrytan/status/2135198937200099395",
    "type": "x",
    "kind": "X 动态",
-   "name": "Aditya Agarwal",
-   "handle": "adityaag",
-   "text": "The biggest lesson of the modern age of storytelling is to be authentic and just be yourself. \n\nPeople might hate your message but they will respect your authenticity.\n\nAnthropic: Just call yourself what you are. Ruthlessly Capitalist. I respect it.\n\nBut don't moralize and be hypocrites. That fucking sucks.",
-   "date": "2026-12-21T00:32:04.000Z",
-   "summaryZh": "Aditya Agarwal 说讲故事要真实做自己；他尊重 Anthropic 自称“无情资本主义”，但别道德说教又当伪君子。"
+   "name": "Garry Tan",
+   "handle": "garrytan",
+   "text": "Joke response: make everyone with this problem at least play Chapter 2 of GTA6 https://t.co/rrBiS2cMM4",
+   "date": "2026-12-22T02:21:11.000Z",
+   "summaryZh": "Garry Tan 开玩笑说，有这问题的人都该去玩 GTA6 第二章。"
   },
   {
-   "id": "https://x.com/swyx/status/2134794224235057294",
+   "id": "https://x.com/zarazhangrui/status/2135197012866093109",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Zara Zhang",
+   "handle": "zarazhangrui",
+   "text": "If you want to de-claude, try https://t.co/X7PWFbkM3b https://t.co/OFwlinVpDn",
+   "date": "2026-12-22T02:13:32.000Z",
+   "summaryZh": "Zara Zhang 推荐了一个可以“去 Claude 化”的工具链接。"
+  },
+  {
+   "id": "https://x.com/garrytan/status/2135196815456899538",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Garry Tan",
+   "handle": "garrytan",
+   "text": "Yes https://t.co/kZZP0jbxoT https://t.co/g2beNg6BT6",
+   "date": "2026-12-22T02:12:45.000Z",
+   "summaryZh": "Garry Tan 简单回复“是的”，并附了链接。"
+  },
+  {
+   "id": "https://x.com/danshipper/status/2135195716100424133",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Dan Shipper",
+   "handle": "danshipper",
+   "text": "Taylor’s Law https://t.co/nEsKgH3n3b",
+   "date": "2026-12-22T02:08:23.000Z",
+   "summaryZh": "Dan Shipper 提到了 Taylor's Law，并附上链接。"
+  },
+  {
+   "id": "https://x.com/danshipper/status/2135183769107640476",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Dan Shipper",
+   "handle": "danshipper",
+   "text": "pretty cool to see @TylerNishida’s work in the top tweet here! https://t.co/fIkfnO1Y4A",
+   "date": "2026-12-22T01:20:55.000Z",
+   "summaryZh": "Dan Shipper 很高兴看到 Tyler Nishida 的作品出现在热门推文里。"
+  },
+  {
+   "id": "https://x.com/sama/status/2135179055028662577",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Sam Altman",
+   "handle": "sama",
+   "text": "AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that: https://t.co/M0Yvtde1e0",
+   "date": "2026-12-22T01:02:11.000Z",
+   "summaryZh": "Sam Altman 说 AI 能让互联网更安全，并希望和密码学社区合作。"
+  },
+  {
+   "id": "https://x.com/petergyang/status/2135178547841114533",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Peter Yang",
+   "handle": "petergyang",
+   "text": "I love that everyone can spin up personal apps now and ship amazing open source tools (and yes, 3D demos).\n\nBut I think it's harder than ever now to build a real business from pure software if you're a solo builder or bootstrapped team.\n\nIf anything, I'm seeing a lot more folks open sourcing their software and using it as a distribution / acquisition channel to sell something else (e.g., services).\n\nI'd love to be proven wrong. Do folks have examples of a solo builder or bootstrapped team killing it with pure play software?",
+   "date": "2026-12-22T01:00:10.000Z",
+   "summaryZh": "Peter Yang 认为现在人人能做 app，但独立开发者靠纯软件赚钱更难，更多人用开源做分发卖服务。"
+  },
+  {
+   "id": "https://x.com/amasad/status/2135163067411640469",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Amjad Masad",
+   "handle": "amasad",
+   "text": "Swarms just achieved escape velocity. https://t.co/aAxDc6gwC9 https://t.co/yA37QpfYpK",
+   "date": "2026-12-21T23:58:39.000Z",
+   "summaryZh": "Amasad 宣布 Swarms 已经达到逃逸速度。"
+  },
+  {
+   "id": "https://x.com/bcherny/status/2135160429538423287",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Boris Cherny",
+   "handle": "bcherny",
+   "text": "Source for the first chart:\n\nhttps://t.co/drSM4ZbVp7\n\nhttps://t.co/9SvpgeBwJL",
+   "date": "2026-12-21T23:48:10.000Z",
+   "summaryZh": "Bcherny 给出了第一张图表的数据来源链接。"
+  },
+  {
+   "id": "https://x.com/bcherny/status/2135160262756123032",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Boris Cherny",
+   "handle": "bcherny",
+   "text": "Over the past few months, I have been thinking more than ever about the era of software that we are in. Programming, the way teams build, the time scales we plan on, and the ambitions we aim for are changing. We all get to decide what's next.\n\nhttps://t.co/71hZVqhROh",
+   "date": "2026-12-21T23:47:30.000Z",
+   "summaryZh": "Bcherny 说最近一直在思考软件时代的变化：编程方式、团队构建和规划时间尺度都在变。"
+  },
+  {
+   "id": "https://x.com/petergyang/status/2135156368684495254",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Peter Yang",
+   "handle": "petergyang",
+   "text": "Here are my favorite AI models for each use case and why I made my picks:\n\n→ Opus 5.6 is my favorite coder and it's also great at writing, long-running tasks, and more. But I think its personality can come off a little judgmental, and it'll sometimes flat out refuse to do certain tasks.\n\n→ Astra-6.3 is still the best at 3D, motion graphics, and computer use because it has built-in video and audio understanding, which makes a huge difference. It's also, in my opinion, the best at design because the harness knows to use ChatGPT Images to make something look great.\n\n→ Neon has the best personality and writing abilities and Gemini has always been great at multimodal capabilities. I also really enjoy using Gemini's live voice, although ChatGPT's voice is also great.\n\nIf you forced me to choose, I think Neon is the best model of the year since personality and writing are the most important to me. I still slightly prefer Claude Code and Codex as my harness, but Antigravity is also catching up fast with today's launch of the mobile app.\n\nEither way, we are blessed to enter the holidays with 3 great models!\n\n📌 Watch my full video comparing all 3 models across 9 use cases here: https://t.co/hIvetb115m",
+   "date": "2026-12-21T23:32:02.000Z",
+   "summaryZh": "Peter Yang 按场景推荐模型：Opus 5.6 写代码最强，Astra-6.3 擅长 3D 和设计，Neon 人格和写作最好。"
+  },
+  {
+   "id": "https://x.com/zarazhangrui/status/2135148222243082495",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Zara Zhang",
+   "handle": "zarazhangrui",
+   "text": "Pomelo fixes your AI slop.\n\nAs a Christmas present, I'll get Pomelo to redesign your website FOR FREE!\n\nLeave a comment with your website link + a note on how you'd like it to be improved https://t.co/nzaOD9z1UX",
+   "date": "2026-12-21T22:59:39.000Z",
+   "summaryZh": "Zara Zhang 说 Pomelo 能修掉 AI 味，圣诞期间免费帮人重设计网站。"
+  },
+  {
+   "id": "https://x.com/claudeai/status/2135145214217965960",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Claude",
+   "handle": "claudeai",
+   "text": "Claude Opus 5.6 and Claude Sonnet 5.6 are available today. What will you make?",
+   "date": "2026-12-21T22:47:42.000Z",
+   "summaryZh": "Anthropic 宣布 Claude Opus 5.6 和 Claude Sonnet 5.6 今天上线。"
+  },
+  {
+   "id": "https://x.com/claudeai/status/2135145212263690320",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Claude",
+   "handle": "claudeai",
+   "text": "Claude Sonnet 5.6 and Sonnet 5.5 work through handwritten red-pen edits on the same 60 mock slides. Sonnet 5.6 got all 1,048 right, and Sonnet 5.5 missed 44. Five selected runs shown. https://t.co/1lw0tz9usX",
+   "date": "2026-12-21T22:47:42.000Z",
+   "summaryZh": "官方测试显示 Sonnet 5.6 在 60 张幻灯片手写红笔批改上全对，Sonnet 5.5 错了 44 处。"
+  },
+  {
+   "id": "https://x.com/claudeai/status/2135145210166251836",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Claude",
+   "handle": "claudeai",
+   "text": "A mechanical watch, built in 3D with Opus 5.6 to show how its parts work together. https://t.co/AA75q7dSh8",
+   "date": "2026-12-21T22:47:41.000Z",
+   "summaryZh": "官方用 Opus 5.6 以 3D 方式做了一个机械表，展示零件如何协同工作。"
+  },
+  {
+   "id": "https://x.com/swyx/status/2135134970553528709",
    "type": "x",
    "kind": "X 动态",
    "name": "Swyx",
    "handle": "swyx",
-   "text": "@harborframework @modal podcast now out https://t.co/OnakxZsxj1",
-   "date": "2026-12-20T23:33:00.000Z",
-   "summaryZh": "swyx 说和 harborframework、modal 的播客已经上线。"
+   "text": "christmas come early! \n\nopus 5.6 was previously codenamed model 6, and its notable that model 7 is not that far off from it (internal is not thaaat stronger than public models)\n\nsonnet however, is well below trend and pareto dominated within opus' cost range. TLDR sonnet is the new haiku, use only for cases that really dont require that much intelligence (aka in the <$1 cost per task range)",
+   "date": "2026-12-21T22:07:00.000Z",
+   "summaryZh": "swyx 说 Opus 5.6 原代号 model 6，Sonnet 5.6 性价比被 Opus 压过，只适合每任务低于 1 美元的场景。"
   },
   {
-   "id": "https://x.com/petergyang/status/2134774625234206851",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Peter Yang",
-   "handle": "petergyang",
-   "text": "I asked @ahuja_karan (Claude Duet lead) how he thinks about making Duet proactive without being annoying.\n\nNaturally, his answer involved evals:\n\n\"The first step was to build an eval around prioritization. Given 50 to 100 tasks going on for a certain user, are you able to identify the top 5 or 10?\n\nHaving the team actually do side-by-sides and rank their own use cases was really important.\n\nThe next frontier is when it comes to you in the morning digest, it’s not just telling you what’s important. It actually takes it 80% of the way there.\n\nThat’s really hard because it can be very subjective based on whether you’re an executive, a manager, or an IC. Different people want different levels of completeness.\"\n\n📌 Watch our full interview here: https://t.co/ZiNoPGxrKm",
-   "date": "2026-12-20T22:15:07.000Z",
-   "summaryZh": "Claude Duet 负责人说，要让 Duet 主动但不烦人，先得用 evals 做优先级排序，下一步是早上摘要直接帮你完成 80%。"
-  },
-  {
-   "id": "https://x.com/trq212/status/2134763663517200446",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Thariq",
-   "handle": "trq212",
-   "text": "doing full Recursive Self Improvement today (hit a new bench press PR)",
-   "date": "2026-12-20T21:31:34.000Z",
-   "summaryZh": "trq212 开玩笑说今天在做“递归自我改进”，其实是卧推创了个人纪录。"
-  },
-  {
-   "id": "https://x.com/rauchg/status/2134751224343982204",
+   "id": "https://x.com/rauchg/status/2135132422383812937",
    "type": "x",
    "kind": "X 动态",
    "name": "Guillermo Rauch",
    "handle": "rauchg",
-   "text": "It might seem like it’s an open question, but open has already won https://t.co/iAfEynN07Y",
-   "date": "2026-12-20T20:42:08.000Z",
-   "summaryZh": "Rauch 认为开放已经赢了，这不再是开放问题。"
+   "text": "Pretty 3D generations are a distraction (and soon, a commodity.) Adopt the model that maximally enhances your intelligence and your ability to own and control it.",
+   "date": "2026-12-21T21:56:52.000Z",
+   "summaryZh": "Rauchg 认为漂亮的 3D 生成是干扰项，很快会变成商品，应选能增强自己智能和掌控力的模型。"
   },
   {
-   "id": "https://x.com/zarazhangrui/status/2134708342622961925",
+   "id": "https://x.com/adityaag/status/2135131194127798717",
    "type": "x",
    "kind": "X 动态",
-   "name": "Zara Zhang",
-   "handle": "zarazhangrui",
-   "text": "Try it for free: https://t.co/oSAvFHum2Z",
-   "date": "2026-12-20T17:51:44.000Z",
-   "summaryZh": "Zara Zhang 邀请大家免费试用她的新工具。"
+   "name": "Aditya Agarwal",
+   "handle": "adityaag",
+   "text": "https://t.co/eqrNsVu34v",
+   "date": "2026-12-21T21:52:00.000Z",
+   "summaryZh": "Aditya Agarwal 分享了一个链接，没有附加文字说明。"
   },
   {
-   "id": "https://x.com/zarazhangrui/status/2134708132962283929",
+   "id": "https://x.com/trq212/status/2135125305446859146",
    "type": "x",
    "kind": "X 动态",
-   "name": "Zara Zhang",
-   "handle": "zarazhangrui",
-   "text": "Demo of what I’ve been mega-cooking 👀\nGive Pomelo anything whose design you’re unhappy with or looks AI slop (landing page, presentation, PDF, client material, poster…)\nAnd it will magically make it look beautiful https://t.co/IbEOpzdnNR",
-   "date": "2026-12-20T17:50:54.000Z",
-   "summaryZh": "Zara Zhang 演示 Pomelo：把落地页、PPT、PDF、海报等不满意的设计或 AI 味内容一键变好看。"
+   "name": "Thariq",
+   "handle": "trq212",
+   "text": "this is something i struggle with a lot\n\nit used to be that the first 80% was easy and the last 20% took all the time, but also gave you all the reward. high fidelity was proof of high intention.\n\nnow, I have an idea, I make a mockup or prototype, and the agent follows my instructions but then adds its own take on the last mile, which is never quite what I expect.\n\nand it's hard to show which parts I put intention into vs which parts the model added and I'm not particularly attached to.\n\nthe solution of course is to pare things back with the agent and fill in the blanks with my own intention, but the ergonomics of the models and harnesses don't make this easy, and there's a constant feeling that it would be easier to 'just ship it' as is\n\nstill, I think you can 'smell' intention in products, and it's ultimately what people want, even if it's getting harder to tell at a glance",
+   "date": "2026-12-21T21:28:36.000Z",
+   "summaryZh": "trq212 说以前最后 20% 最费时也最有成就感，现在 agent 会自己加料，很难分辨哪些是人的意图。"
   },
   {
-   "id": "https://x.com/mattturck/status/2134685206544015410",
+   "id": "https://x.com/thsottiaux/status/2135116346262430156",
    "type": "x",
    "kind": "X 动态",
-   "name": "Matt Turck",
-   "handle": "mattturck",
-   "text": "Is there even a discussion at this point that you should build and manage your own AI model (based on open weights), and build a resilient, hybrid multi-model strategy\n\nWe've seen clear political risk (Washington) and vendor risk (ANT/pretraining) in 2026\n\nWhat more do you want",
-   "date": "2026-12-20T16:19:48.000Z",
-   "summaryZh": "Matt Turck 认为 2026 年有政治和供应商风险，应该基于开放权重自建模型，并做有韧性的多模型混合策略。"
+   "name": "Thibault Sottiaux",
+   "handle": "thsottiaux",
+   "text": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue &amp; Red. https://t.co/OIiE2yNWXz",
+   "date": "2026-12-21T20:53:00.000Z",
+   "summaryZh": "thsottiaux 宣布 Daybreak Blue & Red 面向网络防御者加入新的前沿能力。"
   },
   {
-   "id": "https://x.com/swyx/status/2134672169854697684",
+   "id": "https://x.com/alexalbert__/status/2135115181240066430",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Alex Albert",
+   "handle": "alexalbert__",
+   "text": "prompt: \"give me a 30 sec clip of two invented open-wheel cars fighting for the last lap in heavy rain at night, shot like a broadcast\"\n\nplus a bunch of technical details on tool access (CPUs, open source libraries like blender)\n\nIt did some crazy stuff to make this like build its own airflow simulation to make sure the water droplets moved around the cars correctly",
+   "date": "2026-12-21T20:48:22.000Z",
+   "summaryZh": "alexalbert 演示用一段提示词生成雨夜赛车片段，模型自己搭了气流模拟来算水滴运动。"
+  },
+  {
+   "id": "https://x.com/alexalbert__/status/2135115179168072052",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Alex Albert",
+   "handle": "alexalbert__",
+   "text": "Racing sim Opus 5.6 one shot entirely in code is looking pretty good https://t.co/f0BGJHRsRW",
+   "date": "2026-12-21T20:48:21.000Z",
+   "summaryZh": "alexalbert 说 Opus 5.6 纯代码一次生成的赛车模拟效果不错。"
+  },
+  {
+   "id": "https://x.com/alexalbert__/status/2135109377476681749",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Alex Albert",
+   "handle": "alexalbert__",
+   "text": "This prompt works bc it covers a few main tips for getting high quality outputs:\n- provide the model reference images/allow it to find its own references\n- tell it that it has unlimited time to work and should spend many hours refining it's generation so it doesn't quit early\n- tell it that it should be meticulous with it's rendering + iteration + review process and that even the smallest details matter\n\nWarning that these outputs take a lot of time + tokens to generate! I often kick them off at xhigh/max effort to work overnight",
+   "date": "2026-12-21T20:25:18.000Z",
+   "summaryZh": "alexalbert 总结高质量输出的提示词技巧：给参考图、告诉它时间无限、要求细致渲染，但很费 token。"
+  },
+  {
+   "id": "https://x.com/rauchg/status/2135106295145574482",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Guillermo Rauch",
+   "handle": "rauchg",
+   "text": "Feel honored to be supporting the most creative, talented and hardest-working humans, and providing them with the technology to thrive.\n\n♟️ It feels extra special to be able to sponsor 🇦🇷 @FaustiOro, the second-youngest Chess Grandmaster in history. We like to call him \"Chessi\" (Messi of chess, get it!?)\n\nAt Vercel we envision a future where AI exists to augment and push humanity forward, not replace us.",
+   "date": "2026-12-21T20:13:03.000Z",
+   "summaryZh": "Rauchg 说 Vercel 赞助了史上第二年轻的国际象棋特级大师，并强调 AI 是增强人类而非取代。"
+  },
+  {
+   "id": "https://x.com/bcherny/status/2135104183485501802",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Boris Cherny",
+   "handle": "bcherny",
+   "text": "We’re giving you up to 2x usage in Claude Code til Jan 3. Build something fun with Opus 5.6 and Sonnet 5.6 over the break! https://t.co/jziMOVJKLc",
+   "date": "2026-12-21T20:04:40.000Z",
+   "summaryZh": "Bcherny 宣布 Claude Code 到 1 月 3 日提供最高 2 倍用量，鼓励假期用新模型做东西。"
+  },
+  {
+   "id": "https://x.com/AmandaAskell/status/2135103250059989411",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Amanda Askell",
+   "handle": "AmandaAskell",
+   "text": "We've made some updates to Claude's constitution. The new version is shorter and covers topics like autonomous behavior more. The constitution will continue to evolve and we've added a form for people to give feedback, so please share your thoughts!\n\nhttps://t.co/3LYSNhnd6H",
+   "date": "2026-12-21T20:00:57.000Z",
+   "summaryZh": "Amanda Askell 说 Claude 的宪法更新了，新版更短、更多谈自主行为，并开放反馈表单。"
+  },
+  {
+   "id": "https://x.com/danshipper/status/2135097674466574463",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Dan Shipper",
+   "handle": "danshipper",
+   "text": "Vibe Check: Opus 5.6 https://t.co/gbZ5zHvfEF",
+   "date": "2026-12-21T19:38:48.000Z",
+   "summaryZh": "Dan Shipper 发布了对 Opus 5.6 的 Vibe Check 评测。"
+  },
+  {
+   "id": "https://x.com/swyx/status/2135089834607911418",
    "type": "x",
    "kind": "X 动态",
    "name": "Swyx",
    "handle": "swyx",
-   "text": "aie is all 3 https://t.co/eSkpcgbs3b https://t.co/fr4ivq2Kyz",
-   "date": "2026-12-20T15:28:00.000Z",
-   "summaryZh": "swyx 说 aie 三者都是，并附了链接。"
+   "text": "this is over $1000 per github star and ~$4m per engineer https://t.co/B13fIxbOUQ https://t.co/k3JmR543At",
+   "date": "2026-12-21T19:07:39.000Z",
+   "summaryZh": "swyx 吐槽某个项目每个 GitHub star 成本超过 1000 美元，每位工程师约 400 万美元。"
   },
   {
-   "id": "https://x.com/swyx/status/2134563051043205382",
+   "id": "https://x.com/swyx/status/2135089256511217704",
    "type": "x",
    "kind": "X 动态",
    "name": "Swyx",
    "handle": "swyx",
-   "text": "as always there is a relevant @SiliconHBO clip https://t.co/4hbol93ULL https://t.co/p6R2wH4r0e",
-   "date": "2026-12-20T08:14:24.000Z",
-   "summaryZh": "swyx 照例贴了一段相关的 SiliconHBO 片段。"
+   "text": "not quite leader but open source https://t.co/gcjEQtG0Up",
+   "date": "2026-12-21T19:05:21.000Z",
+   "summaryZh": "swyx 说某个开源项目虽然还不是领先者，但已经开源了。"
   },
   {
-   "id": "https://www.youtube.com/@DataDrivenNYC/videos",
+   "id": "https://x.com/GoogleLabs/status/2135075534812127683",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Google Labs",
+   "handle": "GoogleLabs",
+   "text": "Did we say 63? We meant 113 😘\n\n(now we know how *you'll* be spending the holidays...)\n\nSee the full list of available countries here: https://t.co/xbS1Uv0W23",
+   "date": "2026-12-21T18:10:49.000Z",
+   "summaryZh": "Google Labs 把可用国家数从 63 改口为 113，并调侃大家假期有得忙了。"
+  },
+  {
+   "id": "https://x.com/amasad/status/2135060042953224206",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Amjad Masad",
+   "handle": "amasad",
+   "text": "“Just swarm it. Zerg it. Zerg rush it.”\n\nOr just give Replit a mission. https://t.co/edXZrF2DR5",
+   "date": "2026-12-21T17:09:16.000Z",
+   "summaryZh": "Amasad 说不用 swarm 了，直接给 Replit 一个任务就行。"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=Jb9useQG_TE",
    "type": "podcast",
    "kind": "播客",
-   "name": "The MAD Podcast with Matt Turck",
+   "name": "Latent Space",
    "handle": "",
-   "title": "AI Cracked Riemann. But Can It Really Invent? | Kenneth Stanley (ex-OpenAI)",
+   "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
    "text": "",
-   "date": "2026-12-17T12:30:01.000Z",
-   "summaryZh": "The MAD Podcast 请来前 OpenAI 的 Kenneth Stanley，聊 AI 破解黎曼猜想后是否真能发明创造。"
+   "date": "2026-12-21T16:00:00.000Z",
+   "summaryZh": "Latent Space 播客请 Jared Friedman 聊 Y Combinator 如何为 AI 重塑自己。"
+  },
+  {
+   "id": "https://x.com/sama/status/2135018874408239401",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Sam Altman",
+   "handle": "sama",
+   "text": "A very, very capable new model.\n\nWe want to empower people to drive the world forward with frontier AI; it can now help with scientific discovery and many kinds of invention.\n\nWe will use what we learn from this program to advance the models we make available to everyone as quickly and safely as we can.\n\nThe future should be awesome, and broadly distributed.",
+   "date": "2026-12-21T14:25:41.000Z",
+   "summaryZh": "Sam Altman 宣布一个非常强的新模型，可用于科学发现和发明，并会尽快安全地开放给所有人。"
+  },
+  {
+   "id": "https://x.com/zarazhangrui/status/2134918136226807941",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Zara Zhang",
+   "handle": "zarazhangrui",
+   "text": "Tips for using https://t.co/uUZ70Je3Or, now that a lot of you guys are trying it:\n1. Give it some asset that you want to redesign. Could be a website link, an HTML file, a PPT, a PDF, a document... and add a line or two about how you want it to look better (e.g make this more minimalist/cuter)\n2. DO NOT PASTE IN A LONG PROMPT WRITTEN BY ANOTHER AI. Pomelo works by visual prompting\n3. Always pick at least one reference. Recommend to pick 2-5 references. For a unified look, pick references of similar vibes\n4. Continue to iterate after the first result. If you don't like the look, start a new session with the same prompt but a different set of references. Sometimes it takes a few tries, but I usually end up with something that's really \"wow\"",
+   "date": "2026-12-21T07:45:23.000Z",
+   "summaryZh": "Zara Zhang 分享 Pomelo 用法：给素材和一两句改进方向，别贴长提示词，选 2-5 张参考图，多迭代。"
   }
  ]
 }
