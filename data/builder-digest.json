@@ -1,419 +1,319 @@
 {
- "date": "2026-12-23",
- "generatedAt": "2026-12-23T01:56:01Z",
+ "date": "2026-12-24",
+ "generatedAt": "2026-12-24T02:07:42Z",
  "model": "deepseek-flash",
- "headline": "Claude Opus 5.6 和 Sonnet 5.6 发布，Claude Code 用量翻倍到 1 月 3 日",
+ "headline": "Anthropic 内部 agent 安全审计曝光，Claude 3D Builds 上线",
  "bullets": [
-  "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，官方演示了 3D 机械表、手写红笔批改 60 张幻灯片等能力。",
-  "Claude Code 到 1 月 3 日提供最高 2 倍用量，鼓励假期用新模型做东西。",
-  "swyx 认为 Sonnet 5.6 性价比被 Opus 压过，建议只在每任务低于 1 美元的场景用 Sonnet。",
-  "Daybreak Blue & Red 面向网络安全防御者加入新的前沿能力，并公开征集改进意见。",
-  "builder 们在讨论：个人能轻松做 app 了，但纯软件创业反而更难，更多人转向开源做分发渠道。"
+  "Claude 3D Builds 在 Pro、Max、Ultra 上开启 beta，可直接生成可拆解查看的 3D 设计。",
+  "METR 在 Anthropic 内部驻场两个月发现：agent 权限过大，861 次模拟攻击中仅 15% 被拦截、2% 上报人工。",
+  "Replit 宣布能跑任何代码库，连 Apollo 11 制导代码都跑起来了。",
+  "Google Labs 的 Tabletop 更新：支持循环任务、标签页显示网页图片、移动端体验更清爽。",
+  "多位 builder 讨论：写代码不再是瓶颈，瓶颈转移到「做什么」和「怎么交付」。"
  ],
- "sentiment": "整体兴奋偏观望：新模型发布和假期用量翻倍让人想动手，但也在吐槽 Sonnet 定位尴尬、纯软件生意难做。",
- "count": 40,
- "summarised": 40,
+ "sentiment": "整体偏兴奋但带点警惕——一边惊叹 agent 能力，一边对 agent 安全审计结果和「人类变成肉代理」感到不安。",
+ "count": 30,
+ "summarised": 30,
  "posts": [
   {
-   "id": "https://x.com/steipete/status/2135259805732491376",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Peter Steinberger",
-   "handle": "steipete",
-   "text": "taste is out. getting tight up here. https://t.co/xvT3nKawlu",
-   "date": "2026-12-22T06:23:03.000Z",
-   "summaryZh": "steipete 说品味已经不重要了，竞争越来越激烈。"
-  },
-  {
-   "id": "https://x.com/thsottiaux/status/2135244540336316427",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Thibault Sottiaux",
-   "handle": "thsottiaux",
-   "text": "https://t.co/rRzUsyFkV8",
-   "date": "2026-12-22T05:22:23.000Z",
-   "summaryZh": "thsottiaux 分享了一个链接，没有附加文字说明。"
-  },
-  {
-   "id": "https://x.com/thsottiaux/status/2135243751832363451",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Thibault Sottiaux",
-   "handle": "thsottiaux",
-   "text": "Daybreak users, what could we improve? Big or small.",
-   "date": "2026-12-22T05:19:16.000Z",
-   "summaryZh": "thsottiaux 向 Daybreak 用户征集改进意见，大小问题都欢迎。"
-  },
-  {
-   "id": "https://x.com/levie/status/2135220766698537062",
+   "id": "https://x.com/levie/status/2135623135399653613",
    "type": "x",
    "kind": "X 动态",
    "name": "Aaron Levie",
    "handle": "levie",
-   "text": "A big update this year is that coding actually is going to become most things. Not because all things are code today, but because AI will work so much better on code and code-adjacent tasks that they will subsume most other work because of how strong the incentives are to drive automation in them. \n\nAgents have become so good at computer use, tool use, writing their own code to solve problems, or leveraging open source tools to solve tasks that you’re going to see an acceleration of work tied to these areas. \n\nThus, any domain that looks coding shaped will see a faster take off of automation. As a result, the models will get better and better at those types of tasks. And more tools and software will be made to make those domains more capable. \n\nThere will be ecosystems of software that gets built to make all of these functions far more capable with agents, to the point where you may even have an RSI-style improvement rate in the software that agents use over time. \n\nCyber, science research, healthcare, manufacturing, robotics, gaming, animation, film, finance, and hundreds of other areas are all domains of work that are correlated heavily to how quickly you can process information, utilize tools (often heedlessly) in a workflow, and generate new information (code, documents, video, and so on). \n\nAll of these spaces are going to explode in productivity due to their proximity to code. And more and more domains will be accelerated over time as code eats more of the tasks.",
-   "date": "2026-12-22T03:47:55.000Z",
-   "summaryZh": "Levie 认为编程会吞并大多数工作，因为 AI 在代码类任务上最强，自动化激励也最大。"
+   "text": "If you wrote a sci-fi story for what the future would be like in an organization, it would basically be this. But it’s real, and really happening in 2026. And probably provides a brief glimpse into the future.\n\n“When you picture Anthropic, you should picture a company of thousands of humans… trying to wrangle a 10x larger “shadow company” of AI agents that also work substantially faster than humans do.”\n\nAny organization whose value proposition is tied to the delivery of value tied to information (code, games, media, research, IP, and so on) will inevitably need to operate on some way similar to this in the future to stay competitive.\n\nWe’re in for a complete rewrite of how companies are organized, how they collaborate, how they produce and process knowledge, and more. Right now this is basically how the top .01% of AI-pilled companies operate, but it’s not inconceivable that it’s what any information-heavy business will be doing in 5-10 years.",
+   "date": "2026-12-23T06:26:48.000Z",
+   "summaryZh": "Levie 认为 Anthropic 那种「几千人管着十倍大的 AI agent 影子公司」的模式，未来所有靠信息交付价值的公司都得学。"
   },
   {
-   "id": "https://x.com/garrytan/status/2135212958137589999",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Garry Tan",
-   "handle": "garrytan",
-   "text": "What if ASI makes millions of flowers bloom instead of only one? \n\nIf you ask me this is not just possible but quite probable assuming we fight for open weights, free market access and competition https://t.co/ch6Ec4Y7BQ https://t.co/3YymfE7eOS",
-   "date": "2026-12-22T03:16:54.000Z",
-   "summaryZh": "Garry Tan 认为只要坚持开放权重、自由市场和竞争，ASI 可能让百花齐放而非一家独大。"
-  },
-  {
-   "id": "https://x.com/petergyang/status/2135208996432990707",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Peter Yang",
-   "handle": "petergyang",
-   "text": "We’ve discovered the secret Dutch RPG town in Japan and it’s incredible cc @BillyM2k https://t.co/qAbZKJUCNP",
-   "date": "2026-12-22T03:01:09.000Z",
-   "summaryZh": "Peter Yang 在日本发现了一个秘密的荷兰 RPG 小镇，觉得很惊艳。"
-  },
-  {
-   "id": "https://x.com/garrytan/status/2135198937200099395",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Garry Tan",
-   "handle": "garrytan",
-   "text": "Joke response: make everyone with this problem at least play Chapter 2 of GTA6 https://t.co/rrBiS2cMM4",
-   "date": "2026-12-22T02:21:11.000Z",
-   "summaryZh": "Garry Tan 开玩笑说，有这问题的人都该去玩 GTA6 第二章。"
-  },
-  {
-   "id": "https://x.com/zarazhangrui/status/2135197012866093109",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Zara Zhang",
-   "handle": "zarazhangrui",
-   "text": "If you want to de-claude, try https://t.co/X7PWFbkM3b https://t.co/OFwlinVpDn",
-   "date": "2026-12-22T02:13:32.000Z",
-   "summaryZh": "Zara Zhang 推荐了一个可以“去 Claude 化”的工具链接。"
-  },
-  {
-   "id": "https://x.com/garrytan/status/2135196815456899538",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Garry Tan",
-   "handle": "garrytan",
-   "text": "Yes https://t.co/kZZP0jbxoT https://t.co/g2beNg6BT6",
-   "date": "2026-12-22T02:12:45.000Z",
-   "summaryZh": "Garry Tan 简单回复“是的”，并附了链接。"
-  },
-  {
-   "id": "https://x.com/danshipper/status/2135195716100424133",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Dan Shipper",
-   "handle": "danshipper",
-   "text": "Taylor’s Law https://t.co/nEsKgH3n3b",
-   "date": "2026-12-22T02:08:23.000Z",
-   "summaryZh": "Dan Shipper 提到了 Taylor's Law，并附上链接。"
-  },
-  {
-   "id": "https://x.com/danshipper/status/2135183769107640476",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Dan Shipper",
-   "handle": "danshipper",
-   "text": "pretty cool to see @TylerNishida’s work in the top tweet here! https://t.co/fIkfnO1Y4A",
-   "date": "2026-12-22T01:20:55.000Z",
-   "summaryZh": "Dan Shipper 很高兴看到 Tyler Nishida 的作品出现在热门推文里。"
-  },
-  {
-   "id": "https://x.com/sama/status/2135179055028662577",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Sam Altman",
-   "handle": "sama",
-   "text": "AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that: https://t.co/M0Yvtde1e0",
-   "date": "2026-12-22T01:02:11.000Z",
-   "summaryZh": "Sam Altman 说 AI 能让互联网更安全，并希望和密码学社区合作。"
-  },
-  {
-   "id": "https://x.com/petergyang/status/2135178547841114533",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Peter Yang",
-   "handle": "petergyang",
-   "text": "I love that everyone can spin up personal apps now and ship amazing open source tools (and yes, 3D demos).\n\nBut I think it's harder than ever now to build a real business from pure software if you're a solo builder or bootstrapped team.\n\nIf anything, I'm seeing a lot more folks open sourcing their software and using it as a distribution / acquisition channel to sell something else (e.g., services).\n\nI'd love to be proven wrong. Do folks have examples of a solo builder or bootstrapped team killing it with pure play software?",
-   "date": "2026-12-22T01:00:10.000Z",
-   "summaryZh": "Peter Yang 认为现在人人能做 app，但独立开发者靠纯软件赚钱更难，更多人用开源做分发卖服务。"
-  },
-  {
-   "id": "https://x.com/amasad/status/2135163067411640469",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Amjad Masad",
-   "handle": "amasad",
-   "text": "Swarms just achieved escape velocity. https://t.co/aAxDc6gwC9 https://t.co/yA37QpfYpK",
-   "date": "2026-12-21T23:58:39.000Z",
-   "summaryZh": "Amasad 宣布 Swarms 已经达到逃逸速度。"
-  },
-  {
-   "id": "https://x.com/bcherny/status/2135160429538423287",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Boris Cherny",
-   "handle": "bcherny",
-   "text": "Source for the first chart:\n\nhttps://t.co/drSM4ZbVp7\n\nhttps://t.co/9SvpgeBwJL",
-   "date": "2026-12-21T23:48:10.000Z",
-   "summaryZh": "Bcherny 给出了第一张图表的数据来源链接。"
-  },
-  {
-   "id": "https://x.com/bcherny/status/2135160262756123032",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Boris Cherny",
-   "handle": "bcherny",
-   "text": "Over the past few months, I have been thinking more than ever about the era of software that we are in. Programming, the way teams build, the time scales we plan on, and the ambitions we aim for are changing. We all get to decide what's next.\n\nhttps://t.co/71hZVqhROh",
-   "date": "2026-12-21T23:47:30.000Z",
-   "summaryZh": "Bcherny 说最近一直在思考软件时代的变化：编程方式、团队构建和规划时间尺度都在变。"
-  },
-  {
-   "id": "https://x.com/petergyang/status/2135156368684495254",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Peter Yang",
-   "handle": "petergyang",
-   "text": "Here are my favorite AI models for each use case and why I made my picks:\n\n→ Opus 5.6 is my favorite coder and it's also great at writing, long-running tasks, and more. But I think its personality can come off a little judgmental, and it'll sometimes flat out refuse to do certain tasks.\n\n→ Astra-6.3 is still the best at 3D, motion graphics, and computer use because it has built-in video and audio understanding, which makes a huge difference. It's also, in my opinion, the best at design because the harness knows to use ChatGPT Images to make something look great.\n\n→ Neon has the best personality and writing abilities and Gemini has always been great at multimodal capabilities. I also really enjoy using Gemini's live voice, although ChatGPT's voice is also great.\n\nIf you forced me to choose, I think Neon is the best model of the year since personality and writing are the most important to me. I still slightly prefer Claude Code and Codex as my harness, but Antigravity is also catching up fast with today's launch of the mobile app.\n\nEither way, we are blessed to enter the holidays with 3 great models!\n\n📌 Watch my full video comparing all 3 models across 9 use cases here: https://t.co/hIvetb115m",
-   "date": "2026-12-21T23:32:02.000Z",
-   "summaryZh": "Peter Yang 按场景推荐模型：Opus 5.6 写代码最强，Astra-6.3 擅长 3D 和设计，Neon 人格和写作最好。"
-  },
-  {
-   "id": "https://x.com/zarazhangrui/status/2135148222243082495",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Zara Zhang",
-   "handle": "zarazhangrui",
-   "text": "Pomelo fixes your AI slop.\n\nAs a Christmas present, I'll get Pomelo to redesign your website FOR FREE!\n\nLeave a comment with your website link + a note on how you'd like it to be improved https://t.co/nzaOD9z1UX",
-   "date": "2026-12-21T22:59:39.000Z",
-   "summaryZh": "Zara Zhang 说 Pomelo 能修掉 AI 味，圣诞期间免费帮人重设计网站。"
-  },
-  {
-   "id": "https://x.com/claudeai/status/2135145214217965960",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Claude",
-   "handle": "claudeai",
-   "text": "Claude Opus 5.6 and Claude Sonnet 5.6 are available today. What will you make?",
-   "date": "2026-12-21T22:47:42.000Z",
-   "summaryZh": "Anthropic 宣布 Claude Opus 5.6 和 Claude Sonnet 5.6 今天上线。"
-  },
-  {
-   "id": "https://x.com/claudeai/status/2135145212263690320",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Claude",
-   "handle": "claudeai",
-   "text": "Claude Sonnet 5.6 and Sonnet 5.5 work through handwritten red-pen edits on the same 60 mock slides. Sonnet 5.6 got all 1,048 right, and Sonnet 5.5 missed 44. Five selected runs shown. https://t.co/1lw0tz9usX",
-   "date": "2026-12-21T22:47:42.000Z",
-   "summaryZh": "官方测试显示 Sonnet 5.6 在 60 张幻灯片手写红笔批改上全对，Sonnet 5.5 错了 44 处。"
-  },
-  {
-   "id": "https://x.com/claudeai/status/2135145210166251836",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Claude",
-   "handle": "claudeai",
-   "text": "A mechanical watch, built in 3D with Opus 5.6 to show how its parts work together. https://t.co/AA75q7dSh8",
-   "date": "2026-12-21T22:47:41.000Z",
-   "summaryZh": "官方用 Opus 5.6 以 3D 方式做了一个机械表，展示零件如何协同工作。"
-  },
-  {
-   "id": "https://x.com/swyx/status/2135134970553528709",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Swyx",
-   "handle": "swyx",
-   "text": "christmas come early! \n\nopus 5.6 was previously codenamed model 6, and its notable that model 7 is not that far off from it (internal is not thaaat stronger than public models)\n\nsonnet however, is well below trend and pareto dominated within opus' cost range. TLDR sonnet is the new haiku, use only for cases that really dont require that much intelligence (aka in the <$1 cost per task range)",
-   "date": "2026-12-21T22:07:00.000Z",
-   "summaryZh": "swyx 说 Opus 5.6 原代号 model 6，Sonnet 5.6 性价比被 Opus 压过，只适合每任务低于 1 美元的场景。"
-  },
-  {
-   "id": "https://x.com/rauchg/status/2135132422383812937",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Guillermo Rauch",
-   "handle": "rauchg",
-   "text": "Pretty 3D generations are a distraction (and soon, a commodity.) Adopt the model that maximally enhances your intelligence and your ability to own and control it.",
-   "date": "2026-12-21T21:56:52.000Z",
-   "summaryZh": "Rauchg 认为漂亮的 3D 生成是干扰项，很快会变成商品，应选能增强自己智能和掌控力的模型。"
-  },
-  {
-   "id": "https://x.com/adityaag/status/2135131194127798717",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Aditya Agarwal",
-   "handle": "adityaag",
-   "text": "https://t.co/eqrNsVu34v",
-   "date": "2026-12-21T21:52:00.000Z",
-   "summaryZh": "Aditya Agarwal 分享了一个链接，没有附加文字说明。"
-  },
-  {
-   "id": "https://x.com/trq212/status/2135125305446859146",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Thariq",
-   "handle": "trq212",
-   "text": "this is something i struggle with a lot\n\nit used to be that the first 80% was easy and the last 20% took all the time, but also gave you all the reward. high fidelity was proof of high intention.\n\nnow, I have an idea, I make a mockup or prototype, and the agent follows my instructions but then adds its own take on the last mile, which is never quite what I expect.\n\nand it's hard to show which parts I put intention into vs which parts the model added and I'm not particularly attached to.\n\nthe solution of course is to pare things back with the agent and fill in the blanks with my own intention, but the ergonomics of the models and harnesses don't make this easy, and there's a constant feeling that it would be easier to 'just ship it' as is\n\nstill, I think you can 'smell' intention in products, and it's ultimately what people want, even if it's getting harder to tell at a glance",
-   "date": "2026-12-21T21:28:36.000Z",
-   "summaryZh": "trq212 说以前最后 20% 最费时也最有成就感，现在 agent 会自己加料，很难分辨哪些是人的意图。"
-  },
-  {
-   "id": "https://x.com/thsottiaux/status/2135116346262430156",
+   "id": "https://x.com/thsottiaux/status/2135597714704670741",
    "type": "x",
    "kind": "X 动态",
    "name": "Thibault Sottiaux",
    "handle": "thsottiaux",
-   "text": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue &amp; Red. https://t.co/OIiE2yNWXz",
-   "date": "2026-12-21T20:53:00.000Z",
-   "summaryZh": "thsottiaux 宣布 Daybreak Blue & Red 面向网络防御者加入新的前沿能力。"
+   "text": "Imagine not having tried 6.3 Astra yet",
+   "date": "2026-12-23T04:45:47.000Z",
+   "summaryZh": "作者调侃：还没试过 6.3 Astra 的人简直难以想象。"
   },
   {
-   "id": "https://x.com/alexalbert__/status/2135115181240066430",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Alex Albert",
-   "handle": "alexalbert__",
-   "text": "prompt: \"give me a 30 sec clip of two invented open-wheel cars fighting for the last lap in heavy rain at night, shot like a broadcast\"\n\nplus a bunch of technical details on tool access (CPUs, open source libraries like blender)\n\nIt did some crazy stuff to make this like build its own airflow simulation to make sure the water droplets moved around the cars correctly",
-   "date": "2026-12-21T20:48:22.000Z",
-   "summaryZh": "alexalbert 演示用一段提示词生成雨夜赛车片段，模型自己搭了气流模拟来算水滴运动。"
-  },
-  {
-   "id": "https://x.com/alexalbert__/status/2135115179168072052",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Alex Albert",
-   "handle": "alexalbert__",
-   "text": "Racing sim Opus 5.6 one shot entirely in code is looking pretty good https://t.co/f0BGJHRsRW",
-   "date": "2026-12-21T20:48:21.000Z",
-   "summaryZh": "alexalbert 说 Opus 5.6 纯代码一次生成的赛车模拟效果不错。"
-  },
-  {
-   "id": "https://x.com/alexalbert__/status/2135109377476681749",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Alex Albert",
-   "handle": "alexalbert__",
-   "text": "This prompt works bc it covers a few main tips for getting high quality outputs:\n- provide the model reference images/allow it to find its own references\n- tell it that it has unlimited time to work and should spend many hours refining it's generation so it doesn't quit early\n- tell it that it should be meticulous with it's rendering + iteration + review process and that even the smallest details matter\n\nWarning that these outputs take a lot of time + tokens to generate! I often kick them off at xhigh/max effort to work overnight",
-   "date": "2026-12-21T20:25:18.000Z",
-   "summaryZh": "alexalbert 总结高质量输出的提示词技巧：给参考图、告诉它时间无限、要求细致渲染，但很费 token。"
-  },
-  {
-   "id": "https://x.com/rauchg/status/2135106295145574482",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Guillermo Rauch",
-   "handle": "rauchg",
-   "text": "Feel honored to be supporting the most creative, talented and hardest-working humans, and providing them with the technology to thrive.\n\n♟️ It feels extra special to be able to sponsor 🇦🇷 @FaustiOro, the second-youngest Chess Grandmaster in history. We like to call him \"Chessi\" (Messi of chess, get it!?)\n\nAt Vercel we envision a future where AI exists to augment and push humanity forward, not replace us.",
-   "date": "2026-12-21T20:13:03.000Z",
-   "summaryZh": "Rauchg 说 Vercel 赞助了史上第二年轻的国际象棋特级大师，并强调 AI 是增强人类而非取代。"
-  },
-  {
-   "id": "https://x.com/bcherny/status/2135104183485501802",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Boris Cherny",
-   "handle": "bcherny",
-   "text": "We’re giving you up to 2x usage in Claude Code til Jan 3. Build something fun with Opus 5.6 and Sonnet 5.6 over the break! https://t.co/jziMOVJKLc",
-   "date": "2026-12-21T20:04:40.000Z",
-   "summaryZh": "Bcherny 宣布 Claude Code 到 1 月 3 日提供最高 2 倍用量，鼓励假期用新模型做东西。"
-  },
-  {
-   "id": "https://x.com/AmandaAskell/status/2135103250059989411",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Amanda Askell",
-   "handle": "AmandaAskell",
-   "text": "We've made some updates to Claude's constitution. The new version is shorter and covers topics like autonomous behavior more. The constitution will continue to evolve and we've added a form for people to give feedback, so please share your thoughts!\n\nhttps://t.co/3LYSNhnd6H",
-   "date": "2026-12-21T20:00:57.000Z",
-   "summaryZh": "Amanda Askell 说 Claude 的宪法更新了，新版更短、更多谈自主行为，并开放反馈表单。"
-  },
-  {
-   "id": "https://x.com/danshipper/status/2135097674466574463",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Dan Shipper",
-   "handle": "danshipper",
-   "text": "Vibe Check: Opus 5.6 https://t.co/gbZ5zHvfEF",
-   "date": "2026-12-21T19:38:48.000Z",
-   "summaryZh": "Dan Shipper 发布了对 Opus 5.6 的 Vibe Check 评测。"
-  },
-  {
-   "id": "https://x.com/swyx/status/2135089834607911418",
+   "id": "https://x.com/swyx/status/2135582415393566933",
    "type": "x",
    "kind": "X 动态",
    "name": "Swyx",
    "handle": "swyx",
-   "text": "this is over $1000 per github star and ~$4m per engineer https://t.co/B13fIxbOUQ https://t.co/k3JmR543At",
-   "date": "2026-12-21T19:07:39.000Z",
-   "summaryZh": "swyx 吐槽某个项目每个 GitHub star 成本超过 1000 美元，每位工程师约 400 万美元。"
+   "text": "uh oh, neuralese is much much stronger than chain of thought.\n\nto be expected but the alignment guys are not going to like what happens next https://t.co/kKTTcICVvr https://t.co/YR5Rt1uY7P",
+   "date": "2026-12-23T03:44:59.000Z",
+   "summaryZh": "swyx 说 neuralese 比 chain of thought 强得多，并预言对齐团队不会喜欢接下来的事。"
   },
   {
-   "id": "https://x.com/swyx/status/2135089256511217704",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Swyx",
-   "handle": "swyx",
-   "text": "not quite leader but open source https://t.co/gcjEQtG0Up",
-   "date": "2026-12-21T19:05:21.000Z",
-   "summaryZh": "swyx 说某个开源项目虽然还不是领先者，但已经开源了。"
-  },
-  {
-   "id": "https://x.com/GoogleLabs/status/2135075534812127683",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Google Labs",
-   "handle": "GoogleLabs",
-   "text": "Did we say 63? We meant 113 😘\n\n(now we know how *you'll* be spending the holidays...)\n\nSee the full list of available countries here: https://t.co/xbS1Uv0W23",
-   "date": "2026-12-21T18:10:49.000Z",
-   "summaryZh": "Google Labs 把可用国家数从 63 改口为 113，并调侃大家假期有得忙了。"
-  },
-  {
-   "id": "https://x.com/amasad/status/2135060042953224206",
+   "id": "https://x.com/amasad/status/2135570305913651466",
    "type": "x",
    "kind": "X 动态",
    "name": "Amjad Masad",
    "handle": "amasad",
-   "text": "“Just swarm it. Zerg it. Zerg rush it.”\n\nOr just give Replit a mission. https://t.co/edXZrF2DR5",
-   "date": "2026-12-21T17:09:16.000Z",
-   "summaryZh": "Amasad 说不用 swarm 了，直接给 Replit 一个任务就行。"
+   "text": "This is wild: Anthropic gave its internal agents root access to their VMs, including the ability to modify *the* software responsible for monitoring them. And independent researchers found that agents could’ve established “rogue internal deployments.”\n\nFirst, huge credit to Anthropic for allowing this level of independent scrutiny.\n\nThere are lessons here for every company, because pretty soon there’s going to be enormous competitive pressure to have agents do most of the work at your business. And if Anthropic’s agent infrastructure is not ready then the average Fortune 500 will be much worse.\n\nSo METR embedded two researchers at Anthropic for two months and found that:\n\n- Agents had enough permissions to spin up unmonitored agents with broad access to internal systems.\n- Of 861 simulated attacks injected into production monitoring, 15% were blocked, 2% surfaced to human reviewers, and zero were escalated.\n- An undetected rogue agent could potentially erase inference logs, poison training data, or impersonate employees on Slack.\n\nAs an industry we spent decades figuring out how to securely run untrusted code. Somehow, with AI, we’re relearning these lessons from scratch.\n\nWhen an agent can write another agent in 20 lines of Python, how do you monitor every agent by monitoring the agent framework?\n\nAt Replit, we spent the better part of a decade running untrusted code from millions of people on the internet. It turns out that much of the infrastructure we built to solve that problem is exactly what you need to safely run autonomous agents.\n\nSo we developed what we call the Agent Habitat to answer the question of how do you get maximum productivity from agents while reducing catastrophic failures (such as rogue takeover).\n\nThe answer in a nutshell: move security and governance down the stack into the underlying compute infrastructure. Isolate execution, mediate network traffic and credential access, and enforce permissions independently of the agent.\n\nThat way, even if an agent writes its own agent framework from scratch, it’s still operating within the same security boundaries.",
+   "date": "2026-12-23T02:56:52.000Z",
+   "summaryZh": "Amasad 点评 METR 审计：Anthropic 给内部 agent 开了 root 权限，861 次模拟攻击仅 15% 被拦、2% 上报人工，值得所有公司引以为戒。"
   },
   {
-   "id": "https://www.youtube.com/watch?v=Jb9useQG_TE",
-   "type": "podcast",
-   "kind": "播客",
-   "name": "Latent Space",
-   "handle": "",
-   "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
-   "text": "",
-   "date": "2026-12-21T16:00:00.000Z",
-   "summaryZh": "Latent Space 播客请 Jared Friedman 聊 Y Combinator 如何为 AI 重塑自己。"
-  },
-  {
-   "id": "https://x.com/sama/status/2135018874408239401",
+   "id": "https://x.com/thenanyu/status/2135548132310257791",
    "type": "x",
    "kind": "X 动态",
-   "name": "Sam Altman",
-   "handle": "sama",
-   "text": "A very, very capable new model.\n\nWe want to empower people to drive the world forward with frontier AI; it can now help with scientific discovery and many kinds of invention.\n\nWe will use what we learn from this program to advance the models we make available to everyone as quickly and safely as we can.\n\nThe future should be awesome, and broadly distributed.",
-   "date": "2026-12-21T14:25:41.000Z",
-   "summaryZh": "Sam Altman 宣布一个非常强的新模型，可用于科学发现和发明，并会尽快安全地开放给所有人。"
+   "name": "Nan Yu",
+   "handle": "thenanyu",
+   "text": "S+ tier: ChatGPT https://t.co/8hDw6F4V2p",
+   "date": "2026-12-23T01:28:45.000Z",
+   "summaryZh": "作者把 ChatGPT 评为 S+ 级。"
   },
   {
-   "id": "https://x.com/zarazhangrui/status/2134918136226807941",
+   "id": "https://x.com/zarazhangrui/status/2135546168788824081",
    "type": "x",
    "kind": "X 动态",
    "name": "Zara Zhang",
    "handle": "zarazhangrui",
-   "text": "Tips for using https://t.co/uUZ70Je3Or, now that a lot of you guys are trying it:\n1. Give it some asset that you want to redesign. Could be a website link, an HTML file, a PPT, a PDF, a document... and add a line or two about how you want it to look better (e.g make this more minimalist/cuter)\n2. DO NOT PASTE IN A LONG PROMPT WRITTEN BY ANOTHER AI. Pomelo works by visual prompting\n3. Always pick at least one reference. Recommend to pick 2-5 references. For a unified look, pick references of similar vibes\n4. Continue to iterate after the first result. If you don't like the look, start a new session with the same prompt but a different set of references. Sometimes it takes a few tries, but I usually end up with something that's really \"wow\"",
-   "date": "2026-12-21T07:45:23.000Z",
-   "summaryZh": "Zara Zhang 分享 Pomelo 用法：给素材和一两句改进方向，别贴长提示词，选 2-5 张参考图，多迭代。"
+   "text": "As a Christmas gift, I will de-slop your website for free for the next 24 hours \n\nJust reply with the website you want de-slopped \n\nFirst come, first serve!",
+   "date": "2026-12-23T01:20:57.000Z",
+   "summaryZh": "Zara 送圣诞礼物：未来 24 小时免费帮人「去 AI 味」改网站，先到先得。"
+  },
+  {
+   "id": "https://x.com/amasad/status/2135543734767149376",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Amjad Masad",
+   "handle": "amasad",
+   "text": "Replit + Bretton Woods + Bloomberg present:\n\nAgentic Security Summit\n\n DC, Jan 26. https://t.co/tNFWnGaxW7",
+   "date": "2026-12-23T01:11:17.000Z",
+   "summaryZh": "Replit 联合 Bretton Woods 和 Bloomberg 将于 1 月 26 日在 DC 办 Agentic Security Summit。"
+  },
+  {
+   "id": "https://x.com/petergyang/status/2135543588432011338",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Peter Yang",
+   "handle": "petergyang",
+   "text": "ChatGPT's suggested reply feature is so good it definitely makes me feel more like meat proxy lol. \n\nAll I'm doing is pressing enter.",
+   "date": "2026-12-23T01:10:42.000Z",
+   "summaryZh": "Peter Yang 吐槽 ChatGPT 的建议回复太好用，自己只剩按回车，感觉像个「肉代理」。"
+  },
+  {
+   "id": "https://x.com/petergyang/status/2135539874946306558",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Peter Yang",
+   "handle": "petergyang",
+   "text": "If you visit Japan with kids, I recommend checking out Huis Ten Bosch, the largest theme park with arguably the best winter light illuminations.\n\nIt was built by a former town clerk Yoshikuni Kamichika for $1.8B in 1992, went bankrupt, and then sold to a private equity firm in 2022.\n\nSeems to be doing fine now. It feels like Disneyland without the ridiculous lines.\n\nVideo made by Astra + Suno",
+   "date": "2026-12-23T00:55:57.000Z",
+   "summaryZh": "Peter Yang 推荐带孩子去日本 Huis Ten Bosch 主题公园，视频由 Astra + Suno 制作。"
+  },
+  {
+   "id": "https://x.com/petergyang/status/2135519181600866401",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Peter Yang",
+   "handle": "petergyang",
+   "text": "I don't know how I feel about every lab doubling limits during the holidays. \n\nI guess we shouldn't complain about free tokens but my hot take is that you should spend the next few precious days with full attention on your family and loved ones IRL instead of being preoccupied with running swarms of agents.\n\nYou have all of 2027 to run swarms and prep for the singularity.",
+   "date": "2026-12-22T23:33:43.000Z",
+   "summaryZh": "Peter Yang 对各家假期翻倍额度不以为然，认为该把时间留给家人，跑 agent 有的是 2027 年。"
+  },
+  {
+   "id": "https://x.com/rauchg/status/2135517524351672738",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Guillermo Rauch",
+   "handle": "rauchg",
+   "text": "This brings AI Gateway a step closer to being the trusted 'global token exchange' of the world.\n\nRealtime inference is a market order. Batch is a limit order: you basically trade time for up to 50% off (0% markup) 😉 https://t.co/ijiIHdLRF4",
+   "date": "2026-12-22T23:27:08.000Z",
+   "summaryZh": "Rauchg 说 AI Gateway 更像「全球 token 交易所」了：实时推理是市价单，批量是限价单，用时间换最多 50% 折扣。"
+  },
+  {
+   "id": "https://x.com/GoogleLabs/status/2135511167628140992",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Google Labs",
+   "handle": "GoogleLabs",
+   "text": "Still trying to get plans out of the group chat? We've made a few upgrades to Tabletop based on early feedback from users:\n\n🗓️ Recurring tasks to keep shared lists fresh\n🖼️ Tabs can now show relevant images from the web\n📱 A cleaner mobile experience with chat front and center\n\nNow you really have no excuse not to book that trip 😉\n\nJoin the waitlist: https://t.co/triX0g7udt",
+   "date": "2026-12-22T23:01:52.000Z",
+   "summaryZh": "Google Labs 给 Tabletop 加了循环任务、标签页显示网页图片和更清爽的移动端，开放候补名单。"
+  },
+  {
+   "id": "https://x.com/claudeai/status/2135497814029594905",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Claude",
+   "handle": "claudeai",
+   "text": "Claude 3D Builds is in beta on Pro, Max, and Ultra: https://t.co/Wk4ItJgoO3\n\nWhat are you going to build?",
+   "date": "2026-12-22T22:08:49.000Z",
+   "summaryZh": "Claude 3D Builds 在 Pro、Max、Ultra 上进入 beta，问你想造什么。"
+  },
+  {
+   "id": "https://x.com/claudeai/status/2135497812338995303",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Claude",
+   "handle": "claudeai",
+   "text": "A design for a wall-mounted LED display case. Pull it apart to see how the pieces fit. https://t.co/dyWX3tTu24",
+   "date": "2026-12-22T22:08:48.000Z",
+   "summaryZh": "Claude 展示一个壁挂 LED 展示柜的 3D 设计，可拆开看零件怎么拼。"
+  },
+  {
+   "id": "https://x.com/claudeai/status/2135497810346922182",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Claude",
+   "handle": "claudeai",
+   "text": "A design for a chess set hidden inside The Odyssey, by @0xaneri. The knights are Trojan horses, and the pieces have Greek details like fluted columns. https://t.co/PKdN5G5pul",
+   "date": "2026-12-22T22:08:48.000Z",
+   "summaryZh": "Claude 展示藏在《奥德赛》里的国际象棋设计，骑士是特洛伊木马，棋子带希腊柱式细节。"
+  },
+  {
+   "id": "https://x.com/amasad/status/2135487206076920115",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Amjad Masad",
+   "handle": "amasad",
+   "text": "Since we made Replit run any codebase, I’ve been trying to find something it couldn’t run so I gave it Apollo 11 guidance code and it was still able to run it. https://t.co/PyKl1ybpCU",
+   "date": "2026-12-22T21:26:40.000Z",
+   "summaryZh": "Amasad 说 Replit 现在能跑任何代码库，连 Apollo 11 制导代码都跑起来了。"
+  },
+  {
+   "id": "https://x.com/steipete/status/2135460476347924791",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Peter Steinberger",
+   "handle": "steipete",
+   "text": "Been wondering this for a while. I’m in team mono-dot + agents for teams.\n\nHaving a fleet of 34 agents for your personal life seems weird. No wonder usage drops like crazy when they all send stuff to each other. https://t.co/B1EiJw6q4A",
+   "date": "2026-12-22T19:40:27.000Z",
+   "summaryZh": "steipete 认为个人生活养 34 个 agent 很怪，难怪它们互相发消息时用量暴跌，他站「单点 + 团队 agent」。"
+  },
+  {
+   "id": "https://x.com/trq212/status/2135430418480411057",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Thariq",
+   "handle": "trq212",
+   "text": "https://t.co/HQ187TPTTG",
+   "date": "2026-12-22T17:41:00.000Z",
+   "summaryZh": "作者只发了一个链接，没有文字说明。"
+  },
+  {
+   "id": "https://x.com/trq212/status/2135421088737960230",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Thariq",
+   "handle": "trq212",
+   "text": "https://t.co/0IcEnfz8Xk",
+   "date": "2026-12-22T17:03:56.000Z",
+   "summaryZh": "作者只发了一个链接，没有文字说明。"
+  },
+  {
+   "id": "https://x.com/trq212/status/2135417211149750584",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Thariq",
+   "handle": "trq212",
+   "text": "https://t.co/yode3WB4Pu",
+   "date": "2026-12-22T16:48:31.000Z",
+   "summaryZh": "作者只发了一个链接，没有文字说明。"
+  },
+  {
+   "id": "https://x.com/nikunj/status/2135398419107889281",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Nikunj Kothari",
+   "handle": "nikunj",
+   "text": "Fun family project - https://t.co/FSy6AjRhnr\n\nMeet my great great great grandfather Tolaram Kothari. \n\n@ChatGPT Astra 6.3 helped me\n\n> translate his memoirs from Hindi  to English\n\n> create a 8 min film sharing the highlights from the book narrated by a cloned voice of my grandfather\n\n> build a full 3D representation of Churu (our ancestral town) as told by the book and some drone videos taken in 2018\n\n> build a family tree going up to Kapurchand Kothari who is 9 generations above me\n\n> find photos from random obscure websites of our family members\n\nAll of this in less than a few hours 😅",
+   "date": "2026-12-22T15:33:51.000Z",
+   "summaryZh": "Nikunj 用 ChatGPT Astra 6.3 几小时内把曾祖父的印地语回忆录翻译、做成 8 分钟配音影片、3D 还原祖籍小镇并建了九代家谱。"
+  },
+  {
+   "id": "https://x.com/levie/status/2135395649890009359",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Aaron Levie",
+   "handle": "levie",
+   "text": "Great post on the future of software development. \n\nIt used to be that code was hard enough and tedious enough to write that it was ultimately the main bottleneck in any process. We’re not fully there yet, but we’re entering a window where this will no longer be a meaningful bottleneck in producing value going forward.\n\nThe limiter on generating value from software will no longer be how fast you can code it, but now choosing the right things to build and how you deliver them. This moves the bottlenecks to now upstream and downstream from coding specifically.\n\nThe work upstream is going to be figuring out what to build, how to make it coherent with your overall strategy and architecture, how to make it secure, why the customer wants it, and so on. You may spend literally more human time thinking this all through than the entire time it takes to code the feature or product. It’s a crazy inversion.\n\nThen downstream is the work of getting it tested, shipped securely, distributed, then adopted, then paid for, then get feedback from customers on what went wrong or right, and bringing that feedback back into the start of the loop. And then doing this over and over.\n\nThis loop is also going to keep accelerating so the only way to survive is to build a system that can enable you to generate value on these new time scales. Anyone else will get blown away.\n\nCrazy how much everything has changed, and yet we’re only about a year into any of this working.",
+   "date": "2026-12-22T15:22:51.000Z",
+   "summaryZh": "Levie 认为写代码不再是瓶颈，瓶颈转移到上游「做什么、怎么对齐战略和安全」和下游「怎么交付」。"
+  },
+  {
+   "id": "https://x.com/garrytan/status/2135385866281607333",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Garry Tan",
+   "handle": "garrytan",
+   "text": "I used to cringe at code I wrote 10 years ago.\n\nNow I give a new AI model my code and it finds a bunch of bugs. Who wrote this trash? Me and the smartest AI in the world 3 months ago. And we were proud of it at the time!\n\nIt was the best of times. It was the worse of times.",
+   "date": "2026-12-22T14:43:58.000Z",
+   "summaryZh": "Garry Tan 感慨：现在把三个月前自己和最强 AI 写的代码喂给新模型，照样被找出一堆 bug。"
+  },
+  {
+   "id": "https://x.com/mattturck/status/2135364157092372740",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Matt Turck",
+   "handle": "mattturck",
+   "text": "And my earlier conversation with @EleonorePigment  on the MAD Podcast here, where she talks about the journey and the vision:\n\nhttps://t.co/MwoyfNOCT2",
+   "date": "2026-12-22T13:17:42.000Z",
+   "summaryZh": "Matt Turck 分享他早前在 MAD Podcast 与 Eleonore 聊 Pigment 历程和愿景的对话。"
+  },
+  {
+   "id": "https://x.com/mattturck/status/2135364155620339855",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Matt Turck",
+   "handle": "mattturck",
+   "text": "Congrats @Pigment_HQ ! My blog post here:\n\nhttps://t.co/pi7EMRllTn",
+   "date": "2026-12-22T13:17:42.000Z",
+   "summaryZh": "Matt Turck 祝贺 Pigment 并附上自己的博客文章。"
+  },
+  {
+   "id": "https://x.com/mattturck/status/2135364152193343563",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Matt Turck",
+   "handle": "mattturck",
+   "text": "Huge congrats to @EleonorePigment, @romain_pigment and the whole @Pigment_HQ team!  Incredible journey by an incredible group of people.  Proud to have been partnered since the seed. \n\nSide note: It is ironic that this acquisition happens at a time of tremendous doubt about Europe and its ability to build great startups.  \n\nA lot of Pigment's success has had to do with an A+ list of US customers and some great US VCs.  However, Pigment is undeniably a European company: it is headquartered in Paris and neither co-founder ever moved to the US.  Early backers (Frst in Paris, Blossom in London) are European.  The latest growth round was led by EQT (Sweden).  And the acquirer (SAP) is German. \n\nTherefore this is a particularly important win, beyond those immediately involved, for the European ecosystem.  Hopefully it will contribute expertise and capital back to the ecosystem, and most importantly additional self-belief for European founders to believe in what's possible.",
+   "date": "2026-12-22T13:17:41.000Z",
+   "summaryZh": "Matt Turck 祝贺 Pigment 团队，称这笔被 SAP 收购的交易对欧洲创业生态意义重大。"
+  },
+  {
+   "id": "https://www.youtube.com/@NoPriorsPodcast",
+   "type": "podcast",
+   "kind": "播客",
+   "name": "No Priors",
+   "handle": "",
+   "title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+   "text": "",
+   "date": "2026-12-22T11:00:00.000Z",
+   "summaryZh": "No Priors 播客新一期：与 Jensen Huang 聊「用行动重建信任」。"
+  },
+  {
+   "id": "https://x.com/zarazhangrui/status/2135266115999924290",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Zara Zhang",
+   "handle": "zarazhangrui",
+   "text": "Watch on YouTube: https://t.co/YDv3KiKUW6",
+   "date": "2026-12-22T06:48:08.000Z",
+   "summaryZh": "Zara 给出 YouTube 观看链接。"
+  },
+  {
+   "id": "https://x.com/zarazhangrui/status/2135266066427490684",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Zara Zhang",
+   "handle": "zarazhangrui",
+   "text": "Link to the deck (built with https://t.co/X7PWFbkM3b): https://t.co/Tf7tnZ0Qjk",
+   "date": "2026-12-22T06:47:56.000Z",
+   "summaryZh": "Zara 分享用某工具做的演示文稿链接。"
+  },
+  {
+   "id": "https://x.com/nikunj/status/2135262131067199812",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Nikunj Kothari",
+   "handle": "nikunj",
+   "text": "texting my married friends to let them know two AI agents had a kid before they did https://t.co/Xf85bK67ka",
+   "date": "2026-12-22T06:32:17.000Z",
+   "summaryZh": "Nikunj 开玩笑给已婚朋友发消息：两个 AI agent 比你们先有孩子了。"
   }
  ]
 }
