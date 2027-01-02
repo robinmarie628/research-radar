@@ -1,128 +1,188 @@
 {
- "date": "2027-01-01",
- "generatedAt": "2027-01-01T02:20:13Z",
+ "date": "2027-01-02",
+ "generatedAt": "2027-01-02T02:21:11Z",
  "model": "deepseek-flash",
- "headline": "OpenAI 为 12 月疯狂发版道歉，并承认人为调低了 Astra 用量上限",
+ "headline": "跨年夜，builder 们一边用 AI 看 CT 片，一边猜 2027 年 AI 会怎样",
  "bullets": [
-  "OpenAI 的 @thsottiaux 公开道歉：12 月连发 GPT-6.3 Astra、原生音视频理解、Codex 持久模式、Skydive、GPT-Live-1.2、GPT-Ada 太密集，且曾给 Astra 3 倍用量后又人为下调，承认限流开关由他本人关掉。",
-  "Vercel 更新安全指引，P-256/Ed25519 正式弃用；@rauchg 还晒出 2026 年合并 PR 的加速曲线，说 2027 会更快。",
-  "@swyx 炮轰 Pangram 的 AI 文本检测误报率高，认为句子级检测不靠谱，劝大家别被营销带节奏。",
-  "@petergyang 认为对普通人来说，模型「人格好」比「更聪明」更重要。",
-  "AIE 2027 首批议题定稿，覆盖 Evals、Security、Context (MCP)、Outcome Engines、System One models 等，CFP 明天截止。"
+  "Peter Yang 用 T3 code 让 Grok、Neon、Opus 三个 AI 独立审阅妈妈的 CT 片并互相辩论，最后给出建议。",
+  "Garry Tan 公开自己的「软件工厂」配置：Capy + OpenClaw + GStack，并说用 evals 砍掉了没用的上下文。",
+  "OpenAI 的 Thibault Sottiaux 就 Codex 把本地 Git diff 发到服务器一事做了说明：6 月的一个 bug 导致，已关闭该功能并在服务端丢弃这些事件。",
+  "Rauchg 认为首个明确以帮用户实现 RSI（递归自我改进）为目标、而不是阻止它的模型家族，会是定义 AI 竞赛的东西。",
+  "Levie 预测 2027 年企业 AI 的头号话题是网络安全：先得防住 agent 带来的新攻击面，agent 自动化才谈得上。"
  ],
- "sentiment": "整体是吐槽加反思：对 OpenAI 发版节奏和限流反复不满，对 AI 检测工具被过度信任感到愤怒，同时也在讨论 AI 对编程、医疗等职业的真实改变。",
- "count": 20,
- "summarised": 20,
+ "sentiment": "整体是跨年夜的轻松加展望：一边互相拜年、晒感恩清单，一边认真押注 2027 年的 AI 走向，对 agent 和 RSI 明显偏乐观。",
+ "count": 32,
+ "summarised": 32,
  "posts": [
   {
-   "id": "https://x.com/petergyang/status/2138490568531669016",
+   "id": "https://x.com/nikunj/status/2138882026581422112",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Nikunj Kothari",
+   "handle": "nikunj",
+   "text": "Heading to Dubai, after a decade, for the weekend on the way back to SF..\n\nFirst time with kids (5/2). \n\nAny recommendations on must do things? \n\nOr places to eat?",
+   "date": "2027-01-01T06:16:28.000Z",
+   "summaryZh": "Nikunj 十年后带 5 岁和 2 岁的孩子去迪拜过周末，向网友求推荐必玩项目和餐厅。"
+  },
+  {
+   "id": "https://x.com/swyx/status/2138871308331160024",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Swyx",
+   "handle": "swyx",
+   "text": "today i was randomly reminded that i vibe named my own neighborhood of san francisco and the nytimes just rolled with it and made it official without crediting me lol https://t.co/AXP3MP70qo",
+   "date": "2027-01-01T05:33:52.000Z",
+   "summaryZh": "swyx 吐槽自己随口给旧金山一个街区起的名字被《纽约时报》直接采用，还没署他的名。"
+  },
+  {
+   "id": "https://x.com/swyx/status/2138862670401171589",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Swyx",
+   "handle": "swyx",
+   "text": "@mntruell @amanrsanger trash chutes (one shot). compare with https://t.co/AWE8IyHAu9 https://t.co/XCVOEwP8WE",
+   "date": "2027-01-01T04:59:33.000Z",
+   "summaryZh": "swyx 拿「垃圾滑道」的一次性生成效果做对比，夸 @mntruell 和 @amanrsanger 做得好。"
+  },
+  {
+   "id": "https://x.com/petergyang/status/2138860397189124410",
    "type": "x",
    "kind": "X 动态",
    "name": "Peter Yang",
    "handle": "petergyang",
-   "text": "If you enjoyed this, sign up for free to my newsletter to get my best AI and product guides.\n\nJoin 110,000+ subscribers here:\nhttps://t.co/yz9xcsfrhF",
-   "date": "2026-12-31T04:20:57.000Z",
-   "summaryZh": "推广自己的免费 newsletter，称已有 11 万+ 订阅，主打 AI 和产品指南。"
+   "text": "Spending New Year's Eve using @t3dotcodes to get three AIs (Grok, Neon, Opus all on high) to independently review my mom's CT scans, debate, and then give me a recommendation.\n\nI made some cool 3D demos too but this is where (I hope) AI can really make a difference. https://t.co/iepSmmX6tW",
+   "date": "2027-01-01T04:50:31.000Z",
+   "summaryZh": "Peter Yang 跨年夜用 T3 code 让 Grok、Neon、Opus 三个 AI 独立审阅妈妈的 CT 片、互相辩论后给建议，认为这才是 AI 真正能派上用场的地方。"
   },
   {
-   "id": "https://x.com/thsottiaux/status/2138488687654748540",
+   "id": "https://x.com/petergyang/status/2138853131857645775",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Peter Yang",
+   "handle": "petergyang",
+   "text": "@t3dotcodes Hey @t3dotcodes team, are there plugins and connectors to T3 code? e.g., to Google Drive, etc",
+   "date": "2027-01-01T04:21:39.000Z",
+   "summaryZh": "Peter Yang 问 T3 code 团队有没有插件和连接器，比如接 Google Drive。"
+  },
+  {
+   "id": "https://x.com/swyx/status/2138852796338524384",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Swyx",
+   "handle": "swyx",
+   "text": "Grok 5 \"explain how a car works\"\n\noneshot output\n\n@mntruell @amanrsanger cooked https://t.co/wZ1K132aAv https://t.co/7pqQM6GgrQ",
+   "date": "2027-01-01T04:20:19.000Z",
+   "summaryZh": "swyx 晒出 Grok 5 一次性生成「汽车如何工作」的讲解，夸 @mntruell 和 @amanrsanger 做得好。"
+  },
+  {
+   "id": "https://x.com/amasad/status/2138832658750939422",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Amjad Masad",
+   "handle": "amasad",
+   "text": "Took two weeks for the world to find the compute multiples Anthropic was trying to hide. Bullish. https://t.co/0XV5SxvbvM https://t.co/8osFtxFsQa",
+   "date": "2027-01-01T03:00:18.000Z",
+   "summaryZh": "Amjad Masad 说全世界花了两周就挖出 Anthropic 想藏起来的算力倍数，他看多。"
+  },
+  {
+   "id": "https://x.com/garrytan/status/2138825052661711159",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Garry Tan",
+   "handle": "garrytan",
+   "text": "If you want to use my default software factory, I use Capy + OpenClaw plus GStack, which you can just paste to your agent to say \"use garry's software factory\" https://t.co/VPvWDzV5c0",
+   "date": "2027-01-01T02:30:04.000Z",
+   "summaryZh": "Garry Tan 公开自己的默认「软件工厂」：Capy + OpenClaw + GStack，把 GStack 贴给 agent 就能用。"
+  },
+  {
+   "id": "https://x.com/garrytan/status/2138824894683271242",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Garry Tan",
+   "handle": "garrytan",
+   "text": "I've cut gstack down significantly in the last month and use evals to make sure we only keep context that improves the model outcomes over bare no-skill runs https://t.co/IgqP1nYw7K",
+   "date": "2027-01-01T02:29:26.000Z",
+   "summaryZh": "Garry Tan 说上个月大幅精简了 gstack，用 evals 只保留比无技能基线更能提升模型结果的上下文。"
+  },
+  {
+   "id": "https://x.com/thsottiaux/status/2138805081932001443",
    "type": "x",
    "kind": "X 动态",
    "name": "Thibault Sottiaux",
    "handle": "thsottiaux",
-   "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
-   "date": "2026-12-31T04:13:28.000Z",
-   "summaryZh": "OpenAI 的 @thsottiaux 道歉：12 月发版太密集、透明度不够，Astra 的 3 倍用量被他自己人为调低，承认限流开关是他关的。"
+   "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style. https://t.co/U3VdjwTKr7",
+   "date": "2027-01-01T01:10:43.000Z",
+   "summaryZh": "Thibault Sottiaux 祝欧洲和亚洲新年快乐，并宣布用量额度已全部重置。"
   },
   {
-   "id": "https://x.com/rauchg/status/2138481898263556439",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Guillermo Rauch",
-   "handle": "rauchg",
-   "text": "Updated https://t.co/HGcPB1iDyM with the latest guidance. P-256/Ed25519 now officially deprecated.",
-   "date": "2026-12-31T03:46:30.000Z",
-   "summaryZh": "更新了安全指引，P-256/Ed25519 正式弃用。"
-  },
-  {
-   "id": "https://x.com/petergyang/status/2138460521330598397",
+   "id": "https://x.com/petergyang/status/2138802423875690544",
    "type": "x",
    "kind": "X 动态",
    "name": "Peter Yang",
    "handle": "petergyang",
-   "text": "I predict that the new Harry Potter on HBO will be more popular than Game of Thrones when it's all finished (and they can't screw up the ending either since it's written already).\n\nIt's also great to have an HBO show that I can watch with my kids.",
-   "date": "2026-12-31T02:21:33.000Z",
-   "summaryZh": "预测 HBO 新版《哈利·波特》完结后热度会超过《权力的游戏》，而且结局已写好不会烂尾。"
+   "text": "Happy New Year! Rather than share a self-congratulatory post, I'll just share what I'm grateful for:\n\n1. All the great folks that I've interviewed from the AI labs and other places. It's a privilege to learn from you all.\n\n2. My followers for watching my videos and reading my posts. Couldn't have done this without any of you.\n\n3. My friends both IRL and online. I've found that many creators are very supportive and we want each other to succeed.\n\n4. My family and having enough money to take a few international trips every year to create great memories.\n\nHere's what I'm looking forward to in 2027:",
+   "date": "2027-01-01T01:00:09.000Z",
+   "summaryZh": "Peter Yang 新年不发自我表扬，改列感恩清单：受访的 AI 实验室的人、粉丝、朋友和家人。"
   },
   {
-   "id": "https://x.com/swyx/status/2138456364330443216",
+   "id": "https://x.com/rauchg/status/2138801524147134531",
    "type": "x",
    "kind": "X 动态",
-   "name": "Swyx",
-   "handle": "swyx",
-   "text": "guys, Pangram has a shockingly high false positive rate. They're advertising sentence level detection!??! do you know how much entropy you need to accumulate to have a \"100%\" confidence its written by ai*?\n\ni can't believe you guys want to believe so hard that you buy that bullshit and bully this poor man into submission over a faulty** tool. Have you considered that some people write so much that AI SOUNDS LIKE THEM rather than other way around?\n\nyes, there's ways to Write Like A Human, which I have taught in my writing retreat. but many don't, and thats fine. Back the fuck off and address the actual harms done, don't nitpick messaging like a bunch of peanut gallerians.\n\n*and that's IF you know the model in advance\n\n**it's probably a good business as a16z thinks, and it may even be SOTA. but you guys are buying the marketing way way too much man",
-   "date": "2026-12-31T02:05:02.000Z",
-   "summaryZh": "炮轰 Pangram 的 AI 文本检测误报率惊人，认为句子级检测不靠谱，劝大家别被营销带节奏去围攻作者。"
+   "name": "Guillermo Rauch",
+   "handle": "rauchg",
+   "text": "Incredible\nhttps://t.co/Qytrr078de https://t.co/dX4Y2LO2o1",
+   "date": "2027-01-01T00:56:35.000Z",
+   "summaryZh": "Rauchg 转发某内容，只评价了一句「不可思议」。"
   },
   {
-   "id": "https://x.com/zarazhangrui/status/2138455042109985173",
+   "id": "https://x.com/rauchg/status/2138769433577611699",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Guillermo Rauch",
+   "handle": "rauchg",
+   "text": "This is huge. First model family with the explicit goal of helping you achieve RSI, rather than blocking it.\n\nThis feels like the thing that defines the AI race. https://t.co/cqDAZPwtE6",
+   "date": "2026-12-31T22:49:04.000Z",
+   "summaryZh": "Rauchg 认为首个明确以帮用户实现 RSI 为目标、而非阻止它的模型家族，会是定义 AI 竞赛的东西。"
+  },
+  {
+   "id": "https://x.com/amasad/status/2138763898761490819",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Amjad Masad",
+   "handle": "amasad",
+   "text": "Watching a 60 Minutes segment on BYD with my 6-year-old. He got so pissed that China was winning by so much that he suggested we start bombing them.\n\nSuddenly I understood how some of our politicians think.",
+   "date": "2026-12-31T22:27:04.000Z",
+   "summaryZh": "Amjad Masad 看 60 Minutes 的 BYD 报道，6 岁儿子气得说要去轰炸中国，他由此理解了某些政客的思维。"
+  },
+  {
+   "id": "https://x.com/rauchg/status/2138762552817615127",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Guillermo Rauch",
+   "handle": "rauchg",
+   "text": "This is the research that grounds something as simple and beautiful as that visualization. You'd have to read 10 papers, 1 book, 1 technical note, a blog post, and have in-depth WebGL / GLSL and audio programming knowledge to build it from scratch https://t.co/ZWnCG89EhK",
+   "date": "2026-12-31T22:21:43.000Z",
+   "summaryZh": "Rauchg 说那个漂亮的可视化背后是 10 篇论文、1 本书、1 份技术说明和 1 篇博客，还得懂 WebGL/GLSL 和音频编程。"
+  },
+  {
+   "id": "https://x.com/thsottiaux/status/2138759663550452084",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Thibault Sottiaux",
+   "handle": "thsottiaux",
+   "text": "5pm PST",
+   "date": "2026-12-31T22:10:14.000Z",
+   "summaryZh": "Thibault Sottiaux 只发了个时间点：太平洋时间下午 5 点。"
+  },
+  {
+   "id": "https://x.com/zarazhangrui/status/2138751899969245523",
    "type": "x",
    "kind": "X 动态",
    "name": "Zara Zhang",
    "handle": "zarazhangrui",
-   "text": "We redesigned 20+ people's website as a Christmas gift! All were done in just 48 hours https://t.co/JGlHMfD2kq",
-   "date": "2026-12-31T01:59:47.000Z",
-   "summaryZh": "把 20 多人的网站当圣诞礼物重新设计了一遍，48 小时内全部做完。"
-  },
-  {
-   "id": "https://x.com/rauchg/status/2138454083388518872",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Guillermo Rauch",
-   "handle": "rauchg",
-   "text": "Vercel’s got your back 🔒 https://t.co/iJljdYiky5",
-   "date": "2026-12-31T01:55:58.000Z",
-   "summaryZh": "发帖说 Vercel 会给你兜底，配了锁的图标。"
-  },
-  {
-   "id": "https://x.com/rauchg/status/2138451554386813098",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Guillermo Rauch",
-   "handle": "rauchg",
-   "text": "Each grain of sand is a merged PR.\n2026 saw a massive acceleration.\n2027 will be even faster. https://t.co/iB97ZKO3Ls",
-   "date": "2026-12-31T01:45:55.000Z",
-   "summaryZh": "用沙粒比喻合并的 PR，说 2026 年加速明显，2027 年还会更快。"
-  },
-  {
-   "id": "https://x.com/petergyang/status/2138443332359700723",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Peter Yang",
-   "handle": "petergyang",
-   "text": "For most normal people, I don't think intelligence is actually as important a model attribute as folks think. \n\nI think most people prefer an AI with good enough intelligence and an amazing personality.",
-   "date": "2026-12-31T01:13:15.000Z",
-   "summaryZh": "认为对普通人来说，模型「够聪明」就行，人格好才是更重要的属性。"
-  },
-  {
-   "id": "https://x.com/swyx/status/2138431656059109403",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Swyx",
-   "handle": "swyx",
-   "text": "track themes for the first @AIE of 2027 (https://t.co/DyS71jdVe3) have been finalized, covering:\n\n• Evals\n• Graphs\n• Security\n• Frontier AI\n• Sovereign AI\n• Context (MCP)\n• Outcome Engines\n• Verifiable Systems\n• System One models\n• Product Engineering\n• Technical Leadership\n\nCFP closes TOMORROW.\nlast min discounts for subscribers within\n\nsee you in London!",
-   "date": "2026-12-31T00:26:51.000Z",
-   "summaryZh": "公布 AIE 2027 首批议题：Evals、Graphs、Security、Frontier AI、Sovereign AI、Context (MCP)、Outcome Engines、Verifiable Systems、System One models 等，CFP 明天截止。"
-  },
-  {
-   "id": "https://x.com/realmadhuguru/status/2138414517575107061",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Madhu Guru",
-   "handle": "realmadhuguru",
-   "text": "A leading indicator of AI's impact on healthcare might be the quality of questions patients bring to their doctors after researching their conditions with AI.\n\nI wonder if doctors are already noticing an increase in the depth, breadth and rigor of these conversations - esp around hard to pin down health conditions.\n\nOn appointments with two different doctors recently, I brought my AI research and they found some unexpected hypotheses plausible and appreciated the creativity of the suggested tests. Both asked me to share my detailed notes and followed up on them.\n\nGiven how early we are in AI adoption, much of its impact is probably still playing out in the earlier stages of the healthcare journey - patient research, doctor conversations and diagnostic exploration. \n\nThe scaled impact on health outcomes will take longer to measure.\n\nCurious if anyone has seen data on this or if physicians are observing this broadly in their practice.",
-   "date": "2026-12-30T23:18:45.000Z",
-   "summaryZh": "提出患者用 AI 研究病情后带来的提问质量，可能是 AI 影响医疗的先行指标；他两次就诊带 AI 笔记，医生都觉得有启发并要了笔记。"
+   "text": "One of the best use cases for Muse 👌 https://t.co/Iu13CTSdEb",
+   "date": "2026-12-31T21:39:23.000Z",
+   "summaryZh": "Zara Zhang 说这是 Muse 最好的用法之一。"
   },
   {
    "id": "https://www.youtube.com/@LatentSpacePod",
@@ -130,90 +190,150 @@
    "kind": "播客",
    "name": "Latent Space",
    "handle": "",
-   "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+   "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
    "text": "",
-   "date": "2026-12-30T22:38:12.000Z",
-   "summaryZh": "Latent Space 播客聊 AI agent 如何改变医疗，嘉宾是 Commure 的 Dhruv Parthasarathy。"
+   "date": "2026-12-31T21:37:40.000Z",
+   "summaryZh": "Latent Space 播客年终回顾，请来 Gergely Orosz 聊「如何创造运气」和 2026 年精选内容。"
   },
   {
-   "id": "https://x.com/zarazhangrui/status/2138401420961546547",
+   "id": "https://x.com/joshwoodward/status/2138744417746125163",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Josh Woodward",
+   "handle": "joshwoodward",
+   "text": "Happy New Year! https://t.co/gNdUzfJ6Du",
+   "date": "2026-12-31T21:09:39.000Z",
+   "summaryZh": "Josh Woodward 发了一条新年祝福。"
+  },
+  {
+   "id": "https://x.com/zarazhangrui/status/2138714722228937046",
    "type": "x",
    "kind": "X 动态",
    "name": "Zara Zhang",
    "handle": "zarazhangrui",
-   "text": "Link: https://t.co/YrV83bWo1K",
-   "date": "2026-12-30T22:26:42.000Z",
-   "summaryZh": "只发了一个链接，没有其他说明。"
+   "text": "Great list https://t.co/FNNc7cCaMy",
+   "date": "2026-12-31T19:11:39.000Z",
+   "summaryZh": "Zara Zhang 转发一份清单，评价「很棒的列表」。"
   },
   {
-   "id": "https://x.com/zarazhangrui/status/2138401350375633297",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Zara Zhang",
-   "handle": "zarazhangrui",
-   "text": "Made some cute printable calendars for 2027! https://t.co/GKXQEaC0iN",
-   "date": "2026-12-30T22:26:26.000Z",
-   "summaryZh": "做了几款可爱的 2027 年可打印日历。"
-  },
-  {
-   "id": "https://x.com/swyx/status/2138376846370885756",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Swyx",
-   "handle": "swyx",
-   "text": "@Coding_Career @AIE @Anthropic @vercel @cognition @FireworksAI_HQ @temporal on @latentspace has full slides and the talk at aie sydney https://t.co/mi7xHpHYij",
-   "date": "2026-12-30T20:49:03.000Z",
-   "summaryZh": "说在 Latent Space 上有 AIE 悉尼站的完整幻灯片和演讲。"
-  },
-  {
-   "id": "https://x.com/mattturck/status/2138332816811450601",
+   "id": "https://x.com/mattturck/status/2138712457728172170",
    "type": "x",
    "kind": "X 动态",
    "name": "Matt Turck",
    "handle": "mattturck",
-   "text": "The self-reinforcing loop of top institutions:\n\n* Ivy league schools admit the most pre-validated kids\n\n* Top VCs pick the most legible founders\n\n* Top investment banks select the companies most likely to be acquired\n\nPre-ordained success reinforces the brand\n\nRinse &amp; repeat",
-   "date": "2026-12-30T17:54:06.000Z",
-   "summaryZh": "指出顶尖机构在自我强化：藤校招最被预认证的孩子、顶级 VC 挑最易读懂的创始人、投行选最可能被收购的公司，成功被预先注定，品牌不断加固。"
+   "text": "Ivan got flak for tweeting this last holiday season, but fast forward to the 2026/27 holidays, turns out he was onto something https://t.co/lqYw9mHPDL https://t.co/0aMBsyl8Xk",
+   "date": "2026-12-31T19:02:39.000Z",
+   "summaryZh": "Matt Turck 说 Ivan 去年假期发那条推时被喷，但到 2026/27 年假期看，他当时确实说对了。"
   },
   {
-   "id": "https://x.com/nikunj/status/2138301538154291267",
-   "type": "x",
-   "kind": "X 动态",
-   "name": "Nikunj Kothari",
-   "handle": "nikunj",
-   "text": "See you next time Udaipur. Thankful to get the chance to have the four generations together  👋 https://t.co/zbgFGA1UGT",
-   "date": "2026-12-30T15:49:49.000Z",
-   "summaryZh": "告别乌代浦尔，感谢有机会四代人聚在一起。"
-  },
-  {
-   "id": "https://x.com/danshipper/status/2138273921585774879",
+   "id": "https://x.com/danshipper/status/2138706645165203738",
    "type": "x",
    "kind": "X 动态",
    "name": "Dan Shipper",
    "handle": "danshipper",
-   "text": "One year ago, I made a bunch of predictions for 2026 in AI. \n\nWe graded what I got right and what I got wrong:\n\n0:00 Introduction\n1:32 Dan's case for 2026 as the year of agent-native software\n9:22 AI subscriptions as the new phone data plan\n11:24 The Cursor prediction Dan got wrong\n15:49 Knowledge workers leave the terminal behind\n22:33 Proof goes viral, crashes, and becomes an Every benchmark\n30:09 The two-slice team: one pirate and one architect\n34:13 One company agent beats a personal agent for everyone\n38:54 AI creates more work, not mass unemployment\n44:06 The occasions where Dan would rather read AI writing",
-   "date": "2026-12-30T14:00:04.000Z",
-   "summaryZh": "复盘一年前对 2026 年的 AI 预测，逐条打分对错，包括 agent-native 软件、AI 订阅像手机流量套餐、Cursor 预测失手、AI 创造更多工作而非大规模失业等。"
+   "text": "recording my 2027 AI predictions pod today with @NataliaZarina \n\nwhat do you want to hear about?",
+   "date": "2026-12-31T18:39:34.000Z",
+   "summaryZh": "Dan Shipper 今天和 Natalia Zarina 录 2027 年 AI 预测播客，问大家想听什么话题。"
   },
   {
-   "id": "https://x.com/amasad/status/2138187559565971732",
+   "id": "https://x.com/thsottiaux/status/2138705110570336332",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Thibault Sottiaux",
+   "handle": "thsottiaux",
+   "text": "On https://t.co/zSr65Ut903\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.\n\nNow, about the Git diffs. I just went through the code with the team. In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers even when analytics was turned off. The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks. The data reaches the servers, after which it goes unused. Overall, that’s a pretty unfortunate mistake and isn’t what you would expect to happen.\n\nWe’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these settings so individual features can’t accidentally bypass them.\n\nAs part of this, we’ll do an audit to see if we’ve missed anything else and will follow-up with publication of the list of analytics that is intended to be collected when the settings is on. Our intent here is that you can disable all data collection outside of what’s strictly necessary for the normal functioning of the agent.",
+   "date": "2026-12-31T18:33:28.000Z",
+   "summaryZh": "Thibault Sottiaux 回应 Codex 数据问题：关掉训练就不会用你的数据，服务端强制；6 月一个 bug 让本地 Git diff 在关掉分析时仍被上传，现已禁用该功能并在服务端丢弃。"
+  },
+  {
+   "id": "https://x.com/amasad/status/2138704288365101503",
    "type": "x",
    "kind": "X 动态",
    "name": "Amjad Masad",
    "handle": "amasad",
-   "text": "It shouldn’t be any surprise that many working on AI are expressly misanthropic and want to destroy everything you hold dear.\n\nThis is partly why I came to the defense of Jensen Huang. Strikes me as one of the few leaders that believes that AI can and should be a tool under human control, accessible to everyone. And that AI safety is a solvable technical problem. Especially if you didn’t wake up a loser.\n\nIt’s also no surprise that he’s the one who was scapegoated because the political establishment is also misanthropically aligned.",
-   "date": "2026-12-30T08:16:54.000Z",
-   "summaryZh": "认为不少做 AI 的人确实厌世、想毁掉一切，这也是他替 Jensen Huang 说话的原因：黄相信 AI 应是人人可用、受人类控制的工具，AI 安全是可解的技术问题。"
+   "text": "US open-weights FTW! https://t.co/bi4bUSEowP",
+   "date": "2026-12-31T18:30:12.000Z",
+   "summaryZh": "Amjad Masad 为美国开源权重模型叫好。"
   },
   {
-   "id": "https://x.com/levie/status/2138161568659677228",
+   "id": "https://x.com/zarazhangrui/status/2138698515694109179",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Zara Zhang",
+   "handle": "zarazhangrui",
+   "text": "Taste is a skill that can be cultivated through practice",
+   "date": "2026-12-31T18:07:15.000Z",
+   "summaryZh": "Zara Zhang 认为品味是一种可以通过练习培养的技能。"
+  },
+  {
+   "id": "https://x.com/levie/status/2138684821333537222",
    "type": "x",
    "kind": "X 动态",
    "name": "Aaron Levie",
    "handle": "levie",
-   "text": "It’s not immediately obvious which professions have this same type of experience, but coding is one area where it’s hard to find a lot of experts that want to go back to the way things were. \n\nThe majority of the time you spend coding is not on the glamorous parts that are about solving interesting problems, but often tedious yet necessary work that the customer eventually gets very little direct value from.\n\nThe time now is almost entirely inverted and you get to spend a much larger chunk of energy on then fun parts, plus you get to actually get software to customers far faster so you see the value of your work quicker. The feedback loop that used to be measured in months can now be days.\n\nAgain not every job category will have these same benefits. But anecdotally I’ve heard of plenty of similar stories from doctors, architects, lawyers, and other jobs that have tons of rote and long tail work that isn’t why you get into the profession.",
-   "date": "2026-12-30T06:33:37.000Z",
-   "summaryZh": "说编程是少数没人想回到过去的职业：AI 把时间从繁琐工作挪到有趣部分，反馈周期从几个月缩到几天，医生、建筑师、律师也有类似苗头。"
+   "text": "Here are a few thoughts on what the diffusion of enterprise AI looks like in 2027:\n\nCybersecurity dominates: this will be the #1 topic in enterprise AI in 2027. The first major component is the need to protect your enterprise from all new cybersecurity attack vectors that agents are enabling. Enterprises will have to divert a significant portion of IT and engineering energy to this work just to remain safe, even before getting to the upside of agents. The second is that agentic automation can't happen until you have a secure way to get agents the data they need. Enterprises have a large amount of work to ensure that they can give agents tools and data to work with at scale, without risking leaking data, misuse, and more.\n\nChat to Swarms: we're already seeing the early leverage that is happening in startups when you fully embrace agentic development. This is mostly confined to coding today, but we'll start to see early examples in the enterprise outside of pure coding work. This will move leverage from a person being heavily in the loop and getting capped out at maybe 20-30% productivity, to a world where we're seeing 10-100X gains when you have agents running in parallel in the background. The shift though is that the entire workflow needs to change when you don't have a person babysitting agents at each step. Also, as a result, we can expect agents become the dominant users of data and tools in the enterprise in 2027.\n\nEverything looks like code: because model progress keeps accelerating, and we're seeing huge breakthroughs in computer use and agentic coding, there will be a bigger premium on any work that looks like code. As a result, more work will become coding shaped because this is the work that can best automated more easily. Right now it's software, 3D, cybersecurity, gaming, and a few other spaces. But it will quickly be robotics, finance, life sciences, and even areas like marketing, IT, and anything else with large amounts of data and tool manipulation. Expect this to change the nature of work over time as a result.\n\nEvals for anything important: eventually we will be bottlenecked on what we can automate based on what we can reasonably eval. It's not enough for the labs to do evals on models, as each enterprise will have core workflows that they need to be able eval against (as models, harnesses, tools, and data change) to deliver any significant automation to. Insurance claims, loan processing, trading, client onboarding, and so on. Whatever makes the company money that agents are attached to will need to have full test and optimization suite associated with it.\n\nContext is everything: Agents are only as effective as the context they have access to, and that context is sitting in structured and unstructured data fragmented through an enterprise. Getting this cleaned up, organized, and accessible to agents will become a prime task for enterprises deploying agents at scale. Remarkably, we're still very early in any standard way to do this, and we'll see a variety of competing approaches play out in 2027.\n\nThe applied layer keeps going strong: whether it's vertical AI platforms or services firms accelerated with AI, a significant amount of AI diffusion will come from a layer above the models. Even as the bitter lesson plays out and models get far more capable in every domain, enterprises will look for trusted partners that can deliver this intelligence to their workflows with a level of depth and understanding of their domain that is hard to achieve from pure horizontal systems.\n\nFDE growth goes vertical: despite the debates on this website, the FDE motion is going to keep going strong in 2027. The technical work required to implement long running agents is far more involved than most people realize. Systems need to be upgraded, processes re-engineered, migrations need to happen, and change management needs to be executed to deploy agents at scale. And every time a model changes meaningfully, often the whole process starts over again. There's no \"easy\" button for any of this and companies will need highly technical and business-savvy talent internally, from AI vendors, and even AI-native services firms to help implement these systems.\n\nFrontier teams and companies standing out: we saw early signs of this in 2026, but the differences will be far more stark in 2027. Teams in large companies and startups that deploy agents effectively will stand out from their peers far more meaningfully this coming year. The implications of this will be new forms of competition between companies that weren't perceived as threats before and more urgent push from management and boards on how to adapt. If a 50 person company can threaten a 500 person company with cheaper or faster services, eventually the latter has to pay immense attention.\n\nObviously far more topics will become important in the enterprise in 2027. In general we should still expect that diffusion will play out over many years (not to mention complete unknown factors like regulation, pacing, and more). We will continue to often have cognitive dissonance that we see crazy levels of model progress, but enterprises still have many steps to go through for implementing AI agents universally. But the fact that this isn't an overnight shift is actually net positive as it gives us all time to figure out how to adapt to this new way of working and handling this change as a society and economy.",
+   "date": "2026-12-31T17:12:50.000Z",
+   "summaryZh": "Levie 预测 2027 年企业 AI：网络安全成头号话题，先防住 agent 带来的新攻击面、安全地把数据交给 agent，agent 自动化才谈得上；从聊天到 agent 群组的转变目前主要在写代码。"
+  },
+  {
+   "id": "https://x.com/alexalbert__/status/2138674067456798826",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Alex Albert",
+   "handle": "alexalbert__",
+   "text": "2025 thread https://t.co/kPmuzMojGk",
+   "date": "2026-12-31T16:30:06.000Z",
+   "summaryZh": "Alex Albert 贴出 2025 年的预测帖链接。"
+  },
+  {
+   "id": "https://x.com/alexalbert__/status/2138674055733813387",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Alex Albert",
+   "handle": "alexalbert__",
+   "text": "2026 thread https://t.co/FWxSFhLzJN",
+   "date": "2026-12-31T16:30:04.000Z",
+   "summaryZh": "Alex Albert 贴出 2026 年的预测帖链接。"
+  },
+  {
+   "id": "https://x.com/alexalbert__/status/2138674043381583896",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Alex Albert",
+   "handle": "alexalbert__",
+   "text": "What are your predictions for AI in 2027?",
+   "date": "2026-12-31T16:30:01.000Z",
+   "summaryZh": "Alex Albert 征集大家对 2027 年 AI 的预测。"
+  },
+  {
+   "id": "https://x.com/garrytan/status/2138666217355489529",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Garry Tan",
+   "handle": "garrytan",
+   "text": "Lmao https://t.co/trLrIzJPf3",
+   "date": "2026-12-31T15:58:55.000Z",
+   "summaryZh": "Garry Tan 转发某内容，只回了句「笑死」。"
+  },
+  {
+   "id": "https://x.com/nikunj/status/2138624397745553880",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Nikunj Kothari",
+   "handle": "nikunj",
+   "text": "May your ambitions fly high in 2027. \n\nHappy New Year 🪁 https://t.co/llbL2j2Yiv",
+   "date": "2026-12-31T13:12:44.000Z",
+   "summaryZh": "Nikunj 祝大家 2027 年野心高飞，新年快乐。"
+  },
+  {
+   "id": "https://x.com/thenanyu/status/2138523793622478983",
+   "type": "x",
+   "kind": "X 动态",
+   "name": "Nan Yu",
+   "handle": "thenanyu",
+   "text": "Homework then watch Buffy then Dawson’s Creek then talk to your friends on the phone about it for hours https://t.co/vrvVKwkg2x",
+   "date": "2026-12-31T06:32:58.000Z",
+   "summaryZh": "Nan Yu 怀念老式童年：先写作业，再看 Buffy 和 Dawson's Creek，然后跟朋友打电话聊上几个小时。"
   }
  ]
 }
